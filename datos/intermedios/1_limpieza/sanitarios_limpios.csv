@@ -1,0 +1,942 @@
+codigo_origen;nombre;tipo;titularidad;direccion;codigo_postal;municipio;comarca;provincia;latitud;longitud;categoria;capacidad;puntos_vulnerabilidad;puntos_capacidad;fuente
+1012000256;Instituto de Traumatología de Unión de Mutuas (Matepss Nº 267);Hospitales especializados;Mútuas Colaboradoras con La Seguridad Social;Avenida Virgen de Lidón 67;12004;Castelló de la Plana;;Castellón;;;sanitario;28;3;1;hospitales
+1012000255;Hospital Rey D. Jaime;Hospitales Generales;Privados;Calle Maria Rosa Molas 25;12004;Castelló de la Plana;;Castellón;;;sanitario;96;3;1;hospitales
+1012000183;Consorcio Hospitalario Provincial de Castellón;Hospitales Generales;Otros Centros o Establecimientos Públicos de Dependencia Autonómica;Avenida Doctor Clara 19;12002;Castelló de la Plana;;Castellón;;;sanitario;257;3;2;hospitales
+1012000182;Hospital La Magdalena;Hospitales de media y larga estancia;Servicios e Institutos de Salud de Las Comunidades Autónomas;Camino Collet 32;12004;Castelló de la Plana;;Castellón;;;sanitario;128;3;2;hospitales
+1012000180;Hospital General Universitario de Castellón;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Benicasim S/N;12004;Castelló de la Plana;;Castellón;;;sanitario;521;3;3;hospitales
+1012000178;Hospital Universitario de La Plana;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Carretera Vila-Real A Borriana KM 0,5;12540;Vila-real;;Castellón;;;sanitario;264;3;2;hospitales
+1012000288;Hospital Comarcal de Vinaros;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Gil de Atrocillo S/N;12500;Vinaròs;;Castellón;;;sanitario;174;3;2;hospitales
+1046000423;Hospital Universitario de La Ribera;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Carretera Corbera 1;46600;Alzira;;Valencia;;;sanitario;364;3;2;hospitales
+1046000629;Hospital de Salud Mental Provincial;Hospitales de salud mental y tratamiento de toxicomanías;Diputación o Cabildo;Carretera Burjassot - Torres Torres KM 9;46117;Bétera;;Valencia;;;sanitario;30;3;1;hospitales
+1046008287;IMED Valencia;Hospitales Generales;Privados;Calle Ferrocarril 57;46100;Burjassot;;Valencia;;;sanitario;207;3;2;hospitales
+1046000388;Hospital Nisa Aguas Vivas;Hospitales Generales;Privados;Urbanización Vall D'Aigues Vives, de La S/N;46740;Carcaixent;;Valencia;;;sanitario;96;3;1;hospitales
+1046000390;Hospital IMED Gandía;Hospitales Generales;Privados;Calle Daimus 26;46701;Gandia;;Valencia;;;sanitario;23;3;1;hospitales
+1046000268;Hospital Francesc de Borja de Gandía;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Medicina (De La) 6;46702;Gandia;;Valencia;;;sanitario;285;3;2;hospitales
+1046000278;Ita Godella;Hospitales de salud mental y tratamiento de toxicomanías;Privados;Avenida Joan Peset 31;46110;Godella;;Valencia;;;sanitario;76;3;1;hospitales
+1046006312;Hospital de Lliria;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Paraje Cabeço de L'Aguila Cv-35 S/N;46160;Llíria;;Valencia;;;sanitario;92;3;1;hospitales
+1046000667;Hospital de Manises;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Generalitat Valenciana 50;46940;Manises;;Valencia;;;sanitario;354;3;2;hospitales
+1046000270;Hospital de Crónicos de Mislata (Antiguo Hospital Militar de Valencia);Hospitales de media y larga estancia;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Dolores Ibárruri 1;46920;Mislata;;Valencia;;;sanitario;38;3;1;hospitales
+1046000577;Hospital General de Ontinyent;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida De Francisco Cerda 3;46870;Ontinyent;;Valencia;;;sanitario;56;3;1;hospitales
+1046011151;Hospital Infanto-Juvenil J. Peirón;Otros Centros con Internamiento;Privados;Calle De Les Mareselves 1;46185;Pobla de Vallbona, la;;Valencia;;;sanitario;30;3;1;hospitales
+1046000290;Hospital General de Requena;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Casablanca S/N;46340;Requena;;Valencia;;;sanitario;113;3;2;hospitales
+1046000383;Hospital de Sagunto;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Ramon y Cajal 46;46520;Sagunto/Sagunt;;Valencia;;;sanitario;252;3;2;hospitales
+1046000414;Hospital Intermutual de Levante;Hospitales especializados;Mútuas Colaboradoras con La Seguridad Social;Carretera Ctra. Valencia-Ademuz KM 11,700;46184;San Antonio de Benagéber;;Valencia;;;sanitario;230;3;2;hospitales
+1046000556;Hospital Doctor Moliner;Hospitales de media y larga estancia;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Porta Coeli S/N;46118;Serra;;Valencia;;;sanitario;365;3;2;hospitales
+1046000319;Fundacion Instituto Valenciano de Oncología;Hospitales especializados;Organizaciones No Gubernamentales;Calle Profesor Beltrán Baguena 8;46009;València;;Valencia;;;sanitario;117;3;2;hospitales
+1046009364;Clínica Imske;Hospitales especializados;Privados;Calle Suiza S/N;46024;València;;Valencia;;;sanitario;18;3;1;hospitales
+1046000344;Hospital Vithas Valencia Consuelo;Hospitales Generales;Privados;Calle Callosa D'En Sarria 12;46007;València;;Valencia;;;sanitario;156;3;2;hospitales
+1046011007;IMED Colón;Hospitales Generales;Privados;Calle Isabel La Católica 12;46004;València;;Valencia;;;sanitario;32;3;1;hospitales
+1046000568;Hospital Católico Casa de Salud;Hospitales Generales;Privados;Calle Doctor Manuel Candela 41;46021;València;;Valencia;;;sanitario;192;3;2;hospitales
+1046000096;Hospital 9 de Octubre;Hospitales Generales;Privados;Calle Valle de La Ballestera 59;46015;València;;Valencia;;;sanitario;300;3;2;hospitales
+1046000421;Hospital Quironsalud Valencia;Hospitales Generales;Privados;Avenida Blasco Ibáñez 14;46010;València;;Valencia;;;sanitario;88;3;1;hospitales
+1046000057;Consorcio Hospital General Universitario de Valencia;Hospitales Generales;Otros Centros o Establecimientos Públicos de Dependencia Autonómica;Avenida Tres Creus 2;46014;València;;Valencia;;;sanitario;546;3;3;hospitales
+1046000361;Hospital de La Malva-Rosa;Otros Centros con Internamiento;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Isabel de Villena 2;46011;València;;Valencia;;;sanitario;33;3;1;hospitales
+1046000576;Hospital Pare Jofre;Hospitales de media y larga estancia;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle San Lázaro S/N;46017;València;;Valencia;;;sanitario;125;3;2;hospitales
+1046000325;Hospital Universitario Dr. Peset Aleixandre;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Gaspar Aguilar 90;46017;València;;Valencia;;;sanitario;539;3;3;hospitales
+1046000362;Hospital Universitario y Politécnico La Fe;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Fernando Abril Martorell 106;46026;València;;Valencia;;;sanitario;1000;3;3;hospitales
+1046000342;Hospital Clínico Universitario de Valencia;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Blasco Ibáñez 17;46010;València;;Valencia;;;sanitario;582;3;3;hospitales
+1046009450;Centro Habilitado Ernest Lluch;Otros Centros con Internamiento;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Campanar 66;46015;València;;Valencia;;;sanitario;165;3;2;hospitales
+1046000651;Hospital Arnau de Vilanova;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Sant Clement 12;46015;València;;Valencia;;;sanitario;282;3;2;hospitales
+1046000353;Hospital Lluis Alcanyis de Xativa;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Carretera Xativa-Silla KM. 2;46800;Xàtiva;;Valencia;;;sanitario;273;3;2;hospitales
+1003000229;Hospital IMED San Jorge;Hospitales Generales;Privados;Calle Oliver 55;03802;Alcoy/Alcoi;;Alicante;;;sanitario;26;3;1;hospitales
+1003000135;Hospital Virgen de Los Lirios;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Caramanxel S/N;03804;Alcoy/Alcoi;;Alicante;;;sanitario;305;3;2;hospitales
+1003000134;Clínica Vistahermosa Grupo Ha;Hospitales Generales;Privados;Avenida Denia 103;03015;Alicante/Alacant;;Alicante;;;sanitario;106;3;2;hospitales
+1003000129;Vithas Hospital Perpetuo Internacional;Hospitales Generales;Privados;Plaza Doctor Gómez Ulla 15;03013;Alicante/Alacant;;Alicante;;;sanitario;103;3;2;hospitales
+1003000237;Hospital Medimar Internacional;Hospitales Generales;Privados;Avenida Denia 78;03016;Alicante/Alacant;;Alicante;;;sanitario;66;3;1;hospitales
+1003000177;Hospital Psiquiátrico Penitenciario de Fontcalent;Hospitales de salud mental y tratamiento de toxicomanías;Otros Centros o Establecimientos Públicos de Dependencia Estatal;Complejo Centro Penitenc. Fontcalen 1;03113;Alicante/Alacant;;Alicante;;;sanitario;432;3;3;hospitales
+1003000220;Hospital General Universitario Dr. Balmis;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Pintor Baeza 12;03010;Alicante/Alacant;;Alicante;;;sanitario;807;3;3;hospitales
+1003000144;Hospital Clínica Benidorm;Hospitales Generales;Privados;Avenida Alfonso Puchades 8;03501;Benidorm;;Alicante;;;sanitario;163;3;2;hospitales
+1003000176;Hospital IMED Levante;Hospitales Generales;Privados;Calle Dr. Santiago Ramon y Cajal 7;03503;Benidorm;;Alicante;;;sanitario;152;3;2;hospitales
+1003006642;Hospital Internacional Hcb Denia;Hospitales Generales;Privados;Avenida Gandía 45;03700;Dénia;;Alicante;;;sanitario;62;3;1;hospitales
+1003000179;Hospital San Carlos de Denia Grupo HA;Hospitales Generales;Privados;Partida Madrigueres Sud 8;03700;Dénia;;Alicante;;;sanitario;31;3;1;hospitales
+1003000248;Hospital de Denia;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Partida Beniadla S/N;03700;Dénia;;Alicante;;;sanitario;266;3;2;hospitales
+1003000098;Hospital La Pedrera;Hospitales de media y larga estancia;Servicios e Institutos de Salud de Las Comunidades Autónomas;Partida Plana Est 4;03700;Dénia;;Alicante;;;sanitario;107;3;2;hospitales
+1003000333;Hospital IMED Elche;Hospitales Generales;Privados;Calle Max Planck S/N;03203;Elche/Elx;;Alicante;;;sanitario;98;3;1;hospitales
+1003000255;Hospital Universitario Vinalopó;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Tonico Sansano Mora 14;03293;Elche/Elx;;Alicante;;;sanitario;214;3;2;hospitales
+1003000142;Hospital General Universitario de Elche;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Cami Almazara 11;03203;Elche/Elx;;Alicante;;;sanitario;408;3;3;hospitales
+1003000200;Hospital General Universitario de Elda-Virgen de La Salud;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Carretera Sax S/N;03600;Elda;;Alicante;;;sanitario;513;3;3;hospitales
+1003000254;Centro de Rehabilitación Neurológica Casaverde;Hospitales especializados;Privados;Calle Ponent 15;03110;Mutxamel;;Alicante;;;sanitario;40;3;1;hospitales
+1003000161;Hospital Vega Baja de Orihuela;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Carretera Orihuela-Almoradi S/N;03314;Orihuela;;Alicante;;;sanitario;336;3;2;hospitales
+1003000121;Hospital Sant Vicent del Raspeig;Hospitales de media y larga estancia;Servicios e Institutos de Salud de Las Comunidades Autónomas;Calle Lillo Juan 137;03690;San Vicente del Raspeig/Sant Vicent del Raspeig;;Alicante;;;sanitario;179;3;2;hospitales
+1003000247;Hospital Universitario San Juan de Alicante;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Carretera C.Nal. 332, Alicante-Valencia S/N;03550;Sant Joan d'Alacant;;Alicante;;;sanitario;396;3;2;hospitales
+1003000167;Hospital Quironsalud Torrevieja;Hospitales Generales;Privados;Partida De La Loma S/N;03184;Torrevieja;;Alicante;;;sanitario;132;3;2;hospitales
+1003000233;Hospital Universitario de Torrevieja;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Carretera Carretera C.V. 95 S. Miguel Salinas-Torrevieja Pda. La Ceñuela S/N;03186;Torrevieja;;Alicante;;;sanitario;269;3;2;hospitales
+1003000040;Sanatorio San Francisco de Borja Fontilles;Hospitales de media y larga estancia;Organizaciones No Gubernamentales;Carretera Orba-Vall de Laguar, Km 4 Numero S/N;03791;Vall de Laguar, la;;Alicante;;;sanitario;96;3;1;hospitales
+1003000136;Hospital Marina Baixa de La Vila Joiosa;Hospitales Generales;Servicios e Institutos de Salud de Las Comunidades Autónomas;Avenida Alcalde En Jaume Botella Mayor 7;03570;Villajoyosa/Vila Joiosa, la;;Alicante;;;sanitario;270;3;2;hospitales
+114744;CHERA;CONSULTORIO;Pública;CALLE ANTONIO SÁNCHEZ PLÁ, Nº 5;46350;CHERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114745;REQUENA - EL REBOLLAR;CONSULTORIO;Pública;CALLE ENRIQUE CÁRCEL, S/N;46391;REBOLLAR (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+114746;REQUENA - LA PORTERA;CONSULTORIO;Pública;PLAZA SAN JOSÉ, S/N;46357;PORTERA (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+114747;REQUENA - LOS COJOS;CONSULTORIO;Pública;CALLE MAYOR, Nº 42;46354;COJOS (LOS);;Valencia;;;sanitario;;1;2;atencion_primaria
+114748;REQUENA - LOS DUQUES;CONSULTORIO;Pública;CALLE LA ESTRELLA, S/N;46352;DUQUES (LOS);;Valencia;;;sanitario;;1;2;atencion_primaria
+114749;REQUENA -  LOS ISIDROS;CONSULTORIO;Pública;AVENIDA ALBACETE, Nº 25;46354;ISIDROS (LOS);;Valencia;;;sanitario;;1;2;atencion_primaria
+114750;REQUENA - LOS PEDRONES;CONSULTORIO;Pública;CALLE CARRETERA, Nº 20;46355;PEDRONES (LOS);;Valencia;;;sanitario;;1;2;atencion_primaria
+114751;LOS RUICES;CONSULTORIO;Pública;CALLE OLMO, Nº 1;46353;RUICES (LOS);;Valencia;;;sanitario;;1;2;atencion_primaria
+114752;REQUENA;CENTRO DE SALUD;Pública;CALLE CONSTITUCIÓN, Nº 47;46340;REQUENA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114753;REQUENA - SAN ANTONIO;CONSULTORIO;Pública;PLAZA SALVADOR ZAHONERO, S/N;46390;SAN ANTONIO;;Valencia;;;sanitario;;1;2;atencion_primaria
+114754;SAN JUAN;CONSULTORIO;Pública;CALLE VEREDA, S/N;46390;SAN JUAN;;Valencia;;;sanitario;;1;2;atencion_primaria
+114755;SIETE AGUAS;CONSULTORIO;Pública;CALLE VICENTE MASCAROS, Nº 9;46392;SIETE AGUAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+114756;UTIEL;CENTRO DE SALUD;Pública;PLAZA ESCUELAS PIAS, Nº 1;46300;UTIEL;;Valencia;;;sanitario;;1;2;atencion_primaria
+114757;BENAGÉBER;CONSULTORIO;Pública;CALLE POZO, S/N;46173;BENAGÉBER;;Valencia;;;sanitario;;1;2;atencion_primaria
+114758;UTIEL - LAS CASAS;CONSULTORIO;Pública;CALLE CUENCA, Nº 20;46313;CASAS (LAS);;Valencia;;;sanitario;;1;2;atencion_primaria
+114759;UTIEL - LAS CUEVAS;CONSULTORIO;Pública;CALLE VIRGEN DE LORETO, Nº 1;46313;CUEVAS (LAS);;Valencia;;;sanitario;;1;2;atencion_primaria
+114760;LOS CORRALES;CONSULTORIO;Pública;CALLE SAN PEDRO APOSTOL, Nº 4;46313;CORRALES (LOS);;Valencia;;;sanitario;;1;2;atencion_primaria
+114761;UTIEL - LA TORRE;CONSULTORIO;Pública;CALLE BLASCO IBÁÑEZ, S/N;46321;TORRE (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+114762;SINARCAS;CONSULTORIO;Pública;CALLE CAÑIZARES, S/N;46320;SINARCAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+114763;C.S.I. ALAQUÀS;CENTRO DE SALUD;Pública;PLAZA MÚSICO FRANCISCO TÁRREGA, S/N;46970;ALAQUÀS;;Valencia;;;sanitario;;1;2;atencion_primaria
+114764;MONTSERRAT;CENTRO DE SALUD;Pública;CALLE VALENCIA, Nº 47;46192;MONTSERRAT;;Valencia;;;sanitario;;1;2;atencion_primaria
+114765;DOS AGUAS;CONSULTORIO;Pública;AVENIDA MARQUÉS DE DOS AGUAS, S/N;46198;DOS AGUAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+114766;MILLARES;CONSULTORIO;Pública;AVENIDA HERMANOS SÁEZ MERINO, Nº 22;46198;MILLARES;;Valencia;;;sanitario;;1;2;atencion_primaria
+114767;MONTROY;CONSULTORIO;Pública;CALLE BLASCO IBAÑEZ, Nº 18;46193;MONTROI/MONTROY;;Valencia;;;sanitario;;1;2;atencion_primaria
+114768;REAL;CONSULTORIO;Pública;CALLE JAUME I, Nº 11;46194;REAL;;Valencia;;;sanitario;;1;2;atencion_primaria
+114769;PAIPORTA;CENTRO DE SALUD;Pública;CALLE CATARROJA esquina MSTRO. SERRANO, S/N;46200;PAIPORTA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114770;PICANYA;CENTRO DE SALUD;Pública;PLAZA DE LA CONSTITUCIÓN, Nº 2;46210;PICANYA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114771;PICASSENT;CENTRO DE SALUD;Pública;CALLE MAYOR, S/N;46220;PICASSENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+114772;TORRENT II;CENTRO DE SALUD;Pública;CALLE XIRIVELLA, Nº 23;46900;TORRENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+114773;TORRENT;CONSULTORIO;Pública;CALLE SANTS PATRONS, Nº 35;46900;TORRENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+114774;TORRENT;CENTRO DE SALUD;Pública;CALLE PINTOR RIBERA, Nº 28;46900;TORRENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+114775;TORRENT I - MONTE - VEDAT;CONSULTORIO;Pública;CALLE FONT DE SAN LLUÍS, Nº 28;46901;TORRENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+114776;C.S.I. XIRIVELLA;CENTRO DE SALUD;Pública;CALLE VIRGEN DE LOS DESAMPARADOS, S/N;46950;XIRIVELLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114777;VALENCIA - NÁPOLES Y SICILIA;CENTRO DE SALUD;Pública;CALLE NAPOLES Y SICILIA, Nº 4;46003;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114778;VALENCIA - GUILLEM DE CASTRO;CENTRO DE SALUD;Pública;CALLE GUILLEM DE CASTRO, Nº 149;46008;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114779;VALENCIA - GIL Y MORTE;CENTRO DE SALUD;Pública;CALLE GIL Y MORTE, Nº 35;46007;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114781;VALENCIA - VIRGEN DE LA FUENSANTA;CENTRO DE SALUD;Pública;CALLE VIRGEN DE LA FUENSANTA, Nº 18-20;46014;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114782;XIRIVELLA BARRIO DE LUZ;CONSULTORIO;Pública;CALLE CONSTANTÍ LLOMBART, Nº 1;46014;XIRIVELLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114783;VALENCIA - SAN ISIDRO;CENTRO DE SALUD;Pública;CALLE JOSÉ ANDREU ALABARTA, esquina CALLE CAMPOS CARRETERAESPO;46014;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114784;ALBAL;CENTRO DE SALUD;Pública;CALLE DEL REGNE DE VALÈNCIA, S/N;46470;ALBAL;;Valencia;;;sanitario;;1;2;atencion_primaria
+114785;BENIPARRELL;CONSULTORIO;Pública;CALLE CERVANTES, Nº 15;46469;BENIPARRELL;;Valencia;;;sanitario;;1;2;atencion_primaria
+114786;ALCÀSSER;CENTRO DE SALUD;Pública;AVENIDA ENRIC VALOR, S/N;46290;ALCÀSSER;;Valencia;;;sanitario;;1;2;atencion_primaria
+114787;REQUENA - CASAS DEL RÍO;CONSULTORIO;Pública;CALLE EL CURA, Nº 1;46356;CASAS DEL RÍO;;Valencia;;;sanitario;;1;2;atencion_primaria
+114788;ALFAFAR;CENTRO DE SALUD;Pública;CALLE DELS FURS, Nº 23;46910;ALFAFAR;;Valencia;;;sanitario;;1;2;atencion_primaria
+114789;ALFAFAR, PARQUE ALCOSA;CONSULTORIO;Pública;PLAZA POETA MIGUEL HERNÁNDEZ, Nº 4;46910;ALFAFAR;;Valencia;;;sanitario;;1;2;atencion_primaria
+114790;BENETÚSSER;CENTRO DE SALUD;Pública;AVENIDA PAIPORTA, S/N;46910;BENETÚSSER;;Valencia;;;sanitario;;1;2;atencion_primaria
+114791;CATARROJA;CENTRO DE SALUD;Pública;AVENIDA RAMBLETA, Nº 63;46470;CATARROJA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114792;MASSANASSA;CENTRO DE SALUD;Pública;CALLE DOCTOR GIL LÓPEZ, S/N;46470;MASSANASSA;;Valencia;;;sanitario;;1;2;atencion_primaria
+114793;SEDAVÍ;CENTRO DE SALUD;Pública;CALLE GÓMEZ FERRER, Nº 3;46910;SEDAVÍ;;Valencia;;;sanitario;;1;2;atencion_primaria
+114794;ALCALALÍ;CONSULTORIO;Privada;CALLE DEL PORXE, Nº 15;03728;ALCALALÍ;;Alicante;;;sanitario;;1;2;atencion_primaria
+114795;LLIBER;CONSULTORIO;Privada;PLAZA PÚBLICA, S/N;03729;LLÍBER;;Alicante;;;sanitario;;1;2;atencion_primaria
+114796;SENIJA;CONSULTORIO;Privada;AVENIDA JOSÉ ANTONIO, Nº 4;03729;SENIJA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114797;XALÓ/JALÓN;CONSULTORIO;Privada;AVENIDA SANTO DOMINGO, S/N;03727;XALÓ;;Alicante;;;sanitario;;1;2;atencion_primaria
+114798;C.S.I. CALP / CALPE;CENTRO DE SALUD;Privada;CALLE SAN FERMÍN, S/N;03710;CALP;;Alicante;;;sanitario;;1;2;atencion_primaria
+114799;CALP CASA DEL MAR;CONSULTORIO;Privada;AVENIDA MARE DE DEU DEL CARMEN, S/N;03710;CALP;;Alicante;;;sanitario;;1;2;atencion_primaria
+114800;C.S.I. DÉNIA;CENTRO DE SALUD;Privada;PARTIDA PLANA EST, Nº 4;03700;DÉNIA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114801;DÉNIA LA XARA;CONSULTORIO;Privada;CALLE MAYOR, Nº 14;03700;XARA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+114802;GATA DE GORGOS;CENTRO DE SALUD;Privada;CALLE PARTIDA DE LES SORTS, S/N;03740;GATA DE GORGOS;;Alicante;;;sanitario;;1;2;atencion_primaria
+114803;JESÚS POBRE;CONSULTORIO;Privada;PZ POU DE LA MURTERA, Nº 3;03788;JESÚS POBRE;;Alicante;;;sanitario;;1;2;atencion_primaria
+114804;JÁVEA;CENTRO DE SALUD;Privada;PLAZA DE LA CONSTITUCIÓ ESPANYOLA, S/N;03730;JÁVEA/XÀBIA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114805;XÀBIA / JÁVEA - ADUANAS;CENTRO DE SALUD;Privada;CALLE BOTÁNICO CABANILLES, S/N;03730;JÁVEA/XÀBIA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114806;ONDARA;CENTRO DE SALUD;Privada;AVENIDA MARINA ALTA, S/N;03760;ONDARA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114807;BENIARBEIG;CONSULTORIO;Privada;AVENIDA DEL VERGER, Nº 4;03778;BENIARBEIG;;Alicante;;;sanitario;;1;2;atencion_primaria
+114808;BENIDOLEIG;CONSULTORIO;Privada;PLAZA NUEVA, S/N;03759;BENIDOLEIG;;Alicante;;;sanitario;;1;2;atencion_primaria
+114809;ORBA;CENTRO DE SALUD;Privada;CALLE L'ALTER, Nº 12;03790;ORBA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114810;BENIGEMBLA;CONSULTORIO;Privada;PLAZA BALDOM VEGA, S/N;03794;BENIGEMBLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114811;BENIMAURELL - VALL DE LAGUART;CONSULTORIO;Privada;CALLE LLOP, Nº 26;03791;BENIMAURELL;;Alicante;;;sanitario;;1;2;atencion_primaria
+114812;BENIMELI;CONSULTORIO;Privada;CALLE MAESTRA CONSUELO SANCHIZ, Nº 34;03769;BENIMELI;;Alicante;;;sanitario;;1;2;atencion_primaria
+114814;CASTELL DE CASTELLS;CONSULTORIO;Privada;CALLE DÉNIA, S/N;03793;CASTELL DE CASTELLS;;Alicante;;;sanitario;;1;2;atencion_primaria
+114815;FLEIX - VALL DE LAGUART;CONSULTORIO;Privada;CALLE CARRETERA, S/N;03791;FLEIX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114817;MURLA;CONSULTORIO;Privada;CALLE DIPUTACIÓN, S/N;03792;MURLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114818;PARCENT;CONSULTORIO;Privada;AVENIDA BENIDORM, S/N;03792;PARCENT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114819;EL RÀFOL D'ALMÚNIA;CONSULTORIO;Privada;CALLE MAYOR, Nº 42;03769;RÀFOL D'ALMÚNIA (EL);;Alicante;;;sanitario;;1;2;atencion_primaria
+114820;SAGRA;CONSULTORIO;Privada;CALLE ABDÓN Y SENEN, S/N;03795;SAGRA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114821;SANET I NEGRALS;CONSULTORIO;Privada;CALLE AYUNTAMIENTO, Nº 20;03769;SANET Y NEGRALS;;Alicante;;;sanitario;;1;2;atencion_primaria
+114822;TORMOS;CONSULTORIO;Privada;CALLE MAYOR, Nº 5;03795;TORMOS;;Alicante;;;sanitario;;1;2;atencion_primaria
+114823;PEDREGUER;CENTRO DE SALUD;Privada;CALLE ROSER, S/N;03750;PEDREGUER;;Alicante;;;sanitario;;1;2;atencion_primaria
+114824;ALCALALÍ - LLOSA DE CAMATXO;CONSULTORIO;Privada;CALLE DÉNIA, S/N;03723;LLOSA DE CAMACHO;;Alicante;;;sanitario;;1;2;atencion_primaria
+114825;PEGO;CENTRO DE SALUD;Privada;CALLE  DÉNIA, Nº 50;03780;PEGO;;Alicante;;;sanitario;;1;2;atencion_primaria
+114826;ADSUBIA;CONSULTORIO;Privada;CALLE TORRES ORDUÑA, Nº 1;03786;ATZÚBIA (L');;Alicante;;;sanitario;;1;2;atencion_primaria
+114827;ALPATRÓ - VALL DE LA GALLINERA;CONSULTORIO;Privada;CALLE PURÍSSIMA, Nº 1;03788;ALPATRÓ;;Alicante;;;sanitario;;1;2;atencion_primaria
+114828;VALL DE LA GALLINERA - BENIALÍ;CONSULTORIO;Privada;CARRETERA, Nº 35;03787;BENIALÍ;;Alicante;;;sanitario;;1;2;atencion_primaria
+114829;VALL DE LA GALLINERA - BENIRRAMA;CONSULTORIO;Privada;CALLE MAJOR, Nº 54;03787;BENIRRAMA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114830;VALL DE LA GALLINERA - BENISSILI;CONSULTORIO;Privada;CALLE IGLESIA, Nº 28;03788;BENISSILI;;Alicante;;;sanitario;;1;2;atencion_primaria
+114831;BENISSIVA - VALL DE LA GALLINERA;CONSULTORIO;Privada;CALLE OLMOS CANALDA, S/N;03787;BENISSIVA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114832;FORNA - ADSUBIA;CONSULTORIO;Privada;CALLE PERERA, Nº 21;03786;FORNA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114833;VALL D'EBO;CONSULTORIO;Privada;AVENIDA MARINA ALTA, Nº 19;03789;VALL D'EBO (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+114834;TEULADA;CENTRO DE SALUD;Privada;CALLE DOCTOR PITARCH, S/N;03725;TEULADA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114835;TEULADA - BENITATXELL;CONSULTORIO;Privada;PZ NOVA, Nº 23;03726;POBLE NOU DE BENITATXELL (EL)/BENITACHELL;;Alicante;;;sanitario;;1;2;atencion_primaria
+114836;TEULADA - MORAIRA;CONSULTORIO;Privada;CARRETERA MORAIRA-CALPE, Nº 14;03724;MORAIRA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114837;EL VERGER;CENTRO DE SALUD;Privada;CALLE L'ESTACIÓ, S/N;03770;VERGER (EL);;Alicante;;;sanitario;;1;2;atencion_primaria
+114838;ELS POBLETS;CONSULTORIO;Privada;AVENIDA JAUME I, S/N;03779;POBLETS (ELS);;Alicante;;;sanitario;;1;2;atencion_primaria
+114839;ALCOI / ALCOY - PLAÇA DE DINS;CENTRO DE SALUD;Pública;PLAZA ESPAÑA, Nº 2;03801;ALCOI/ALCOY;;Alicante;;;sanitario;;1;2;atencion_primaria
+114840;ALCOI / ALCOY - LA FÁBRICA;CENTRO DE SALUD;Pública;CALLE ALCOLEJA, Nº 4;03802;ALCOI/ALCOY;;Alicante;;;sanitario;;1;2;atencion_primaria
+114841;ALCOI / ALCOY - BATOY;CONSULTORIO;Pública;CALLE OLIVAR, Nº 44;03802;ALCOI/ALCOY;;Alicante;;;sanitario;;1;2;atencion_primaria
+114842;ALCOI / ALCOY - LA BASSA;CENTRO DE SALUD;Pública;CALLE LLUÍS VIVES, S/N;03804;ALCOI/ALCOY;;Alicante;;;sanitario;;1;2;atencion_primaria
+114843;BANYERES DE MARIOLA;CENTRO DE SALUD;Pública;CALLE LA PORTA, Nº 36;03450;BANYERES DE MARIOLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114844;BENISSA;CENTRO DE SALUD;Privada;AVENIDA AUSIAS MARCH, S/N;03720;BENISSA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114845;ALCOLEJA;CONSULTORIO;Pública;CALLE SANT ANTONI, Nº 3;03814;ALCOLEJA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114846;BALONES;CONSULTORIO;Pública;CALLE SAN ANTONIO, S/N;03812;BALONES;;Alicante;;;sanitario;;1;2;atencion_primaria
+114847;BENASAU;CONSULTORIO;Pública;CALLE MAYOR, Nº 46;03814;BENASAU;;Alicante;;;sanitario;;1;2;atencion_primaria
+114848;BENIFALLIM;CONSULTORIO;Pública;PLAZA DEL SAGRAT COR DE JESÚS, Nº 1;03816;BENIFALLIM;;Alicante;;;sanitario;;1;2;atencion_primaria
+114849;BENIMASSOT;CONSULTORIO;Pública;CALLE COSTERA DEL FORN, Nº 15;03812;BENIMASSOT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114850;FACHECA;CONSULTORIO;Pública;CALLE SALAMANCA, Nº 15;03813;FAGECA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114851;FAMORCA;CONSULTORIO;Pública;CALLE SALAMANCA, Nº 2;03813;FAMORCA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114852;GORGA;CONSULTORIO;Pública;CARRETERA QUATRETONDETA, Nº 2;03811;GORGA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114853;MILLENA;CONSULTORIO;Pública;PLAZA MAYOR, Nº 1;03812;MILLENA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114854;PENÀGUILA;CONSULTORIO;Pública;CALLE TERRAT DELS POBRES, Nº 3;03815;PENÀGUILA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114855;QUATRETONDETA;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, S/N;03811;QUATRETONDETA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114856;TOLLOS;CONSULTORIO;Pública;CALLE LLIDONER, Nº 1;03813;TOLLOS;;Alicante;;;sanitario;;1;2;atencion_primaria
+114857;CASTALLA;CENTRO DE SALUD;Pública;CALLE COLÓN, Nº 44-46;03420;CASTALLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114858;COCENTAINA;CENTRO DE SALUD;Pública;AVENIDA REIAL BLANC, S/N;03820;COCENTAINA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114859;IBI;CENTRO DE SALUD;Pública;CALLE RIU DE CAIXES, Nº 8;03440;IBI;;Alicante;;;sanitario;;1;2;atencion_primaria
+114860;MURO DE ALCOY;CENTRO DE SALUD;Pública;CALLE DENTELL, S/N;03830;MURO DE ALCOY;;Alicante;;;sanitario;;1;2;atencion_primaria
+114861;AGRES;CONSULTORIO;Pública;PLAZA D'ESPAÑA, Nº 1;03837;AGRES;;Alicante;;;sanitario;;1;2;atencion_primaria
+114862;ALCOCER DE PLANES;CONSULTORIO;Pública;CALLE SANT GIL, Nº 2;03841;ALCOSSER;;Alicante;;;sanitario;;1;2;atencion_primaria
+114863;ALFAFARA;CONSULTORIO;Pública;CALLE MAESTRO NAVARRO, Nº 2;03838;ALFAFARA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114864;ALMUDAINA;CONSULTORIO;Pública;CALLE LES MORERES, Nº 11;03827;ALMUDAINA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114865;PLANES  - BENIALFAQUÍ;CONSULTORIO;Pública;COOPERATIVA AGRARIA;03828;BENIALFAQUÍ;;Alicante;;;sanitario;;1;2;atencion_primaria
+114866;BENIARRÉS;CONSULTORIO;Pública;CALLE ALACANT, Nº3;03850;BENIARRÉS;;Alicante;;;sanitario;;1;2;atencion_primaria
+114867;LA VALL D'ALCALA - BENIAYA;CONSULTORIO;Pública;CALLE LA FONT, Nº 1;03788;BENIAYA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114868;BENILLUP;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, Nº 1;03827;BENILLUP;;Alicante;;;sanitario;;1;2;atencion_primaria
+114869;BENIMARFULL;CONSULTORIO;Pública;PLAZA CAUDILLO, Nº 2;03827;BENIMARFULL;;Alicante;;;sanitario;;1;2;atencion_primaria
+114870;PLANES - CATAMARRUCH;CONSULTORIO;Pública;CALLE SAN JOSÉ, Nº 25;03828;CATAMARRUCH;;Alicante;;;sanitario;;1;2;atencion_primaria
+114871;GAIANES;CONSULTORIO;Pública;PLAZA MAYOR, Nº 1;03840;GAIANES;;Alicante;;;sanitario;;1;2;atencion_primaria
+114872;LORCHA/ORXA (L');CONSULTORIO;Pública;CALLE MESTRE SERRANO, Nº 20;03860;ORXA (L')/LORCHA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114873;L'ALQUERIA D'ASNAR;CONSULTORIO;Pública;SAN LORENZO, Nº 6;03829;ALQUERIA D'ASNAR (L');;Alicante;;;sanitario;;1;2;atencion_primaria
+114874;LA VALL D'ALCALÀ;CONSULTORIO;Pública;CAMINO DEL MOLINO, Nº 4;03788;VALL D'ALCALÀ (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+114875;PLANES - MARGARIDA;CONSULTORIO;Pública;CALLE ABADIA, Nº 1;03828;MARGALIDA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114876;PLANES;CONSULTORIO;Pública;CALLE SAN BLAI, Nº 3;03828;PLANES;;Alicante;;;sanitario;;1;2;atencion_primaria
+114877;ONIL;CENTRO DE SALUD;Pública;CALLE BIAR, S/N;03430;ONIL;;Alicante;;;sanitario;;1;2;atencion_primaria
+114878;L'ALFÀS DEL PI;CENTRO DE SALUD;Pública;CALLE PRÍNCIPES DE ESPAÑA, Nº 6;03580;ALFÀS DEL PI (L');;Alicante;;;sanitario;;1;2;atencion_primaria
+114879;L'ALFAS DEL PI - L'ALBIR;CONSULTORIO;Pública;CALLE SAN PERE, Nº 13;03580;ALFÀS DEL PI (L');;Alicante;;;sanitario;;1;2;atencion_primaria
+114880;ALTEA;CENTRO DE SALUD;Pública;CALLE GALOTXA-POL.GARGANES, S/N;03590;ALTEA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114882;ALTEA LA VIEJA;CONSULTORIO;Pública;CALLE CURA LLINARES, S/N;03590;ALTEA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114883;BENIDORM - TOMÁS ORTUÑO;CENTRO DE SALUD;Pública;CALLE TOMÁS ORTUÑO, Nº 69;03501;BENIDORM;;Alicante;;;sanitario;;1;2;atencion_primaria
+114884;BENIDORM - RINCÓN DE LOIX;CONSULTORIO;Pública;AVENIDA JUAN FUSTER ZARAGOZA, S/N;03503;BENIDORM;;Alicante;;;sanitario;;1;2;atencion_primaria
+114885;BENIDORM - LES FOIETES;CENTRO DE SALUD;Pública;CALLE VENEZUELA, S/N;03502;BENIDORM;;Alicante;;;sanitario;;1;2;atencion_primaria
+114886;BENIDORM - LA CALA;CENTRO DE SALUD;Pública;AVENIDA BENISSA, Nº 6;03502;BENIDORM;;Alicante;;;sanitario;;1;2;atencion_primaria
+114887;CALLOSA D'EN SARRIÀ;CENTRO DE SALUD;Pública;PARTIDA MIRANTBÓ, S/N;03510;CALLOSA D'EN SARRIÀ;;Alicante;;;sanitario;;1;2;atencion_primaria
+114888;CONFRIDES - ABDET;CONSULTORIO;Pública;CALLE ARRIBA, Nº 35;03517;ABDET;;Alicante;;;sanitario;;1;2;atencion_primaria
+114889;BENIARDÁ;CONSULTORIO;Pública;CALLE CARRETERA, Nº 4;03517;BENIARDÀ;;Alicante;;;sanitario;;1;2;atencion_primaria
+114890;BENIFATO;CONSULTORIO;Pública;PLAZA MAYOR, Nº 1;03517;BENIFATO;;Alicante;;;sanitario;;1;2;atencion_primaria
+114891;BENIMANTELL;CONSULTORIO;Pública;CARRETERA D'ALCOI, Nº 18;03516;BENIMANTELL;;Alicante;;;sanitario;;1;2;atencion_primaria
+114892;BOLULLA;CONSULTORIO;Pública;CALLE BAJO ARRABAL, S/N;03518;BOLULLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114893;CONFRIDES;CONSULTORIO;Pública;CALLE ALACANT, S/N;03517;CONFRIDES;;Alicante;;;sanitario;;1;2;atencion_primaria
+114894;BENILLOBA;CENTRO DE SALUD;Pública;CALLE COMARCA, S/N;03810;BENILLOBA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114895;TÁRBENA;CONSULTORIO;Pública;PLAZA SANTA ANA, S/N;03518;TÀRBENA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114896;LA NUCIA;CENTRO DE SALUD;Pública;AVENIDA PORTVILLA, S/N;03530;NUCIA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+114897;POLOP;CONSULTORIO;Pública;AVENIDA SAJIBARBA, S/N;03520;POLOP;;Alicante;;;sanitario;;1;2;atencion_primaria
+114900;FINESTRAT;CONSULTORIO;Pública;CARRER NOU, Nº 5;03509;FINESTRAT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114901;FINESTRAT - LA CALA;CONSULTORIO;Pública;AVENIDA MARINA BAIXA, S/N;03509;FINESTRAT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114902;ORXETA;CONSULTORIO;Pública;CALLE AZAGADOR, Nº 44;03579;ORXETA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114903;RELLEU;CONSULTORIO;Pública;CALLE AJUNTAMENT, Nº 15;03578;RELLEU;;Alicante;;;sanitario;;1;2;atencion_primaria
+114904;SELLA;CONSULTORIO;Pública;PLAZA MAYOR, Nº 8;03579;SELLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114906;ALACANT / ALICANTE C/ GERONA;CENTRO DE SALUD;Pública;CALLE GERONA, Nº 24;03001;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114907;ALACANT / ALICANTE - SANTA FAZ;CENTRO DE SALUD;Pública;PLAZA SANTÍSIMA FAZ, Nº 7;03002;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114908;ALACANT / ALICANTE - HOSPITAL PROVINCIAL - PLÁ;CENTRO DE SALUD;Pública;CALLE DOCTOR SAPENA, S/N;03013;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114909;ALACANT / ALICANTE - JUAN XXIII;CENTRO DE SALUD;Pública;CALLE BARITONO PACO LA TORRE, S/N;03015;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114910;ALACANT / ALICANTE - CABO HUERTAS;CENTRO DE SALUD;Pública;CALLE ARPÓN, S/N;03540;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114911;ALACANT / ALICANTE - PLAYA DE SANT JOAN D'ALACANT;CONSULTORIO;Pública;AVENIDA BRUSELAS, Nº 19;03540;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114912;ALACANT / ALICANTE - VISTAHERMOSA;CONSULTORIO;Pública;AVENIDA DENIA (COMPLEJO VISTAHERMOSA), Nº 140;03016;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114913;C.S.I. EL CAMPELLO;CENTRO DE SALUD;Pública;AVENIDA GERMANÍAS, S/N;03560;CAMPELLO (EL);;Alicante;;;sanitario;;1;2;atencion_primaria
+114914;AIGÜES;CONSULTORIO;Pública;CALLE DOCTOR SAPENA, Nº 33;03569;AIGÜES;;Alicante;;;sanitario;;1;2;atencion_primaria
+114915;EL CAMPELLO - PLAYA DE MUCHAVISTA;CONSULTORIO;Pública;CALLE JUÁN DE LA CIERVA, Nº 19;03560;CAMPELLO (EL);;Alicante;;;sanitario;;1;2;atencion_primaria
+114916;JIJONA/XIXONA;CENTRO DE SALUD;Pública;PARTIDA DE SEGORB, S/N;03100;XIXONA/JIJONA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114917;TIBI;CONSULTORIO;Pública;CALLE ELS LLORERS, Nº 17;03109;TIBI;;Alicante;;;sanitario;;1;2;atencion_primaria
+114918;LA TORRE DE LES MAÇANES / TORREMANZANAS;CONSULTORIO;Pública;CASA DEL MÉDICO;03108;TORRE DE LES MAÇANES (LA)/TORREMANZANAS;;Alicante;;;sanitario;;1;2;atencion_primaria
+114919;MUTXAMEL;CENTRO DE SALUD;Pública;CALLE DEL MAR, S/N;03110;MUTXAMEL;;Alicante;;;sanitario;;1;2;atencion_primaria
+114920;MUTXAMEL - LA HUERTA;CONSULTORIO;Pública;CALLE DEL PINO, S/N;03110;MUTXAMEL;;Alicante;;;sanitario;;1;2;atencion_primaria
+114921;BUSOT;CONSULTORIO;Pública;CALLE MAJOR, Nº 3;03111;BUSOT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114922;SANT JOAN D´ALACANT;CENTRO DE SALUD;Pública;CALLE AUSIAS MARCH, S/N;03550;SANT JOAN D'ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114923;ASPE;CENTRO DE SALUD;Privada;CALLE LEPANTO, Nº 8;03680;ASPE;;Alicante;;;sanitario;;1;2;atencion_primaria
+114924;ORIHUELA - BARBARROJA;CONSULTORIO;Privada;C7 PÉREZ, S/N;03689;BARBARROJA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114925;HONDÓN DE LAS NIEVES;CONSULTORIO;Privada;CALLE VIRGEN DE LAS NIEVES, Nº 1;03688;FONDÓ DE LES NEUS (EL)/HONDÓN DE LAS NIEVES;;Alicante;;;sanitario;;1;2;atencion_primaria
+114926;HONDÓN DE LOS FRAILES;CONSULTORIO;Privada;AVENIDA ENRIQUE PASTOR, Nº 55;03689;HONDÓN DE LOS FRAILES;;Alicante;;;sanitario;;1;2;atencion_primaria
+114927;HONDÓN DE LAS NIEVES - LA CANALOSA;CONSULTORIO;Privada;AVENIDA EL SALVADOR, S/N;03688;CANALOSA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+114928;BIAR;CENTRO DE SALUD;Pública;CALLE LOS PASOS, Nº 6;03410;BIAR;;Alicante;;;sanitario;;1;2;atencion_primaria
+114929;BENEJAMA;CONSULTORIO;Pública;CALLE PRACTICANTE BELLOT, Nº2;03460;BENEIXAMA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114930;EL CAMP DE MIRRA / CAMPO DE MIRRA;CONSULTORIO;Pública;CALLE MÚSICO JOSÉ ALBERO, Nº 3;03469;CAMP DE MIRRA (EL)/CAMPO DE MIRRA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114931;CAÑADA;CONSULTORIO;Pública;CALLE PRÍNCIPE DE ASTURIAS, Nº 44;03409;CAÑADA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114932;ELDA - MARINA ESPAÑOLA;CENTRO DE SALUD;Pública;CALLE MARINA ESPAÑOLA, Nº 12;03600;ELDA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114933;ELDA - ACACIAS;CENTRO DE SALUD;Pública;AVENIDA DE LAS ACACIAS, Nº 31;03600;ELDA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114934;ELDA - AVDA. SAX;CONSULTORIO;Pública;AVENIDA DE SAX, S/N;03600;ELDA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114935;MONÓVAR/MONÒVER;CENTRO DE SALUD;Pública;CALLE DOCTOR DON ANTONIO RICO JARA, Nº 3;03640;MONÒVER/MONÓVAR;;Alicante;;;sanitario;;1;2;atencion_primaria
+114936;C.S.I. NOVELDA;CENTRO DE SALUD;Pública;CALLE VIRGEN DEL REMEDIO, Nº 114;03660;NOVELDA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114937;LA ROMANA;CONSULTORIO;Pública;CALLE CERVANTES, Nº 20;03669;ROMANA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+114938;GUADALEST;CONSULTORIO;Pública;CARRETERA DE ALCOI, S/N;03517;CASTELL DE GUADALEST (EL);;Alicante;;;sanitario;;1;2;atencion_primaria
+114939;LA ROMANA - L'ALGAYAT;CONSULTORIO;Pública;PARAJE L'ALGAYAT, S/N;03669;ALGAYAT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114940;PETRER I;CENTRO DE SALUD;Pública;CALLE CURA JESÚS ZARAGOZA, Nº 3;03610;PETRER;;Alicante;;;sanitario;;1;2;atencion_primaria
+114941;PETRER II;CENTRO DE SALUD;Pública;PLAZA PACO LÓPEZ PINA, Nº 5;03610;PETRER;;Alicante;;;sanitario;;1;2;atencion_primaria
+114942;ALGUEÑA;CONSULTORIO;Pública;CALLE RUPERTO CHAPI, Nº 7;03668;ALGUEÑA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114943;SAX;CENTRO DE SALUD;Pública;AVENIDA REYES CATÓLICOS, Nº 21;03630;SAX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114944;SALINAS;CONSULTORIO;Pública;CALLE ANTONIO MACHADO, Nº 15;03638;SALINAS;;Alicante;;;sanitario;;1;2;atencion_primaria
+114945;VILLENA I;CENTRO DE SALUD;Pública;CALLE SAN FRANCISCO, Nº 1;03400;VILLENA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114946;VILLENA II;CENTRO DE SALUD;Pública;AVENIDA DE LOS TOREROS, S/N;03400;VILLENA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114947;VILLENA - LA ENCINA;CONSULTORIO;Pública;AVENIDA CONSTITUCIÓN, Nº 80;03408;ENCINA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+114948;ALACANT / ALICANTE - CAMPOAMOR;CENTRO DE SALUD;Pública;PLAZA DE AMERICA, Nº 4;03010;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114949;ALACANT / ALICANTE - BABEL;CENTRO DE SALUD;Pública;CALLE FERNANDO MADROÑAL, Nº 13-15;03007;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114950;ALACANT / ALICANTE - SAN GABRIEL;CONSULTORIO;Pública;CALLE PEGO, esquina CARRETERA ELCHE/ELX;03008;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114951;ALACANT / ALICANTE - FLORIDA;CENTRO DE SALUD;Pública;CALLE FERNANDO MADROÑAL, Nº 9-11;03007;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114952;ALACANT / ALICANTE - REBOLLEDO;CONSULTORIO;Pública;PASEO MAYOR, S/N;03113;REBOLLEDO;;Alicante;;;sanitario;;1;2;atencion_primaria
+114953;ALACANT / ALICANTE - SAN BLAS;CENTRO DE SALUD;Pública;CALLE MAESTRO LATORRE, Nº 9;03005;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114954;ALACANT / ALICANTE - LOS ÁNGELES;CENTRO DE SALUD;Pública;CALLE LINARES, Nº 9;03009;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114955;ALACANT / ALICANTE - PARQUE LO MORANT;CENTRO DE SALUD;Pública;CALLE MAESTRO ALONSO, Nº 109;03010;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114956;ALACANT / ALICANTE - CIUDAD JARDÍN;CENTRO DE SALUD;Pública;CALLE DEL CALLEOT, Nº 2;03011;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114957;ALACANT / ALICANTE - VILLAFRANQUEZA;CONSULTORIO;Pública;CALLE CASTELAR, Nº 40;03112;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114958;AGOST;CENTRO DE SALUD;Pública;AVENIDA DE ALCOY, S/N;03698;AGOST;;Alicante;;;sanitario;;1;2;atencion_primaria
+114959;MONFORTE DEL CID;CENTRO DE SALUD;Pública;CALLE AGOST, Nº 52;03670;MONFORTE DEL CID;;Alicante;;;sanitario;;1;2;atencion_primaria
+114960;SAN VICENTE DEL RASPEIG I;CENTRO DE SALUD;Pública;PARTIDA CANASTELL, Nº 16;03690;SAN VICENTE DEL RASPEIG/SANT VICENT DEL RASPEIG;;Alicante;;;sanitario;;1;2;atencion_primaria
+114961;SAN VICENTE DEL RASPEIG II;CENTRO DE SALUD;Pública;AVENIDA ALICANTE, Nº 78;03690;SAN VICENTE DEL RASPEIG/SANT VICENT DEL RASPEIG;;Alicante;;;sanitario;;1;2;atencion_primaria
+114962;ALACANT / ALICANTE - LA CAÑADA;CONSULTORIO;Pública;CARRETERA LA ALCORAYA, Nº 118;03699;CAÑADA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+114963;SAN VICENTE DEL RASPEIG - COLEGIO SANTA ISABEL;CONSULTORIO;Pública;CALLE HAYGÓN, Nº 48;03690;SANT VICENT DEL RASPEIG/SAN VICENTE DEL;;Alicante;;;sanitario;;1;2;atencion_primaria
+114964;C.S.I. CREVILLENT;CENTRO DE SALUD;Privada;TRAVESÍA VEREDA FOTJES Y VIAL PARQUE, S/N;03330;CREVILLENT;;Alicante;;;sanitario;;1;2;atencion_primaria
+114965;CREVILLENT - EL REALENGO;CONSULTORIO;Privada;CALLE CANALS, S/N;03339;REALENGO (EL);;Alicante;;;sanitario;;1;2;atencion_primaria
+114966;CREVILLENT - SAN FELIPE NERI;CONSULTORIO;Privada;CALLE CURA GARCÍA BERNABÉ, S/N;03158;SAN FELIPE NERI;;Alicante;;;sanitario;;1;2;atencion_primaria
+114967;ELX / ELCHE -  EL TOSCAR;CENTRO DE SALUD;Privada;CALLE VICENTE FUENTES SANSANO, Nº 36;03205;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114968;ELX / ELCHE - CARRÚS;CENTRO DE SALUD;Privada;CALLE ALFREDO SÁNCHEZ TORRES, Nº 8;03206;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114969;ELX / ELCHE - EL RAVAL;CENTRO DE SALUD;Pública;CAMÍ DE FELIP, S/N;03203;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114970;ELX / ELCHE - ALTABIX;CENTRO DE SALUD;Pública;CALLE ANTONIO MORA FERRÁNDEZ, Nº 51;03202;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114971;ELX / ELCHE PLÀ;CENTRO DE SALUD;Privada;CALLE MANUEL ALCARAZ MORA, Nº 13;03204;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114972;ELX / ELCHE - LA FOIA;CONSULTORIO;Pública;CALLE TRANSVASE, Nº 32;03294;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114973;ELX / ELCHE - MARINA;CONSULTORIO;Pública;PARTIDA LA MARINA, Nº 283;03194;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114975;ELX / ELCHE - DOCTOR SAPENA;CENTRO DE SALUD;Privada;CALLE DOCTOR SAPENA, Nº 91;03201;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114976;ELX / ELCHE - DOCTOR ALBERTO GARCÍA;CONSULTORIO;Privada;CALLE JOSÉ Mª PEMAN, Nº 27;03201;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114977;ELX / ELCHE - SAN FERMÍN;CENTRO DE SALUD;Pública;CALLE JORGE JUAN, Nº 46 -BAJO;03201;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114978;ELX / ELCHE - PERLETA MAITINO;CONSULTORIO;Pública;AVENIDA DE PERLETA, Nº 16;03295;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114980;ELX / ELCHE LES BAIES;CONSULTORIO;Pública;CALLE MUTXOL, Nº 10;03292;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114981;ELX / ELCHE - LOS ARENALES;CONSULTORIO;Pública;AVENIDA SAN BARTOLOMÉ DE TIRAJANA, S/N;03195;ARENALES DEL SOL (LOS);;Alicante;;;sanitario;;1;2;atencion_primaria
+114982;ELX / ELCHE - TORRELLANO;CONSULTORIO;Pública;CALLE MAESTRO ANTONIO CUTILLAS, Nº 1;03320;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114983;ELX / ELCHE - VALVERDE;CONSULTORIO;Pública;AVENIDA VALVERDE ALTO POL-URBANIZACIÓN 31, S/N;03139;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+114984;PINÓS (EL)/PINOSO;CENTRO DE SALUD;Pública;CALLE MÉDICO JOSÉ PÉREZ OCHOA, Nº 2;03650;PINÓS (EL)/PINOSO;;Alicante;;;sanitario;;1;2;atencion_primaria
+114985;C.S.I. SANTA POLA;CENTRO DE SALUD;Pública;AVENIDA DE ALBACETE, S/N;03130;SANTA POLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114986;SANTA POLA - CASA DEL MAR (verano);CONSULTORIO;Pública;CALLE CANALEJAS, Nº 1;03130;SANTA POLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114987;SANTA POLA - GRAN ALACANT;CONSULTORIO;Pública;AVENIDA ESCANDINAVIA, Nº 31;03130;SANTA POLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114988;ALBATERA;CENTRO DE SALUD;Pública;CARRETERA DEL HONDÓN, S/N;03340;ALBATERA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114989;SAN ISIDRO;CONSULTORIO;Pública;CALLE MAYOR, S/N;03349;SAN ISIDRO;;Alicante;;;sanitario;;1;2;atencion_primaria
+114990;ALMORADÍ;CENTRO DE SALUD;Pública;CALLE MAYOR, Nº 110;03160;ALMORADÍ;;Alicante;;;sanitario;;1;2;atencion_primaria
+114991;ALGORFA;CONSULTORIO;Pública;CALLE SAN JOSÉ, S/N;03169;ALGORFA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114992;DAYA NUEVA;CONSULTORIO;Pública;CARRETERA DOLORES-ALMORADI (CALLES DINAMARCA Y NORUEGA), S/N;03159;DAYA NUEVA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114993;DAYA VIEJA;CONSULTORIO;Pública;CALLE GENERALÍSIMO, Nº 12;03177;DAYA VIEJA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114994;ALMORADÍ - HEREDADES;CONSULTORIO;Pública;AVENIDA LOS LLANOS, S/N;03160;HEREDADES (LAS);;Alicante;;;sanitario;;1;2;atencion_primaria
+114995;BIGASTRO;CENTRO DE SALUD;Pública;CALLE TOMÁS DE VILLANUEVA, S/N;03380;BIGASTRO;;Alicante;;;sanitario;;1;2;atencion_primaria
+114996;BENEJÚZAR;CONSULTORIO;Pública;CALLE SALVADOR DALÍ, Nº 64;03390;BENEJÚZAR;;Alicante;;;sanitario;;1;2;atencion_primaria
+114997;JACARILLA;CONSULTORIO;Pública;AVENIDA LA PAZ, S/N;03310;JACARILLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114998;CALLOSA DE SEGURA;CENTRO DE SALUD;Pública;CALLE TIERNO GALVÁN, Nº 19;03360;CALLOSA DE SEGURA;;Alicante;;;sanitario;;1;2;atencion_primaria
+114999;COX;CONSULTORIO;Pública;CALLE EL ESCORIAL, S/N;03350;COX;;Alicante;;;sanitario;;1;2;atencion_primaria
+115000;GRANJA DE ROCAMORA;CONSULTORIO;Pública;PLAZA ANTONIO MANRESA, Nº 1;03348;GRANJA DE ROCAMORA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115001;RAFAL;CONSULTORIO;Pública;CALLE DOCTOR MAZÓN, Nº 12;03369;RAFAL;;Alicante;;;sanitario;;1;2;atencion_primaria
+115002;REDOVÁN;CONSULTORIO;Pública;CALLE LAS ESCUELAS, Nº 2;03370;REDOVÁN;;Alicante;;;sanitario;;1;2;atencion_primaria
+115004;DOLORES;CENTRO DE SALUD;Pública;CALLE 22 DE DICIEMBRE, Nº 3;03150;DOLORES;;Alicante;;;sanitario;;1;2;atencion_primaria
+115005;CATRAL;CONSULTORIO;Pública;PLAZA DE ESPAÑA, Nº 1;03158;CATRAL;;Alicante;;;sanitario;;1;2;atencion_primaria
+115007;ORIHUELA - PLAZA DE LA SALUD;CENTRO DE SALUD;Pública;PLAZA DE LA SALUD, S/N;03300;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115008;ORIHUELA - MEDIA LEGUA;CONSULTORIO;Pública;CALLE CAMINO VIEJO DE CALLOSA, Nº 62;03300;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115009;ORIHUELA - EL ESCORRATEL;CONSULTORIO;Pública;CALLE EL ESCORRATEL, S/N;03317;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115010;ORIHUELA - LA APARECIDA;CONSULTORIO;Pública;CALLE LAS ESCUELAS, S/N;03311;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115011;ORIHUELA - LA CAMPANETA;CONSULTORIO;Pública;CALLE CAMINO VIEJO DE ALMORADÍ, Nº 51;03314;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115012;ORIHUELA - LA MATANZA;CONSULTORIO;Pública;CALLE LOS GARCÍAS, S/N;03316;PARROQUIA DE LA MATANZA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115013;ORIHUELA - LA MURADA;CONSULTORIO;Pública;PARTIDA DE DOÑA GLORIA, S/N;03315;MURADA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+115014;ORIHUELA - RINCÓN DE BONANZA;CONSULTORIO;Pública;CALLE LA CARRETERA, S/N;03311;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115015;ORIHUELA - SAN BARTOLOMÉ;CONSULTORIO;Pública;PARTIDA TRINITARIO FERRÁNDEZ, Nº 1;03314;SAN BARTOLOMÉ;;Alicante;;;sanitario;;1;2;atencion_primaria
+115016;ORIHUELA - VIRGEN DEL CAMINO;CONSULTORIO;Pública;CALLE VIRGEN DEL CAMINO, S/N;03315;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115017;ORIHUELA - BENFERRI;CONSULTORIO;Pública;CALLE LA CRUZ, Nº 22;03316;BENFERRI;;Alicante;;;sanitario;;1;2;atencion_primaria
+115018;ORIHUELA - ÁLVAREZ DE LA RIVA;CENTRO DE SALUD;Pública;AVENIDA PRÍNCIPE DE ASTURIAS, S/N;03300;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115020;ORIHUELA - CORRENTÍAS BAJAS;CONSULTORIO;Pública;CALLE VEREDA DON FAUSTINO, Nº 14;03189;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115021;ORIHUELA - HURCHILLO;CONSULTORIO;Pública;CALLE CONSULTORIO HURCHILLO, S/N;03313;HURCHILLO;;Alicante;;;sanitario;;1;2;atencion_primaria
+115022;ORIHUELA - L'ARNEVA;CONSULTORIO;Pública;AVENIDA DE ARNEVA, S/N;03312;ARNEVA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115023;ORIHUELA - LOS DESAMPARADOS;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, S/N;03312;DESAMPARADOS;;Alicante;;;sanitario;;1;2;atencion_primaria
+115024;ORIHUELA - MOLÍNS;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, S/N;03322;MOLÍNS;;Alicante;;;sanitario;;1;2;atencion_primaria
+115025;C.S.I. GUARDAMAR DEL SEGURA;CENTRO DE SALUD;Pública;CALLE MOVILENT, Nº 1;03140;GUARDAMAR DEL SEGURA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115026;GUARDAMAR DEL SEGURA - EL CAMPO;CONSULTORIO;Pública;CARRETERA GUARDAMAR / LOS MONTESINOS, Nº1111;03140;GUARDAMAR DEL SEGURA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115027;SAN FULGENCIO;CONSULTORIO;Pública;CALLE INFANTA LEONOR, Nº 36;03177;SAN FULGENCIO;;Alicante;;;sanitario;;1;2;atencion_primaria
+115028;LA MARINA - OASIS;CONSULTORIO;Pública;CALLE AMSTERDAM, S/N-URBANIZACIÓN LA MARINA;03177;SAN FULGENCIO;;Alicante;;;sanitario;;1;2;atencion_primaria
+115029;C.S.I. ROJALES;CENTRO DE SALUD;Pública;CALLE CONSTITUCIÓN, S/N;03170;ROJALES;;Alicante;;;sanitario;;1;2;atencion_primaria
+115030;BENIJÓFAR;CONSULTORIO;Pública;CALLE TORREVIEJA, Nº 15;03178;BENIJÓFAR;;Alicante;;;sanitario;;1;2;atencion_primaria
+115031;FORMENTERA DEL SEGURA - LOS PALACIOS;CONSULTORIO;Pública;CALLE ORIHUELA, S/N;03179;PALACIOS (LOS);;Alicante;;;sanitario;;1;2;atencion_primaria
+115032;FORMENTERA DEL SEGURA;CONSULTORIO;Pública;CALLE FEDERICO GARCIA LORCA, Nº 3;03179;FORMENTERA DEL SEGURA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115033;SANTA POLA - ISLA TABARCA;CONSULTORIO;Pública;CALLE IGLESIA, S/N;03130;SANTA POLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115035;C.S.I. TORREVIEJA - EL ACEQUIÓN;CENTRO DE SALUD;Pública;CALLE URBANO ARREGUI, Nº 6;03185;TORREVIEJA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115036;TORREVIEJA - LA MATA;CENTRO DE SALUD;Pública;AVENIDA DE HOLANDA, Nº 51;03188;TORREVIEJA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115037;TORREVIEJA - PATRICIO PÉREZ;CENTRO DE SALUD;Pública;CALLE PATRICIO PÉREZ, Nº 36;03181;TORREVIEJA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115038;C.S.I. PILAR DE LA HORADADA;CENTRO DE SALUD;Pública;CALLE VICENTE BLASCO IBAÑEZ, S/N;03190;PILAR DE LA HORADADA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115039;ORIHUELA COSTA;CENTRO DE SALUD;Pública;CALLE DEL MAR-VILLACOSTA I, Nº 1;03189;ORIHUELA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115041;PILAR DE HORADADA - MIL PALMERAS;CONSULTORIO;Pública;CALLE MIL PALMERAS, Nº 12;03191;PILAR DE LA HORADADA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115042;PILAR DE LA HORADADA - PINAR DE CAMPOVERDE;CONSULTORIO;Pública;AVENIDA DEL PINO, Nº 45;03191;PILAR DE LA HORADADA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115043;PILAR DE LA HORADADA - TORRE DE LA HORADADA;CONSULTORIO;Pública;CALLE MANUEL MOLINO, S/N;03190;PILAR DE LA HORADADA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115044;SAN MIGUEL DE SALINAS;CENTRO DE SALUD;Pública;CALLE DIECINUEVE DE ABRIL, S/N;03193;SAN MIGUEL DE SALINAS;;Alicante;;;sanitario;;1;2;atencion_primaria
+115045;LOS MONTESINOS;CONSULTORIO;Pública;CALLE DIEGO MONTESINOS, Nº 10;03187;MONTESINOS (LOS);;Alicante;;;sanitario;;1;2;atencion_primaria
+115046;ORIHUELA - TORREMENDO;CONSULTORIO;Pública;AVENIDA ORIHUELA, S/N;03313;TORREMENDO;;Alicante;;;sanitario;;1;2;atencion_primaria
+115047;ALCALÀ DE XIVERT;CENTRO DE SALUD;Pública;CALLE VILLANUEVA, Nº 1;12570;ALCALÀ DE XIVERT;;Castellón;;;sanitario;;1;2;atencion_primaria
+115048;ALCOSSEBRE;CONSULTORIO;Pública;CALLE SAN JOSÉ, S/N;12579;ALCOSSEBRE;;Castellón;;;sanitario;;1;2;atencion_primaria
+115049;SANTA MAGDALENA DE PULPIS;CONSULTORIO;Pública;PASEO LUIS TORRES MORERA, S/N;12597;SANTA MAGDALENA DE PULPIS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115050;C.S.I. BENICARLÓ;CENTRO DE SALUD;Pública;CALLE PEÑÍSCOLA, Nº 21;12580;BENICARLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115051;CÀLIG;CONSULTORIO;Pública;PLAZA DOCTOR QUIXAL, S/N;12589;CÀLIG;;Castellón;;;sanitario;;1;2;atencion_primaria
+115052;PEÑÍSCOLA;CENTRO DE SALUD;Pública;CALLE ULLAL DE L'ESTANY, Nº 6;12598;PENÍSCOLA/PEÑÍSCOLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115053;FORCALL;CENTRO DE SALUD;Pública;CALLE EXTRAMUROS, S/N;12310;FORCALL;;Castellón;;;sanitario;;1;2;atencion_primaria
+115054;CINCTORRES;CONSULTORIO;Pública;CALLE LES SERRES, Nº 1;12318;CINCTORRES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115055;LA MATA;CONSULTORIO;Pública;CARRETERA CANTAVIEJA, Nº 3;12312;MATA DE MORELLA (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115056;OLOCAU DEL REY;CONSULTORIO;Pública;PLAZA DE L´ AJUNTAMENT, S/N;12312;OLOCAU DEL REY;;Castellón;;;sanitario;;1;2;atencion_primaria
+115057;ORTELLS;CONSULTORIO;Pública;CALLE PLAZA, S/N;12311;ORTELLS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115058;PALANQUES;CONSULTORIO;Pública;CALLE DEL COLL, Nº 3;12311;PALANQUES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115059;PORTELL DE MORELLA;CONSULTORIO;Pública;PLAZA DE L´ AJUNTAMENT, S/N;12318;PORTELL DE MORELLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115060;TODOLELLA;CONSULTORIO;Pública;CALLE DE L´ARC, Nº 5;12312;TODOLELLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115061;VILLORES;CONSULTORIO;Pública;CALLE DE LA FONT, S/N;12312;VILLORES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115062;ZORITA DEL MAESTRAZGO;CONSULTORIO;Pública;CALLE BAJA, Nº 18 BAJO;12311;ZORITA DEL MAESTRAZGO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115063;MORELLA;CENTRO DE SALUD;Pública;PLAZA SAN MIGUEL, Nº 1;12300;MORELLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115064;CHIVA DE MORELLA;CONSULTORIO;Pública;CALLE MAYOR, S/N;12314;XIVA DE MORELLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115065;HERBERS;CONSULTORIO;Pública;CALLE HORNO, Nº 27;12317;HERBERS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115067;VALLIBONA;CONSULTORIO;Pública;PLAZA DE SANT ANTONI, S/N;12315;VALLIBONA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115068;SANT MATEU;CENTRO DE SALUD;Pública;AVENIDA CONSTITUCIÓN, Nº 29;12170;SANT MATEU;;Castellón;;;sanitario;;1;2;atencion_primaria
+115069;CATÍ;CONSULTORIO;Pública;CALLE LES ESCOLES, Nº 13;12513;CATÍ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115070;CERVERA DEL MAESTRE;CONSULTORIO;Pública;CALLE OBISPO MARIMÓN, S/N;12578;CERVERA DEL MAESTRE;;Castellón;;;sanitario;;1;2;atencion_primaria
+115071;CHERT/XERT;CONSULTORIO;Pública;CALLE CAMINO NUEVO, S/N;12360;CHERT/XERT;;Castellón;;;sanitario;;1;2;atencion_primaria
+115072;LA SALZADELLA;CONSULTORIO;Pública;AVENIDA DANIEL MONTULL, Nº 6;12186;SALZADELLA (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115073;TRAIGUERA;CENTRO DE SALUD;Pública;PLAZA CONSTITUCIÓN, Nº 24;12330;TRAIGUERA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115074;BALLESTAR;CONSULTORIO;Pública;CALLE TRASCASA, Nº 2;12599;BALLESTAR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115075;BOJAR;CONSULTORIO;Pública;CALLE DEL SOL, S/N;12599;BOIXAR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115076;CANET LO ROIG;CONSULTORIO;Pública;CALLE VINARÒS, Nº 15;12350;CANET LO ROIG;;Castellón;;;sanitario;;1;2;atencion_primaria
+115077;CASTELL DE CABRES;CONSULTORIO;Pública;CALLE MAJOR, S/N;12319;CASTELL DE CABRES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115078;LA POBLA DE BENIFASSÀ - FREDES;CONSULTORIO;Pública;CALLE MAYOR, Nº 3;12599;FREDES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115079;C.S.I. TORREVIEJA - LA LOMA;CENTRO DE SALUD;Pública;CALLE VIRGEN DEL MAR, S/N;03183;TORREVIEJA;;Alicante;;;sanitario;;1;2;atencion_primaria
+115080;LA JANA;CONSULTORIO;Pública;CALLE XERT, Nº 50;12340;JANA (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115081;LA POBLA DE BENIFASSÀ;CONSULTORIO;Pública;CALLE MAJOR, Nº 13;12599;POBLA DE BENIFASSÀ (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115082;ROSSELL;CONSULTORIO;Pública;CALLE MAESTRA SAINZ, Nº 31;12511;ROSSELL;;Castellón;;;sanitario;;1;2;atencion_primaria
+115083;SANT JORDI/SAN JORGE;CONSULTORIO;Pública;CALLE DIEZMO, Nº 1;12320;SANT JORDI/SAN JORGE;;Castellón;;;sanitario;;1;2;atencion_primaria
+115084;SAN RAFAEL DEL RÍO;CONSULTORIO;Pública;CALLE SALVADOR PONS, Nº 20;12510;SAN RAFAEL DEL RÍO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115085;ATZENETA DEL MAESTRAT;CENTRO DE SALUD;Pública;CALLE MOSÉN RICARDO MIRALLES, Nº 14;12132;ATZENETA DEL MAESTRAT;;Castellón;;;sanitario;;1;2;atencion_primaria
+115086;BENAFIGOS;CONSULTORIO;Pública;PLAZA MAYOR, Nº 1;12134;BENAFIGOS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115088;CHODOS/XODOS;CONSULTORIO;Pública;CALLE MAJOR, Nº1;12134;CHODOS/XODOS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115089;ALBOCÀSSER;CENTRO DE SALUD;Pública;CALLE LA HUERTA, Nº 22;12140;ALBOCÀSSER;;Castellón;;;sanitario;;1;2;atencion_primaria
+115090;BENASSAL;CONSULTORIO;Pública;AVENIDA MONFERRER, S/N;12160;BENASSAL;;Castellón;;;sanitario;;1;2;atencion_primaria
+115091;CULLA;CONSULTORIO;Pública;CALLE SAN LUIS, S/N;12163;CULLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115092;LA TORRE D´EN BESORA;CONSULTORIO;Pública;CALLE BAJO VILA, S/N;12161;TORRE D'EN BESORA (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115093;LA SERRATELLA;CONSULTORIO;Pública;PLAZA, Nº 4;12184;SERRATELLA (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115094;VILAR DE CANES;CONSULTORIO;Pública;PLAZA IGLESIA, Nº 4;12162;VILAR DE CANES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115095;L'ALCORA;CENTRO DE SALUD;Pública;CALLE EXCMA DIPUTACIÓN, S/N;12110;ALCORA (L');;Castellón;;;sanitario;;1;2;atencion_primaria
+115096;COSTUR;CONSULTORIO;Pública;PLAZA MAYOR, S/N;12119;COSTUR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115097;FIGUEROLES;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, Nº 1;12122;FIGUEROLES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115098;L´ALCORA, LA FOIA;CONSULTORIO;Pública;CALLE EL SOL, S/N;12121;COSTUR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115099;SANT JOAN DE MORÓ;CONSULTORIO;Pública;CALLE CERVANTES, Nº 10;12130;SANT JOAN DE MORÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115100;ALMAZORA/ALMASSORA;CENTRO DE SALUD;Pública;CALLE SAN PEDRO, S/N;12550;ALMASSORA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115101;CASTELLÓN DE LA PLANA - BARRANQUET;CENTRO DE SALUD;Pública;CALLE LLARG, Nº 70;12004;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115102;BENICASIM / BENICÀSSIM;CENTRO DE SALUD;Pública;CALLE ESTADI, S/N;12560;BENICASIM;;Castellón;;;sanitario;;1;2;atencion_primaria
+115103;OROPESA DEL MAR/ORPESA;CENTRO DE SALUD;Pública;AVENIDA TORREBLANCA, Nº 14;12594;OROPESA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115104;BENLLOCH;CENTRO DE SALUD;Pública;CALLE LIBERTAD, S/N;12181;BENLLOC;;Castellón;;;sanitario;;1;2;atencion_primaria
+115105;SIERRA ENGARCERÁN - ELS ROSILDOS;CONSULTORIO;Pública;AVENIDA CONSTITUCIÓN, S/N;12164;ROSILDOS (ELS);;Castellón;;;sanitario;;1;2;atencion_primaria
+115106;SIERRA ENGARCERÁN - ELS IBARSOS;CONSULTORIO;Pública;PLAZA MAYOR, Nº 1;12166;IBARSOS (ELS);;Castellón;;;sanitario;;1;2;atencion_primaria
+115107;SIERRA ENGARCERÁN;CONSULTORIO;Pública;CALLE HERMINIO SALVADOR, Nº 3;12182;SIERRA ENGARCERÁN;;Castellón;;;sanitario;;1;2;atencion_primaria
+115108;TORRE ENDOMÉNECH;CONSULTORIO;Pública;CALLE PRIMO DE RIVERA, Nº 1;12184;TORRE D'EN DOMÉNEC (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115109;VILANOVA D´ALCOLEA;CONSULTORIO;Pública;CALLE MAYOR, S/N;12183;VILANOVA D'ALCOLEA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115110;CASTELLÓN DE LA PLANA - SANT AGUSTÍ;CENTRO DE SALUD;Pública;AVENIDA DIPUTACIÓN, S/N;12004;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115111;BORRIOL;CENTRO DE SALUD;Pública;AVENIDA ZARAGOZA, S/N;12190;CASTELLÓN;;Castellón;;;sanitario;;1;2;atencion_primaria
+115113;CASTELLÓN DE LA PLANA - PINTOR SOROLLA;CENTRO DE SALUD;Pública;PLAZA PINTOR SOROLLA, Nº 1;12006;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115114;CASTELLÓN DE LA PLANA - BENADRESA;CONSULTORIO;Pública;CALLE CUADRA BREVA, S/N;12006;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115115;CASTELLÓN DE LA PLANA - GRUPO REYES;CONSULTORIO;Pública;CALLE MAESTRO GUERRERO, S/N;12006;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115116;CASTELLÓN DE LA PLANA - LA SALERA;CONSULTORIO;Pública;CALLE CUADRA SALERA, S/N;12006;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115117;CASTELLÓN DE LA PLANA - SAN LORENZO;CONSULTORIO;Pública;CALLE TOSSAL DEL REI, Nº 7;12006;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115118;C.S.I. CASTELLÓN DE LA PLANA - GRAN VÍA;CENTRO DE SALUD;Pública;CALLE GRAN VÍA TÁRREGA MONTE BLANCO, S/N;12006;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115119;CASTELLÓN DE LA PLANA - 9 D'OCTUBRE;CENTRO DE SALUD;Pública;CALLE TRULLOLS, Nº3;12001;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115120;CASTELLÓN DE LA PLANA - RAFALAFENA;CENTRO DE SALUD;Pública;CALLE MONCÓFAR, Nº 39;12003;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115122;CASTELLÓN DE LA PLANA - PALLETER;CENTRO DE SALUD;Pública;PLAZA PALLETER, S/N;12005;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115124;CASTELLÓN DE LA PLANA - EL GRAO;CONSULTORIO;Pública;CALLE CHURRUCA, Nº13;12100;GRAU (EL);;Castellón;;;sanitario;;1;2;atencion_primaria
+115125;CASTILLO DE VILLAMALEFA;CONSULTORIO;Pública;CALLE HORNO, S/N;12123;CASTILLO DE VILLAMALEFA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115126;CORTES DE ARENOSO;CONSULTORIO;Pública;CALLE MAYOR, S/N;12127;CORTES DE ARENOSO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115127;VINARÒS;CENTRO DE SALUD;Pública;CALLE ARZIPRESTE BONO, Nº 22;12500;VINARÒS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115128;CORTES DE ARENOSO-SAN VICENTE;CONSULTORIO;Pública;CALLE MIGUEL GARRIDO MARÍN, Nº 1;12127;SAN VICENTE;;Castellón;;;sanitario;;1;2;atencion_primaria
+115129;VILLAHERMOSA DEL RÍO;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, Nº 5;12124;VILLAHERMOSA DEL RÍO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115130;ZUCAINA;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, Nº 1;12125;ZUCAINA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115131;LA VALL D'ALBA;CENTRO DE SALUD;Pública;CALLE SENIETA, S/N;12194;VALL D'ALBA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115132;CABANES;CONSULTORIO;Pública;CALLE HOSPITAL, Nº 11;12180;CABANES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115133;LA POBLA TORNESA;CONSULTORIO;Pública;CALLE MOLÍ DE FOC, Nº 10;12191;POBLA TORNESA (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115134;LES USERES / USERAS;CONSULTORIO;Pública;PLAZA DEL AYUNTAMIENTO, S/N;12118;USERAS/USERES (LES);;Castellón;;;sanitario;;1;2;atencion_primaria
+115135;VILAFAMÉS;CONSULTORIO;Pública;CALLE GERMANES MAS, Nº 10;12192;VILAFAMÉS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115136;ARES DEL MAESTRE;CONSULTORIO;Pública;PL IGLESIA, Nº 1;12165;ARES DEL MAESTRAT;;Castellón;;;sanitario;;1;2;atencion_primaria
+115137;CASTELLFORT;CONSULTORIO;Pública;CALLE ENSEÑANZA, S/N;12159;CASTELLFORT;;Castellón;;;sanitario;;1;2;atencion_primaria
+115138;VILLAFRANCA DEL CID;CENTRO DE SALUD;Pública;CALLE PORTELL, Nº 1;12150;VILAFRANCA/VILLAFRANCA DEL CID;;Castellón;;;sanitario;;1;2;atencion_primaria
+115139;LES COVES DE VINROMÀ;CENTRO DE SALUD;Pública;CALLE TRAVESÍA, Nº 1;12185;COVES DE VINROMÀ (LES);;Castellón;;;sanitario;;1;2;atencion_primaria
+115140;TÍRIG;CONSULTORIO;Pública;CALLE ENSEÑANZA, S/N;12179;TÍRIG;;Castellón;;;sanitario;;1;2;atencion_primaria
+115141;TORREBLANCA;CENTRO DE SALUD;Pública;CALLE GALICIA, Nº 36;12596;TORREBLANCA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115142;LA RIBERA DE CABANES;CONSULTORIO;Pública;CALLE AMBULATORIO, Nº 3;12595;CABANES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115143;ARTANA;CENTRO DE SALUD;Pública;AVENIDA SIERRA ESPADÁN, Nº 126;12527;ARTANA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115144;AÍN;CONSULTORIO;Pública;PLAZA SORRIBES FUSTER, Nº 126;12222;AÍN;;Castellón;;;sanitario;;1;2;atencion_primaria
+115145;ESLIDA;CONSULTORIO;Pública;CALLE FRANCISCO MONDRAGÓN, Nº 2;12528;ESLIDA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115146;BETXÍ;CENTRO DE SALUD;Pública;CALLE DOCTOR VICENTE ORTELLS, Nº 1;12549;BETXÍ;;Castellón;;;sanitario;;1;2;atencion_primaria
+115147;C.S.I. BURRIANA II;CENTRO DE SALUD;Pública;AVENIDA UNIÓN EUROPEA, Nº 58;12530;BORRIANA/BURRIANA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115148;ALQUERÍAS DEL NIÑO PERDIDO;CONSULTORIO;Pública;CALLE CAIXER, S/N;12539;ALQUERÍAS DEL NIÑO PERDIDO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115149;BURRIANA - PUERTO;CONSULTORIO;Pública;AVENIDA MEDITERRÁNEO, Nº 33 BAJO;12530;BORRIANA/BURRIANA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115150;MONTANEJOS;CENTRO DE SALUD;Pública;CARRETERA DE VALENCIA, Nº 50;12448;MONTANEJOS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115151;ARAÑUEL;CONSULTORIO;Pública;CALLE SAN MIGUEL, Nº 1;12232;ARAÑUEL;;Castellón;;;sanitario;;1;2;atencion_primaria
+115152;CIRAT;CONSULTORIO;Pública;CALLE HERAS, Nº 1;12231;CIRAT;;Castellón;;;sanitario;;1;2;atencion_primaria
+115153;EL TORMO;CONSULTORIO;Pública;AVENIDA PRÍNCIPE ESPAÑA, S/N;12232;TORMO (EL);;Castellón;;;sanitario;;1;2;atencion_primaria
+115154;MONTÁN;CONSULTORIO;Pública;CALLE CALVO SOTELO, Nº 1;12447;MONTÁN;;Castellón;;;sanitario;;1;2;atencion_primaria
+115155;PUEBLA DE ARENOSO;CONSULTORIO;Pública;AVENIDA SAN MIGUEL, Nº 1;12428;PUEBLA DE ARENOSO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115156;NULES;CENTRO DE SALUD;Pública;AVENIDA JAUME I, S/N;12520;NULES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115157;LA VILAVELLA;CONSULTORIO;Pública;CALLE SANTA BÁRBARA, S/N;12526;VILAVELLA (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115158;MASCARELL;CONSULTORIO;Pública;CALLE MAYOR, Nº 8;12529;MASCARELL;;Castellón;;;sanitario;;1;2;atencion_primaria
+115159;MONCOFA;CONSULTORIO;Pública;AVENIDA DIPUTACIÓN, S/N;12593;PUEBLO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115160;ONDA I;CENTRO DE SALUD;Pública;CALLE BALMES, S/N;12200;ONDA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115161;FANZARA;CONSULTORIO;Pública;PLAZA CAUDILLO, Nº1;12230;FANZARA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115162;LUDIENTE;CONSULTORIO;Pública;CALLE MAESTRO BALLESTER, Nº3;12123;LUDIENTE;;Castellón;;;sanitario;;1;2;atencion_primaria
+115163;LUDIENTE - GIRABA DE ABAJO;CONSULTORIO;Pública;CALLE GIRABA DE ABAJO, S/N;12123;GIRABA DE ABAJO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115164;RIBESALBES;CONSULTORIO;Pública;CALLE CASTELLÓ, Nº 5;12210;RIBESALBES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115165;TOGA;CONSULTORIO;Pública;CALLE MIGUEL DE CERVANTES, S/N;12230;TOGA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115166;TORRECHIVA;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, Nº 2;12232;TORRECHIVA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115167;VALLAT;CONSULTORIO;Pública;CALLE ALTA, S/N;12230;VALLAT;;Castellón;;;sanitario;;1;2;atencion_primaria
+115168;TALES;CENTRO DE SALUD;Pública;AVENIDA MONTI, S/N;12221;TALES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115169;ALCUDIA DE VEO;CONSULTORIO;Pública;CALLE LA FUENTE, Nº 5;12222;ALCUDIA DE VEO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115170;AYÓDAR;CONSULTORIO;Pública;PLAZA MAYOR, Nº1;12224;AYÓDAR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115171;LLUCENA - LUCENA DEL CID;CENTRO DE SALUD;Pública;PLAZA DE ESPAÑA, Nº 22;12120;LLUCENA/LUCENA DEL CID;;Castellón;;;sanitario;;1;2;atencion_primaria
+115172;FUENTES DE AYÓDAR;CONSULTORIO;Pública;PLAZA SALVADOR SEGARRA, Nº 3;12225;FUENTES DE AYÓDAR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115173;SUERAS/SUERA;CONSULTORIO;Pública;CALLE MAYOR, Nº 1;12223;SUERAS/SUERA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115174;TORRALBA DEL PINAR;CONSULTORIO;Pública;CALLE IGLESIA, Nº 8;12225;TORRALBA DEL PINAR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115175;VEO;CONSULTORIO;Pública;CALLE EN MEDIO, S/N;12222;VEO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115176;VILLAMALUR;CONSULTORIO;Pública;CALLE EN MEDIO, Nº 5;12224;VILLAMALUR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115177;C.S.I. LA VALL D'UIXÓ;CENTRO DE SALUD;Pública;CALLE OCTAVI TEN, Nº 18;12600;VALL D'UIXÓ (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115178;LA VALL D'UIXÓ 2;CENTRO DE SALUD;Pública;CARRETERA ANFONDEGUILLA, S/N;12600;VALL D'UIXÓ (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115179;ALFONDEGUILLA;CONSULTORIO;Pública;CALLE SEQUÍA, Nº 18;12609;ALFONDEGUILLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115180;VILA-REAL BOVILA;CENTRO DE SALUD;Pública;CALLE VILANOVA I LA GELTRÚ, S/N;12540;VILA-REAL;;Castellón;;;sanitario;;1;2;atencion_primaria
+115181;VILA-REAL II CARINYENA;CENTRO DE SALUD;Pública;CALLE ILLES COLUMBRETES, S/N;12540;CARINYENA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115183;ALMENARA;CENTRO DE SALUD;Pública;CALLE SANCHIS GUARNER, Nº 2;12590;ALMENARA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115184;PLAYA DE ALMENARA;CONSULTORIO;Pública;CALLE GRAVINA, S/N;12590;PLATJA D'ALMENARA CASABLANCA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115185;CHILCHES/XILXES;CONSULTORIO;Pública;ARQUITECTO ROMANÍ, Nº 2;12592;CHILCHES/XILXES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115186;LA LLOSA;CONSULTORIO;Pública;CALLE SAN FELIP NERI, Nº 5;12591;LLOSA (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+115187;ESTIVELLA;CENTRO DE SALUD;Pública;CALLE SEGORBE, S/N;46590;ESTIVELLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115188;ALBALAT DELS TARONGERS;CONSULTORIO;Pública;CALLE RONDA NORTE, S/N;46591;ALBALAT DELS TARONGERS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115189;ALFARA DE LA BARONIA;CONSULTORIO;Pública;CALLE VALENCIA, Nº 8;46594;ALFARA DE LA BARONIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115190;ALGAR DE PALÀNCIA;CONSULTORIO;Pública;CALLE REI JAUME I, S/N;46593;ALGAR DE PALÀNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115191;ALGÍMIA D'ALFARA;CONSULTORIO;Pública;CALLE GLORIETA, Nº 2;46148;ALGÍMIA D'ALFARA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115192;GILET;CONSULTORIO;Pública;CALLE PUJADA DE L´ERMITA, Nº 1;46149;GILET;;Valencia;;;sanitario;;1;2;atencion_primaria
+115193;SEGART;CONSULTORIO;Pública;PLAZA MAYOR, S/N;46592;SEGART;;Valencia;;;sanitario;;1;2;atencion_primaria
+115194;TORRES TORRES;CONSULTORIO;Pública;CALLE LA VIRGEN, S/N;46148;TORRES TORRES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115195;PETRES;CONSULTORIO;Pública;CALLE SAGUNTO, Nº 3;46501;PETRÉS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115196;FAURA;CENTRO DE SALUD;Pública;CALLE DOCTOR FLEMING, Nº 8;46511;FAURA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115197;BENAVITES;CONSULTORIO;Pública;CALLE LES PARRES, S/N;46510;BENAVITES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115198;BENIFAIRÓ DE LES VALLS;CONSULTORIO;Pública;CALLE JESÚS BALAZÁ, Nº 4;46511;BENIFAIRÓ DE LES VALLS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115199;QUART DE LES VALLS;CONSULTORIO;Pública;CALLE SANTÍSIMO CRISTO, Nº 76;46510;QUART DE LES VALLS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115200;QUARTELL;CONSULTORIO;Pública;CALLE SAN JOSÉ, Nº 30;46510;QUARTELL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115201;PUÇOL;CENTRO DE SALUD;Pública;CALLE MOLÍ, S/N;46530;PUÇOL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115202;PUERTO DE SAGUNTO/SAGUNT I;CENTRO DE SALUD;Pública;CALLE PERIODISTA AZZATI, S/N;46520;PUERTO (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+115203;CANET D'EN BERENGUER;CONSULTORIO;Pública;CALLE CONSTITUCIÓ, Nº 24;46529;CANET D'EN BERENGUER;;Valencia;;;sanitario;;1;2;atencion_primaria
+115204;CANET D'EN BERENGUER - PLAYA;CONSULTORIO;Pública;CALLE MARE NOSTRUM, Nº 59 BAJO;46529;CANET D'EN BERENGUER;;Valencia;;;sanitario;;1;2;atencion_primaria
+115205;PUERTO DE SAGUNTO/SAGUNT EL BALADRE;CONSULTORIO;Pública;CALLE GENERALIDAD, S/N;46520;PUERTO (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+115206;EL PUIG;CENTRO DE SALUD;Pública;CALLE PROGRÉS, Nº 15;46540;PUIG DE SANTA MARIA (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+115207;SAGUNTO;CENTRO DE SALUD;Pública;AVENIDA SANTOS PATRONOS, Nº 81-TRAS;46500;SAGUNT/SAGUNTO;;Valencia;;;sanitario;;1;2;atencion_primaria
+115208;SAGUNTO/SAGUNT - ALMARDA;CONSULTORIO;Pública;CALLE CATARROJA, Nº 9;46529;ALMARDÁ;;Valencia;;;sanitario;;1;2;atencion_primaria
+115209;SAGUNTO/SAGUNT RAVAL;CONSULTORIO;Pública;PLAZA BLASCO IBAÑEZ, Nº4;46500;SAGUNT/SAGUNTO;;Valencia;;;sanitario;;1;2;atencion_primaria
+115210;ALTURA;CONSULTORIO;Pública;CALLE BRUNO SEBASTIÁN, Nº 7;12410;ALTURA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115211;ALGIMIA DE ALMONACID;CONSULTORIO;Pública;PLAZA AYUNTAMIENTO, Nº 27;12414;ALGIMIA DE ALMONACID;;Castellón;;;sanitario;;1;2;atencion_primaria
+115212;ALMEDÍJAR;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, Nº 16;12413;ALMEDÍJAR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115214;CASTELLNOVO;CONSULTORIO;Pública;CALLE EL SECANO, Nº 1;12413;CASTELLNOVO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115215;GAIBIEL;CONSULTORIO;Pública;CALLE CONSTITUCIÓN, Nº 3;12415;GAIBIEL;;Castellón;;;sanitario;;1;2;atencion_primaria
+115216;GELDO;CONSULTORIO;Pública;AVENIDA CASTELLÓN, S/N;12412;GELDO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115217;MATET;CONSULTORIO;Pública;CALLE SAN MIGUEL, Nº 16;12415;MATET;;Castellón;;;sanitario;;1;2;atencion_primaria
+115218;NAVAJAS;CONSULTORIO;Pública;CALLE VICENTE MONTES, S/N;12470;NAVAJAS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115219;SEGORBE - PEÑALBA;CONSULTORIO;Pública;CALLE GELDO, S/N;12400;PEÑALBA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115220;VALL DE ALMONACID;CONSULTORIO;Pública;PLAZA DE LA IGLESIA, S/N;12414;VALL DE ALMONACID;;Castellón;;;sanitario;;1;2;atencion_primaria
+115221;VIVER;CENTRO DE SALUD;Pública;AVENIDA MARIANÉ, S/N;12460;VIVER;;Castellón;;;sanitario;;1;2;atencion_primaria
+115222;BARRACAS;CONSULTORIO;Pública;CALLE VALENCIA, Nº 2;12420;BARRACAS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115223;BEJÍS;CONSULTORIO;Pública;CALLE VIRGEN DE LORETO, Nº 17;12430;BEJÍS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115224;BENAFER;CONSULTORIO;Pública;CALLE ERAS, S/N;12449;BENAFER;;Castellón;;;sanitario;;1;2;atencion_primaria
+115225;TORO (EL);CONSULTORIO;Pública;PLAZA IGLESIA, S/N;12429;TORO (EL);;Castellón;;;sanitario;;1;2;atencion_primaria
+115226;FUENTE LA REINA;CONSULTORIO;Pública;CALLE MAYOR, S/N;12428;FUENTE LA REINA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115227;HIGUERAS;CONSULTORIO;Pública;PLAZA IGLESIA, S/N;12449;HIGUERAS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115228;JÉRICA;CONSULTORIO;Pública;CALLE ARENACHOS, S/N;12450;JÉRICA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115229;JÉRICA - NOVALICHES;CONSULTORIO;Pública;CALLE NOVALICHES, S/N;12450;NOVALICHES;;Castellón;;;sanitario;;1;2;atencion_primaria
+115230;PAVÍAS;CONSULTORIO;Pública;CALLE MAYOR, S/N;12449;PAVÍAS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115231;PINA DE MONTALGRAO;CONSULTORIO;Pública;CALLE HOSPITAL, Nº 1;12429;PINA DE MONTALGRAO;;Castellón;;;sanitario;;1;2;atencion_primaria
+115232;SACAÑET;CONSULTORIO;Pública;CALLE NUEVA, Nº 4;12469;SACAÑET;;Castellón;;;sanitario;;1;2;atencion_primaria
+115233;TERESA;CONSULTORIO;Pública;CALLE ENMEDIO, Nº 13;12469;TERESA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115234;TORÁS;CONSULTORIO;Pública;CALLE VIVER, Nº 7;12431;TORÁS;;Castellón;;;sanitario;;1;2;atencion_primaria
+115235;VILLANUEVA DE VIVER;CONSULTORIO;Pública;CALLE SAN ISIDRO LABRADOR, Nº 15;12428;VILLANUEVA DE VIVER;;Castellón;;;sanitario;;1;2;atencion_primaria
+115236;SONEJA;CENTRO DE SALUD;Pública;CALLE MAYOR, Nº 72-B;12480;SONEJA;;Castellón;;;sanitario;;1;2;atencion_primaria
+115237;AZUÉBAR;CONSULTORIO;Pública;PLAZA IGLESIA, Nº 25;12490;AZUÉBAR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115238;CHÓVAR;CONSULTORIO;Pública;CALLE POZO, Nº 3;12499;CHÓVAR;;Castellón;;;sanitario;;1;2;atencion_primaria
+115239;SOT DE FERRER;CONSULTORIO;Pública;CALLE SANT CRISTOFOL, Nº 4;12489;SOT DE FERRER;;Castellón;;;sanitario;;1;2;atencion_primaria
+115240;ALBORAYA;CENTRO DE SALUD;Pública;CALLE ELS FURS, S/N;46120;ALBORAIA/ALBORAYA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115241;ALBORAYA - RACO DE SANT LLORENS;CONSULTORIO;Pública;CALLE RACÓ DE SAN LLORENS, Nº 10;46120;ALBORAIA/ALBORAYA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115242;ALBORAYA LA PATACONA;CONSULTORIO;Pública;CALLE MAR MENOR, S/N;46129;ALBORAIA/ALBORAYA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115243;ALBORAYA PORT SAPLAYA;CONSULTORIO;Pública;PLAZA DE LA SEÑORÍA, Nº 4;46128;PORT SAPLAYA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115244;ALMÀSSERA;CENTRO DE SALUD;Pública;AVENIDA DE AUSIAS MARCH, Nº 1;46132;ALMÀSSERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115245;BONREPÒS I MIRAMBELL;CONSULTORIO;Pública;PL DEL HOGAR DEL LLAR, S/N;46131;BONREPÒS I MIRAMBELL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115246;FOIOS;CENTRO DE SALUD;Pública;AVENIDA AUSIAS MARCH, S/N;46134;FOIOS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115247;ALBALAT DELS SORELLS;CONSULTORIO;Pública;CALLE GRAN VÍA, S/N;46135;ALBALAT DELS SORELLS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115248;VINALESA;CONSULTORIO;Pública;CALLE LA FILA, S/N;46114;VINALESA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115249;MASSAMAGRELL;CENTRO DE SALUD;Pública;CALLE MIGUEL SERVET, Nº 48;46130;MASSAMAGRELL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115250;MASSAMAGRELL - BARRIO DE LA MAGDALENA;CONSULTORIO;Pública;CALLE SAN FELIX, Nº 2;46130;MASSAMAGRELL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115251;LA POBLA DE FARNALS;CONSULTORIO;Pública;CALLE RAMONET EL TRAQUER, Nº 18;46137;POBLA DE FARNALS (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+115252;LA POBLA DE FARNALS - PLAYA;CONSULTORIO;Pública;AVENIDA NEPTUNO, EDIFICIO DABAS A, BAJO;46137;POBLA DE FARNALS (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+115253;MELIANA;CENTRO DE SALUD;Pública;CALLE EDUARDO ROMERO, Nº 1;46133;MELIANA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115254;MUSEROS;CENTRO DE SALUD;Pública;AVENIDA PAÍS VALENCIÁ, S/N;46136;MUSEROS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115255;ALBUIXECH;CONSULTORIO;Pública;CALLE MAYOR, Nº 54;46550;ALBUIXECH;;Valencia;;;sanitario;;1;2;atencion_primaria
+115256;MASSALFASSAR;CONSULTORIO;Pública;CALLE PROGRESO, Nº 1;46560;MASSALFASSAR;;Valencia;;;sanitario;;1;2;atencion_primaria
+115257;CAUDIEL;CONSULTORIO;Pública;CALLE NICASIO BENLLOCH, Nº 4;12440;CAUDIEL;;Castellón;;;sanitario;;1;2;atencion_primaria
+115258;RAFELBUNYOL / RAFELBUÑOL;CENTRO DE SALUD;Pública;CALLE JOSÉ Mª LLOPIS, Nº 26;46138;RAFELBUNYOL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115259;TAVERNES BLANQUES;CENTRO DE SALUD;Pública;CALLE CASTELLÓN, Nº 17;46016;TAVERNES BLANQUES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115260;VALENCIA - BENIMACLET;CENTRO DE SALUD;Pública;CALLE GUARDIA CIVIL, Nº 13;46020;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115261;VALENCIA - SALVADOR PAU;CENTRO DE SALUD;Pública;CALLE SALVADOR PAU , Nº 42;46021;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115262;VALENCIA - CHILE;CONSULTORIO;Pública;CALLE CHILE, Nº 22;46021;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115263;VALENCIA - SERRERÍA 2;CENTRO DE SALUD;Pública;CALLE PEDRO DE VALENCIA, Nº 28;46011;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115265;VALENCIA - REPÚBLICA ARGENTINA;CENTRO DE SALUD;Pública;CALLE REPÚBLICA ARGENTINA, Nº8;46021;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115266;VALENCIA TRAFALGAR;CENTRO DE SALUD;Pública;CALLE TRAFALGAR, Nº 32;46023;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115267;VALENCIA MALVARROSA;CENTRO DE SALUD;Pública;CALLE ISABEL DE VILLENA, Nº2 PABELLÓN C;46011;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115268;VALENCIA - SERRERÍA 1;CENTRO DE SALUD;Pública;CALLE SERRERÍA, Nº 73;46022;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115269;VALENCIA VICENTE BRULL;CONSULTORIO;Pública;CALLE VICENTE BRULL, Nº 71;46011;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115270;VALENCIA - NAZARET;CENTRO DE SALUD;Pública;CALLE MÉDICO FERNANDO MORAY DE LA HORRA, Nº 2;46024;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115271;VALENCIA LA PUNTA;CONSULTORIO;Pública;CALLE JESÚS MORANTE BORRÁSA, Nº 11;46012;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115272;ADEMUZ;CENTRO DE SALUD;Pública;AVENIDA VALENCIA, Nº 68;46140;ADEMUZ;;Valencia;;;sanitario;;1;2;atencion_primaria
+115273;CASAS ALTAS;CONSULTORIO;Pública;CALLE DIPUTACIÓN, Nº 32;46147;CASAS ALTAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115274;CASTIELFABIB;CONSULTORIO;Pública;PLAZA DE LA VILLA, Nº 1;46141;CASTIELFABIB;;Valencia;;;sanitario;;1;2;atencion_primaria
+115275;PUEBLA DE SAN MIGUEL;CONSULTORIO;Pública;CALLE ABADIA, Nº 6;46140;PUEBLA DE SAN MIGUEL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115277;TORREBAJA;CONSULTORIO;Pública;CALLE FUENTECILLAS, S/N;46143;TORREBAJA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115278;VALLANCA;CONSULTORIO;Pública;PLAZA DE ESPAÑA, S/N;46145;VALLANCA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115279;BENAGUASIL;CENTRO DE SALUD;Pública;CALLE VIRGEN DEL PILAR, S/N;46180;BENAGUASIL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115280;VALENCIA - BENIMAMET;CENTRO DE SALUD;Pública;CALLE INGENIERO AUBÁN, Nº 20;46035;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115281;PATERNA TERRAMELAR;CONSULTORIO;Pública;CALLE ALGINET, Nº 8;46989;PATERNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115282;BÉTERA;CENTRO DE SALUD;Pública;AVENIDA ESCULTOR RAMÓN INGLÉS, Nº 52;46117;BÉTERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115283;NÀQUERA;CONSULTORIO;Pública;CALLE JOSÉ ANTONIO, Nº 11;46118;NÀQUERA/NÁQUERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115284;SERRA;CONSULTORIO;Pública;CALLE SAGUNTO/SAGUNT, Nº 31-B;46118;SERRA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115286;BURJASSOT 2;CENTRO DE SALUD;Pública;CALLE RUBERT I VILLÓ, Nº 4;46100;BURJASSOT;;Valencia;;;sanitario;;1;2;atencion_primaria
+115287;CHELVA;CENTRO DE SALUD;Pública;AVENIDA MANCOMUNIDAD ALTO TURIA, S/N;46176;CHELVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115288;CALLES;CONSULTORIO;Pública;CALLE MOLINETA, S/N;46175;CALLES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115289;TUÉJAR;CONSULTORIO;Pública;AVENIDA RAMÓN VILLANUEVA, Nº 35;46177;TUÉJAR;;Valencia;;;sanitario;;1;2;atencion_primaria
+115290;L'ELIANA;CENTRO DE SALUD;Pública;CALLE ROSALES, Nº 23;46183;ELIANA (L');;Valencia;;;sanitario;;1;2;atencion_primaria
+115291;SAN ANTONIO DE BENAGÉBER;CONSULTORIO;Pública;CALLE PURÍSIMA, S/N;46184;SAN ANTONIO DE BENAGÉBER;;Valencia;;;sanitario;;1;2;atencion_primaria
+115292;GODELLA;CENTRO DE SALUD;Pública;CALLE SAN SEBASTIÁN, S/N;46110;GODELLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115293;ROCAFORT;CONSULTORIO;Pública;CALLE BARÓ DE TERRATEIG, Nº 5;46111;ROCAFORT;;Valencia;;;sanitario;;1;2;atencion_primaria
+115294;LLÍRIA;CENTRO DE SALUD;Pública;CALLE JOSÉ PÉREZ MARTÍNEZ, S/N;46160;LLÍRIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115295;ALCUBLAS;CONSULTORIO;Pública;AVENIDA LLIRIA, Nº 5;46172;ALCUBLAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115296;BENISSANÓ;CONSULTORIO;Pública;CALLE VIRGEN DEL FUNDAMENTO, Nº 9;46181;BENISSANÓ;;Valencia;;;sanitario;;1;2;atencion_primaria
+115297;CASINOS;CONSULTORIO;Pública;CALLE LAS BALSAS, Nº 59;46171;CASINOS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115298;DOMEÑO;CONSULTORIO;Pública;CALLE TÚRIA, S/N;46174;DOMEÑO;;Valencia;;;sanitario;;1;2;atencion_primaria
+115299;GÁTOVA;CONSULTORIO;Pública;PARQUE CORTES VALENCIANAS, S/N;46169;GÁTOVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115300;MARINES;CONSULTORIO;Pública;PLAZA HERMANO VICENTE COLL, S/N;46163;MARINES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115301;OLOCAU;CONSULTORIO;Pública;CALLE MAYOR, Nº 49;46169;OLOCAU;;Valencia;;;sanitario;;1;2;atencion_primaria
+115302;MONCADA;CENTRO DE SALUD;Pública;AVENIDA DE LA MEDITERRANIA, Nº 2;46113;MONCADA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115303;ALFARA DEL PATRIARCA;CONSULTORIO;Pública;PLAZA EMILIO RAMÓN LLIN, S/N;46115;ALFARA DEL PATRIARCA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115304;MONCADA SAN ISIDRO DE BENAGÉBER;CONSULTORIO;Pública;CALLE CRUZ DE RULLA, S/N;46113;SAN ISIDRO DE BENAGÉBER;;Valencia;;;sanitario;;1;2;atencion_primaria
+115305;VALENCIA MASARROCHOS;CONSULTORIO;Pública;CALLE RECTOR BAUS, Nº 10;46112;MASARROCHOS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115306;PATERNA;CENTRO DE SALUD;Pública;PLAZA CALLEOT DE JOAN, S/N;46980;PATERNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115307;PATERNA LA CAÑADA;CONSULTORIO;Pública;CALLE NÚMERO 30, Nº 48;46980;PATERNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115308;PATERNA LA COMA;CONSULTORIO;Pública;PLAZA PUÇOL, S/N;46980;PATERNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115309;LA POBLA DE VALLBONA;CENTRO DE SALUD;Pública;AVENIDA CERVANTES, Nº 46;46185;POBLA DE VALLBONA (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+115310;TITAGUAS;CENTRO DE SALUD;Pública;AVENIDA ROJAS CLEMENTE, Nº 2;46178;TITAGUAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115311;ALPUENTE;CONSULTORIO;Pública;AVENIDA JOSÉ ANTONIO, S/N;46178;ALPUENTE;;Valencia;;;sanitario;;1;2;atencion_primaria
+115312;ARAS DE LOS OLMOS;CONSULTORIO;Pública;CALLE TRAVESÍA, Nº 2;46179;ARAS DE LOS OLMOS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115313;LA YESA;CONSULTORIO;Pública;CALLE JOSE ANTONIO, Nº 5;46178;YESA (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+115314;VILAMARXANT;CENTRO DE SALUD;Pública;CALLE FONT NOVA, S/N;46191;VILAMARXANT;;Valencia;;;sanitario;;1;2;atencion_primaria
+115315;VILLAR DEL ARZOBISPO;CENTRO DE SALUD;Pública;PLAZA HUERTO DEL SEÑOR, S/N;46170;VILLAR DEL ARZOBISPO;;Valencia;;;sanitario;;1;2;atencion_primaria
+115316;ANDILLA;CONSULTORIO;Pública;PLAZA MURALLA, Nº 1;46170;ANDILLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115317;CHULILLA;CONSULTORIO;Pública;CALLE MAESTRO AMBLAR, Nº 35;46167;CHULILLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115318;HIGUERUELAS;CONSULTORIO;Pública;CALLE DIPUTACIÓN, Nº 18;46170;HIGUERUELAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115319;CASAS BAJAS;CONSULTORIO;Pública;CALLE REAL, Nº 10;46146;CASAS BAJAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115320;LOSA DEL OBISPO;CONSULTORIO;Pública;CALLE REYES CATÓLICOS, Nº 22;46173;LOSA DEL OBISPO;;Valencia;;;sanitario;;1;2;atencion_primaria
+115321;SOT DE CHERA;CONSULTORIO;Pública;CALLE BLAS CERVERA, Nº 1;46168;SOT DE CHERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115322;PEDRALBA;CENTRO DE SALUD;Pública;CALLE BUGARRA, S/N;46164;PEDRALBA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115323;BUGARRA;CONSULTORIO;Pública;CALLE ANCHA, Nº 9;46165;BUGARRA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115324;GESTALGAR;CONSULTORIO;Pública;CALLE ACEQUIA, Nº 2;46166;GESTALGAR;;Valencia;;;sanitario;;1;2;atencion_primaria
+115325;MISLATA;CENTRO DE SALUD;Privada;AVENIDA BUENOS AIRES, Nº 2;46920;MISLATA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115326;MISLATA;CONSULTORIO;Privada;PLAZA ORTEGA, Nº 4-6;46920;MISLATA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115327;VALENCIA - CAMPANAR;CENTRO DE SALUD;Pública;CALLE VICENTE RIOS ENRIQUE, S/N;46015;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115330;VALENCIA - TRINITAT;CENTRO DE SALUD;Pública;CALLE FLORA, Nº 7 ACC DUPL;46010;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115331;VALENCIA - BILBAO;CONSULTORIO;Pública;CALLE BILBAO, Nº 23;46009;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115332;VALENCIA - BENICALAP - AZUCENA;CENTRO DE SALUD;Pública;CALLE AZUCENA, Nº 9;46025;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115333;VALENCIA - BENICALAP II - MIGUEL SERVET;CENTRO DE SALUD;Pública;CALLE AMICS DEL CORPUS, S/N;46015;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115334;VALENCIA - SALVADOR ALLENDE;CENTRO DE SALUD;Pública;CALLE JUST RAMIREZ (ARQUITECTE), Nº 46;46009;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115335;VALENCIA - ARQUITECTO TOLSÁ;CONSULTORIO;Pública;CALLE SAN VICENTE PAUL, Nº 35;46019;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115337;VALENCIA - BENIFARAIG;CONSULTORIO;Pública;CALLE FERRER Y BIGNE, Nº 47;46016;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115338;VALENCIA - BORBOTÓ;CONSULTORIO;Pública;CALLE MARQUÉS DE LACONI, Nº 10;46016;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115339;VALENCIA - CARPESA;CONSULTORIO;Pública;CALLE APOSTOL SAN PEDRO, Nº 21;46016;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115340;VALENCIA - POBLE NOU;CONSULTORIO;Pública;CAMINO MONCADA, Nº 205;46025;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115341;AYORA;CENTRO DE SALUD;Pública;AVENIDA ARGENTINA, Nº 38;46620;AYORA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115342;TERESA DE COFRENTES;CONSULTORIO;Pública;PLAZA HISPANIDAD, S/N;46622;TERESA DE COFRENTES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115343;ZARRA;CONSULTORIO;Pública;CARRETERA AYORA, S/N;46621;ZARRA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115344;CAUDETE DE LAS FUENTES;CENTRO DE SALUD;Pública;CALLE VIÑAS, Nº 12;46315;CAUDETE DE LAS FUENTES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115345;CAMPORROBLES;CONSULTORIO;Pública;CALLE PURÍSIMA, Nº 10;46330;CAMPORROBLES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115346;VENTA DEL MORO / CASAS DE MOYA;CONSULTORIO;Pública;CALLE ESCUELAS, Nº 25;46310;CASAS DE MOYA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115347;VENTA DEL MORO - CASAS DE PRADA;CONSULTORIO;Pública;CALLE TEJAR, S/N;46310;CASAS DE PRADAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115348;VENTA DEL MORO / CASAS DEL REY;CONSULTORIO;Pública;CALLE GERNASIO HAYA, Nº 8;46310;CASAS DEL REY;;Valencia;;;sanitario;;1;2;atencion_primaria
+115350;FUENTERROBLES;CONSULTORIO;Pública;CALLE BARCAS, Nº 10;46314;FUENTERROBLES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115351;VENTA DEL MORO / JARAGUAS;CONSULTORIO;Pública;CALLE IGLESIA, Nº 16;46311;JARAGUAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115352;VENTA DEL MORO / LAS MONJAS;CONSULTORIO;Pública;PLAZA ORENCIO PÉREZ, Nº 15;46310;MONJAS (LAS);;Valencia;;;sanitario;;1;2;atencion_primaria
+115353;VENTA DEL MORO / LOS MARCOS;CONSULTORIO;Pública;CALLE NORTE, Nº 10;46310;MARCOS (LOS);;Valencia;;;sanitario;;1;2;atencion_primaria
+115354;VENTA DEL MORO;CONSULTORIO;Pública;CALLE SAN ISIDRO, Nº 5;46310;VENTA DEL MORO;;Valencia;;;sanitario;;1;2;atencion_primaria
+115355;VILLARGORDO DEL CABRIEL;CONSULTORIO;Pública;CALLE CARRETERA, Nº 60;46317;VILLARGORDO DEL CABRIEL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115356;COFRENTES;CENTRO DE SALUD;Pública;CALLE COLÓN, Nº 16;46625;COFRENTES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115357;CASTIBLANQUES;CONSULTORIO;Pública;ALDEA CASTIBLANQUES, S/N;46199;CASTILBLANQUES;;Valencia;;;sanitario;;1;2;atencion_primaria
+115359;CORTES DE PALLÁS;CONSULTORIO;Pública;CALLE DOCTOR SÁNCHEZ URZAIZ, Nº 1;46199;CORTES DE PALLÁS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115360;EL ORO;CONSULTORIO;Pública;CALLE ALDEA EL ORO, Nº 495;46199;ORO (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+115361;JALANCE;CONSULTORIO;Pública;CALLE ISABEL LA CATÓLICA, Nº 10;46624;JALANCE;;Valencia;;;sanitario;;1;2;atencion_primaria
+115362;JARAFUEL;CONSULTORIO;Pública;CALLE BOTÁNICO LORENTE, Nº 1;46623;JARAFUEL;;Valencia;;;sanitario;;1;2;atencion_primaria
+115363;LA CABEZUELA;CONSULTORIO;Pública;ALDEA LA CABEZUELA, S/N;46199;CABEZUELA (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+115366;VENTA GAETA;CONSULTORIO;Pública;ALDEA VENTA GAETA, S/N;46199;VENTA GAETA;;Valencia;;;sanitario;;1;2;atencion_primaria
+115367;VIÑUELAS;CONSULTORIO;Pública;ALDEA VIÑUELAS, S/N;46199;VIÑUELAS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115368;REQUENA - BARRIO ARROYO;CONSULTORIO;Pública;CALLE ESCUELAS, S/N;46390;BARRIO ARROYO;;Valencia;;;sanitario;;1;2;atencion_primaria
+115369;REQUENA - CAMPO ARCIS;CONSULTORIO;Pública;CALLE PORTERA, Nº 8;46352;CAMPO ARCIS;;Valencia;;;sanitario;;1;2;atencion_primaria
+115370;REQUENA - CASAS DE EUFEMIA;CONSULTORIO;Pública;AVENIDA DE LOS DUQUES, Nº 1;46352;CASAS DE EUFEMIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119516;SILLA;CENTRO DE SALUD;Pública;AVENIDA D' AUSIÀS MARCH, S/N;46460;SILLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119567;VALENCIA - RUSSAFA;CENTRO DE SALUD;Pública;CALLE SAN VALERO, Nº 8;46005;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119568;VALENCIA - LUIS OLIAG - MONTEOLIVETE;CENTRO DE SALUD;Pública;CALLE ESCULTOR JOSÉ CAPUZ, Nº 13;46006;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119569;VALENCIA - LUIS OLIAG;CONSULTORIO;Pública;CALLE LUIS OLIAG, Nº 62;46006;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119570;VALENCIA - PADRE JOFRÉ;CENTRO DE SALUD;Pública;CALLE BEATO NICOLAS FACTOR, Nº 1;46007;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119571;VALENCIA - PLAZA SEGOVIA;CENTRO DE SALUD;Pública;PLAZA SEGOVIA, S/N;46017;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119572;VALENCIA - SAFRANAR;CONSULTORIO;Pública;CALLE VIRGEN DE LA CABEZA, 31-33;46014;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119573;MALILLA-VALENCIA;CENTRO DE SALUD;Pública;CALLE BERNAT DESCOLL, S/N;46006;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119574;VALENCIA - FUENTE SAN LUIS;CENTRO DE SALUD;Pública;CALLE ARABISTA AMBROSIO HUICI, Nº 30;46013;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119575;VALENCIA - CARRETERA DE ARTES;CONSULTORIO;Pública;CALLE CARRETERA DE ARTES, Nº 6;46013;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119576;VALENCIA - SAN MARCELINO;CENTRO DE SALUD;Pública;CALLE SAN PIO X, Nº 33;46017;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119577;VALENCIA - LA TORRE;CONSULTORIO;Pública;CALLE BENIDOLEIG, Nº 9;46017;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119578;VALENCIA - CASTELLAR;CENTRO DE SALUD;Pública;CALLE VICENTE PUCHOL, Nº 11;46026;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119579;VALENCIA - EL PALMAR;CONSULTORIO;Pública;CALLE REDOLINS, Nº 7;46012;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119580;VALENCIA - EL PERELLONET;CONSULTORIO;Pública;AVENIDA LES GAVINES, S/N;46012;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119581;VALENCIA - EL SALER;CONSULTORIO;Pública;AVENIDA PINARES, S/N;46012;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119582;VALENCIA - HORNO DE ALCEDO;CONSULTORIO;Pública;CALLE ALABAU, Nº 10;46026;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119583;VALENCIA - PINEDO;CONSULTORIO;Pública;CALLE MARINO VILLAMIL, Nº 14;46012;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119584;ALBERIC;CENTRO DE SALUD;Pública;CALLE ANTONIO LLORET, Nº 60;46260;ALBERIC;;Valencia;;;sanitario;;1;2;atencion_primaria
+119585;ANTELLA;CONSULTORIO;Pública;CALLE DAMIA CRUA, Nº 10;46266;ANTELLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119586;BENIMUSLEM;CONSULTORIO;Pública;CALLE DIPUTACIÓN, Nº 16;46611;BENIMUSLEM;;Valencia;;;sanitario;;1;2;atencion_primaria
+119587;GAVARDA;CONSULTORIO;Pública;CALLE CALLE 3, Nº 1;46267;GAVARDA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119588;MASSALAVÉS;CONSULTORIO;Pública;CALLE REYES CATÓLICOS, Nº 23;46292;MASSALAVÉS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119589;TOUS;CONSULTORIO;Pública;CALLE SANTA BÁRBARA, S/N;46269;TOUS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119590;ALZIRA I;CENTRO DE SALUD;Pública;CALLE LA PAZ, S/N;46600;ALZIRA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119591;LA BARRACA D'AIGÜES VIVES;CONSULTORIO;Pública;CALLE FONT DE LA FALZIA, Nº 5;46600;BARRACA D'AIGUES VIVES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119592;CORBERA;CONSULTORIO;Pública;CALLE CALVARIO, Nº 11;46612;CORBERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119593;LLAURÍ;CONSULTORIO;Pública;CALLE SAN VICENTE, S/N;46613;LLAURÍ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119594;GUADASSUAR;CENTRO DE SALUD;Pública;CALLE GRAN VÍA, Nº 81;46610;GUADASSUAR;;Valencia;;;sanitario;;1;2;atencion_primaria
+119595;L'ALCÚDIA;CENTRO DE SALUD;Pública;CALLE esquina BOLLONE CON MAGUNCIA, NºS/N;46250;ALCÚDIA (L');;Valencia;;;sanitario;;1;2;atencion_primaria
+119596;ALGEMESÍ;CENTRO DE SALUD;Pública;CRUCE SANTA TERESA CON POLINYÀ, S/N;46680;ALGEMESÍ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119597;ALBALAT DE LA RIBERA;CONSULTORIO;Pública;CALLE SEQUIA, S/N;46687;ALBALAT DE LA RIBERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119598;ALGEMESÍ (PARQUE);CONSULTORIO;Pública;PARQUE SALVADOR CASTELLS, Nº 6;46680;ALGEMESÍ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119599;ALGINET;CENTRO DE SALUD;Pública;CRUCE DE MAESTRO SERRANO - CALLE MAYOR, Nº 77;46230;ALGINET;;Valencia;;;sanitario;;1;2;atencion_primaria
+119600;ALMUSSAFES;CENTRO DE SALUD;Pública;CALLE ATARAZANAS, S/N;46440;ALMUSSAFES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119601;C.S.I. BENIFAIÓ;CENTRO DE SALUD;Pública;CARRETERA ALMUSAFES, Nº 11;46450;BENIFAIÓ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119602;SOLLANA;CONSULTORIO;Pública;PLAZA JOAN FUSTER, Nº 3;46430;SOLLANA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119603;CARCAIXENT;CENTRO DE SALUD;Pública;CALLE BAGNOLS SUR CEZE, S/N;46740;CARCAIXENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119604;C.S.I. CARLET;CENTRO DE SALUD;Pública;CM SAN BERNARDO, S/N;46240;CARLET;;Valencia;;;sanitario;;1;2;atencion_primaria
+119605;CATADAU;CENTRO DE SALUD;Pública;CALLE DIPUTACIÓN, Nº 23;46196;CATADAU;;Valencia;;;sanitario;;1;2;atencion_primaria
+119606;ALFARP;CONSULTORIO;Pública;CAMÍ NOU, Nº 40;46197;ALFARB;;Valencia;;;sanitario;;1;2;atencion_primaria
+119607;BENIMODO;CONSULTORIO;Pública;CALLE 9 D'OCTUBRE, Nº 14;46291;BENIMODO;;Valencia;;;sanitario;;1;2;atencion_primaria
+119608;LLOMBAI;CONSULTORIO;Pública;CALLE FRANCISCO CERDA REIG, Nº 3;46195;LLOMBAI;;Valencia;;;sanitario;;1;2;atencion_primaria
+119609;C.S.I. CULLERA;CENTRO DE SALUD;Pública;AVENIDA DIAGONAL DEL PAÍS VALENCIÀ, Nº 4;46400;CULLERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119610;CULLERA - EL RACÓ;CONSULTORIO;Pública;CALLE CIUDADES UNIDAS, S/N;46400;CULLERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119611;CULLERA - EL FARO;CONSULTORIO;Pública;CALLE DOCTOR FLEMING, S/N;46400;CULLERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119612;CULLERA - OASIS;CONSULTORIO;Pública;PLAZA CONSTITUCIÓN, S/N;46400;CULLERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119613;QUESA;CONSULTORIO;Pública;AVENIDA VALENCIA, Nº 50;46824;QUESA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119614;L'OLLERIA;CENTRO DE SALUD;Pública;PLAZA VIRGEN DE LORETO, S/N;46850;OLLERIA (L');;Valencia;;;sanitario;;1;2;atencion_primaria
+119615;ALFARRASÍ - DR. RAMON GARCIA-NOBLEJAS DAVILA;CONSULTORIO;Pública;CALLE LEPANTO, Nº 2;46893;ALFARRASÍ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119616;BENISSUERA;CONSULTORIO;Pública;PLAZA IGLESIA, Nº 2;46839;BENISSUERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119617;GUADASEQUIES;CONSULTORIO;Pública;PLAZA MAYOR, Nº 1;46839;GUADASSÉQUIES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119618;MONTAVERNER;CONSULTORIO;Pública;CALLE CARRER NOU, S/N;46892;MONTAVERNER;;Valencia;;;sanitario;;1;2;atencion_primaria
+119619;SEMPERE;CONSULTORIO;Pública;CALLE SAN PEDRO, Nº 6;46839;SEMPERE;;Valencia;;;sanitario;;1;2;atencion_primaria
+119620;ONTINYENT I - SAN RAFAEL;CENTRO DE SALUD;Pública;CALLE PELAI CORREA, S/N;46870;ONTINYENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119621;ONTINYENT II;CENTRO DE SALUD;Pública;AVENIDA D'ALBAIDA, S/N;46870;ONTINYENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119622;ONTINYENT - EL BARRANQUET;CENTRO DE SALUD;Pública;PLAZA DE LA CORONACIÓN, S/N;46870;ONTINYENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119623;AIELO DE MALFERIT;CONSULTORIO;Pública;CALLE BOCAIRENT, S/N;46812;AIELO DE MALFERIT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119624;FONTANARS DELS ALFORINS;CONSULTORIO;Pública;CALLE CONDE SALVATIERRA, S/N;46635;FONTANARS DELS ALFORINS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119625;CASTELLÓ;CENTRO DE SALUD;Pública;CALLE GASPAR VALENTÍN, S/N;46270;CASTELLÓ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119626;CERDÀ;CONSULTORIO;Pública;CONSULTORIO MEDICO, S/N;46800;CERDÀ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119627;LLANERA DE RANES;CONSULTORIO;Pública;CARRETERA MADRID, Nº 31;46814;LLANERA DE RANES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119628;TORRELLA;CONSULTORIO;Pública;CONSULTORIO MEDICO, S/N;46800;TORRELLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119629;SANT JOANET;CONSULTORIO;Pública;PLAZA PROGRESO, S/N;46669;SANT JOANET;;Valencia;;;sanitario;;1;2;atencion_primaria
+119630;SENYERA;CONSULTORIO;Pública;CALLE JOSÉ ITURBI, S/N;46669;SENYERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119631;XÀTIVA;CENTRO DE SALUD;Pública;CALLE AUSIAS MARCH, S/N;46800;XÀTIVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119632;BARXETA;CONSULTORIO;Pública;PLAZA PAÍS VALENCIÀ, Nº 1;46667;BARXETA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119633;EL GENOVÉS;CONSULTORIO;Pública;CALLE SAN ISIDRO, S/N;46894;GENOVÉS (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+119634;LLOC NOU D'EN FENOLLET;CONSULTORIO;Pública;PLAZA NUEVA, S/N;46668;LLOCNOU D'EN FENOLLET;;Valencia;;;sanitario;;1;2;atencion_primaria
+119635;NOVETLÉ;CONSULTORIO;Pública;CALLE PINTOR SIMARRO, Nº 2;46800;NOVETLÈ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119636;TORRE LLORIS - XÁTIVA;CONSULTORIO;Pública;AVENIDA DE XÁTIVA, S/N;46668;TORRE LLORIS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119637;XÀTIVA - LA SEU;CONSULTORIO;Pública;PLAZA DE LA SEU, Nº 2;46800;XÀTIVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119638;LLOSA DE RANES;CENTRO DE SALUD;Pública;CALLE ALACANT, Nº 2;46815;LLOSA DE RANES (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+119639;LA GRANJA DE LA COSTERA;CONSULTORIO;Pública;PLAZA IGLESIA, S/N;46818;GRANJA DE LA COSTERA (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+119640;ROTGLÀ I CORBERÀ;CONSULTORIO;Pública;CARRETERA MADRID, Nº 62;46816;ROTGLÀ I CORBERÀ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119641;VALLÉS;CONSULTORIO;Pública;CONSULTORIO MEDICO, S/N;46818;VALLÉS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119642;C.S.I. BUÑOL;CENTRO DE SALUD;Privada;AVENIDA RAFAEL RIDAURA, Nº 17;46360;BUÑOL;;Valencia;;;sanitario;;1;2;atencion_primaria
+119643;ALBORACHE;CONSULTORIO;Privada;AVENIDA DE LA MÚSICA, Nº 12;46369;ALBORACHE;;Valencia;;;sanitario;;1;2;atencion_primaria
+119644;MACASTRE;CONSULTORIO;Privada;CALLE HOYA DE BUÑOL, Nº 5;46368;MACASTRE;;Valencia;;;sanitario;;1;2;atencion_primaria
+119645;YÁTOVA;CONSULTORIO;Privada;CALLE MAESTRO ROMERO, Nº 7;46367;YÁTOVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119646;CHESTE;CENTRO DE SALUD;Privada;CALLE ESPERANTISTA ENRIQUE ARNAU, S/N;46380;CHESTE;;Valencia;;;sanitario;;1;2;atencion_primaria
+119647;ALDAIA;CENTRO DE SALUD;Privada;PZ ANTIC REGNE DE VALENCIA, S/N;46960;ALDAIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119648;ALDAIA BARRIO DEL CRISTO;CENTRO DE SALUD;Privada;CALLE PUIG CAMPANA, S/N;46960;ALDAIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119649;CHIVA;CENTRO DE SALUD;Privada;CALLE ALCALDE URBINO BLAY MAÑEZ, Nº 4;46370;CHIVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119650;CHIVA, URB. SIERRA PERENCHIZA;CONSULTORIO;Privada;CALLE JUAN CARLOS I, Nº 68;46370;CHIVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119651;CHIVA - CALICANTO;CONSULTORIO;Privada;AVENIDA BUENOS AIRES, Nº 301;46370;CHIVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119652;MANISES;CENTRO DE SALUD;Privada;CALLE DOCTOR PESET ALEIXANDRE, S/N;46940;MANISES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119653;MANISES, EL CARMEN;CONSULTORIO;Privada;CALLE PATERNA, Nº 6 Y 8;46940;MANISES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119654;MANISES, ELS XIPRERETS;CONSULTORIO;Privada;CALLE CERAMISTA ALFONS BLAT, Nº 6;46940;MANISES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119655;QUART DE POBLET;CENTRO DE SALUD;Privada;CALLE TRAFALGAR, S/N;46930;QUART DE POBLET;;Valencia;;;sanitario;;1;2;atencion_primaria
+119656;TURÍS;CENTRO DE SALUD;Privada;AVENIDA MUSIC JOSEP VICENT HERRERA, S/N;46389;TURÍS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119657;GODELLETA;CONSULTORIO;Privada;CALLE COMUNIDAD VALENCIANA, S/N;46388;GODELLETA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119658;RIBA-ROJA DE TÚRIA;CENTRO DE SALUD;Privada;CALLE COLÓN, S/N;46190;RIBA-ROJA DE TÚRIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119659;LORIGUILLA;CONSULTORIO;Privada;PLAZA DE ESPAÑA, Nº 13;46393;LORIGUILLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119661;FAVARA;CONSULTORIO;Pública;CALLE LEPANTO, Nº 2;46614;FAVARA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119663;BENICULL DE XUQUER;CONSULTORIO;Pública;CALLE VICTORIA EUGENIA, Nº 100;46689;BENICULL DE XÚQUER;;Valencia;;;sanitario;;1;2;atencion_primaria
+119664;SUECA - EL PERELLÓ;CONSULTORIO;Pública;CALLE BARON DE RUAYA, S/N;46412;PERELLÓ (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+119665;FORTALENY;CONSULTORIO;Pública;CALLE DEL CAMINAS, Nº 1;46418;FORTALENY;;Valencia;;;sanitario;;1;2;atencion_primaria
+119666;SUECA - MARENY DE BARRAQUETES;CONSULTORIO;Pública;CALLE SUECA, S/N;46419;MARENY DE BARRAQUETES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119667;POLINYÁ DE XÚQUER;CONSULTORIO;Pública;CALLE PASEO DE COLÓN, Nº 1;46688;POLINYÀ DE XÚQUER;;Valencia;;;sanitario;;1;2;atencion_primaria
+119668;RIOLA;CONSULTORIO;Pública;PLAZA CONSTITUCIÓN, Nº 1;46418;RIOLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119669;BELLREGUARD;CENTRO DE SALUD;Pública;RONDA DELS ESPORTS, S/N;46713;BELLREGUARD;;Valencia;;;sanitario;;1;2;atencion_primaria
+119670;ALMOINES;CONSULTORIO;Pública;CALLE METGE ANTELO, Nº 10;46723;ALMOINES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119671;BENIARJÓ;CONSULTORIO;Pública;AVENIDA PAÍS VALENCIÀ, Nº 15;46722;BENIARJÓ;;Valencia;;;sanitario;;1;2;atencion_primaria
+119672;DAIMÚS;CONSULTORIO;Pública;CALLE JOSÉ MORÁN, Nº 2;46710;DAIMÚS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119673;DAIMÚS - PLAYA;CONSULTORIO;Pública;CALLE MISTRAL, Nº 3;46710;DAIMÚS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119674;GUARDAMAR DE LA SAFOR;CONSULTORIO;Pública;CALLE NOU D'OCTUBRE, Nº 3;46711;GUARDAMAR DE LA SAFOR;;Valencia;;;sanitario;;1;2;atencion_primaria
+119675;LA FONT D´EN CARRÒS;CONSULTORIO;Pública;CALLE SAN ISIDRO, Nº 10;46717;FONT D'EN CARRÒS (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+119676;L´ALQUERÍA DE LA COMTESSA;CONSULTORIO;Pública;CALLE NOVA, Nº 2;46715;ALQUERIA DE LA COMTESSA (L');;Valencia;;;sanitario;;1;2;atencion_primaria
+119677;MIRAMAR;CONSULTORIO;Pública;CALLE ABADIA, Nº 28;46711;MIRAMAR;;Valencia;;;sanitario;;1;2;atencion_primaria
+119678;MIRAMAR - PLAYA;CONSULTORIO;Pública;AVENIDA MEDITERRANEO, S/N;46711;MIRAMAR;;Valencia;;;sanitario;;1;2;atencion_primaria
+119679;PALMERA;CONSULTORIO;Pública;PLAZA DE ESPAÑA, Nº 1;46714;PALMERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119680;PILES;CONSULTORIO;Pública;CALLE JOSÉ PEDRÓS, esquina PADRE PONS, NºS/N;46712;PILES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119681;POTRIES;CONSULTORIO;Pública;CALLE ERMITA, Nº 9;46721;POTRIES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119682;RAFELCOFER;CONSULTORIO;Pública;CALLE LA PAU, Nº 16;46716;RAFELCOFER;;Valencia;;;sanitario;;1;2;atencion_primaria
+119683;CASTELLÓ DE RUGAT;CENTRO DE SALUD;Pública;CALLE CAMÍ DEL RAFOL, Nº 2;46841;CASTELLÓ DE RUGAT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119684;AIELO DE RUGAT;CONSULTORIO;Pública;CALLE ESGLESIA, Nº 22;46842;AIELO DE RUGAT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119685;BENIATJAR;CONSULTORIO;Pública;CALLE SAN ROC, Nº 19;46844;BENIATJAR;;Valencia;;;sanitario;;1;2;atencion_primaria
+119686;BENICOLET;CONSULTORIO;Pública;CALLE 9 DE OCTUBRE, S/N;46838;BENICOLET;;Valencia;;;sanitario;;1;2;atencion_primaria
+119687;MONTICHELVO;CONSULTORIO;Pública;CALLE PINTOR SOROLLA, Nº 25;46842;MONTITXELVO/MONTICHELVO;;Valencia;;;sanitario;;1;2;atencion_primaria
+119688;OTOS;CONSULTORIO;Pública;CALLE SANT JOSEP, Nº 6;46844;OTOS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119689;RÁFOL DE SALEM;CONSULTORIO;Pública;CALLE LA HERMITA, S/N;46843;RÁFOL DE SALEM;;Valencia;;;sanitario;;1;2;atencion_primaria
+119690;RUGAT;CONSULTORIO;Pública;CALLE AUSIAS MARCH, Nº 2;46842;RUGAT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119691;SALEM;CONSULTORIO;Pública;PLAZA LA PAZ, Nº 1;46843;SALEM;;Valencia;;;sanitario;;1;2;atencion_primaria
+119692;TERRATEIG;CONSULTORIO;Pública;CALLE IGLESIA SAN JUAN BAUTISTA, Nº 6;46842;TERRATEIG;;Valencia;;;sanitario;;1;2;atencion_primaria
+119693;GANDIA - COREA;CENTRO DE SALUD;Pública;CALLE BENISSUAI, Nº 22;46701;GANDIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119694;GANDIA - BENIOPA;CENTRO DE SALUD;Pública;AVENIDA BENIOPA, Nº 33;46702;GANDIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119695;BARX;CONSULTORIO;Pública;CALLE GANDIA, Nº 62;46758;BARX;;Valencia;;;sanitario;;1;2;atencion_primaria
+119698;GANDIA - RAVAL;CONSULTORIO;Pública;CALLE DELS PELLERS, Nº 66;46702;GANDIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119699;REAL DE GANDIA;CONSULTORIO;Pública;CALLE GERMANIAS, Nº 1;46727;REAL DE GANDIA (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+119700;GANDIA - EL GRAU;CENTRO DE SALUD;Pública;CALLE LA GOLETA, Nº 17;46730;GANDIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119701;XERACO;CONSULTORIO;Pública;CALLE CONSELL, Nº 13;46770;XERACO;;Valencia;;;sanitario;;1;2;atencion_primaria
+119702;XERESA;CONSULTORIO;Pública;CALLE DOCTOR MIGUEL VIVÓ, Nº 19;46790;XERESA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119703;OLIVA;CENTRO DE SALUD;Pública;CALLE DE L'HISTORIADOR BERNARDÍ LLORCA, S/N;46780;OLIVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119704;OLIVA - SANT FRANCESC;CONSULTORIO;Pública;CARRETERA PEGO, Nº 9;46780;OLIVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119705;OLIVA - PLAYA;CONSULTORIO;Pública;CALLE DE L' ANGUILA, S/N;46780;OLIVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119706;VILALLONGA / VILLALONGA;CENTRO DE SALUD;Pública;CALLE REPRIMALA, Nº 1;46720;VILALLONGA/VILLALONGA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119707;ADOR;CONSULTORIO;Pública;CALLE CERVANTES, Nº 25;46724;ADOR;;Valencia;;;sanitario;;1;2;atencion_primaria
+119708;ALFAUIR;CONSULTORIO;Pública;CALLE GANDIA, Nº 7;46725;ALFAUIR;;Valencia;;;sanitario;;1;2;atencion_primaria
+119709;MARENY DE SANT LLORENÇ;CONSULTORIO;Pública;CALLE GOMEZ TRÉNOR, Nº 4;46408;MARENY SANT LLOREN;;Valencia;;;sanitario;;1;2;atencion_primaria
+119710;CASTELLONET DE LA CONQUESTA;CONSULTORIO;Pública;PLAZA PALAU, Nº 1;46726;CASTELLONET;;Valencia;;;sanitario;;1;2;atencion_primaria
+119711;LLOCNOU DE SANT JERONI;CONSULTORIO;Pública;CALLE MONESTIR DE COTALBA, Nº 1;46668;LLOCNOU DE SANT JERONI;;Valencia;;;sanitario;;1;2;atencion_primaria
+119712;PALMA DE GANDÍA;CONSULTORIO;Pública;CALLE MIGUEL MALONDA, Nº 1;46724;PALMA DE GANDÍA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119713;RÒTOVA;CONSULTORIO;Pública;CALLE JAUME I, Nº 84;46725;RÒTOVA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119714;TAVERNES DE LA VALLDIGNA;CENTRO DE SALUD;Pública;PLAZA DEL PADRO COMARCAL, S/N;46760;TAVERNES DE LA VALLDIGNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119715;BENIFAIRÓ DE LA VALLDIGNA;CONSULTORIO;Pública;CALLE DOCTOR FLEMING, Nº 2;46791;BENIFAIRÓ DE LA VALLDIGNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119716;SIMAT DE LA VALLDIGNA;CONSULTORIO;Pública;PLAZA RAMIRO CALATAYUD, Nº 5;46750;SIMAT DE LA VALLDIGNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119717;TAVERNES DE LA VALLDIGNA PLAYA;CONSULTORIO;Pública;CALLE SANTA MARÍA, S/N;46760;TAVERNES DE LA VALLDIGNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119718;ALBAIDA;CENTRO DE SALUD;Pública;AVENIDA ROMERAL, Nº 1;46860;ALBAIDA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119719;AGULLENT;CONSULTORIO;Pública;CALLE DOCTOR FLEMING, Nº 1;46890;AGULLENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119720;ATZENETA D'ALBAIDA;CONSULTORIO;Pública;CALLE VIRGEN DESAMPARADOS, S/N;46869;ATZENETA D'ALBAIDA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119721;BÈLGIDA;CONSULTORIO;Pública;CALLE SAN JAIME, Nº 13;46868;BÈLGIDA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119722;BENISSODA;CONSULTORIO;Pública;CALLE PRÍNCIPE FELIPE, Nº 1;46869;BENISSODA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119723;BUFALI;CONSULTORIO;Pública;CALLE LA PAZ, Nº 7;46891;BUFALI;;Valencia;;;sanitario;;1;2;atencion_primaria
+119724;CARRÍCOLA;CONSULTORIO;Pública;PLAZA CONSTITUCIÓN, Nº 5;46869;CARRÍCOLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119725;EL PALOMAR;CONSULTORIO;Pública;CALLE SANTO DOMINGO, Nº 27;46891;PALOMAR (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+119726;L'ALCÚDIA DE CRESPINS;CENTRO DE SALUD;Pública;AVENIDA CORTS VALENCIANES, S/N;46690;ALCÚDIA DE CRESPINS (L');;Valencia;;;sanitario;;1;2;atencion_primaria
+119727;MONTESA;CONSULTORIO;Pública;CALLE SILVERIO PERFECTO, S/N;46692;MONTESA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119728;BENIGÁNIM;CENTRO DE SALUD;Pública;CALLE LEONOR ORTIZ, Nº 9;46830;BENIGÀNIM;;Valencia;;;sanitario;;1;2;atencion_primaria
+119729;BELLÚS;CONSULTORIO;Pública;CALLE SAN GREGORIO, Nº 27;46839;BELLÚS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119730;LA POBLA DEL DUC;CONSULTORIO;Pública;CALLE LEVANTE, Nº 8;46840;POBLA DEL DUC (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+119731;BOCAIRENT;CENTRO DE SALUD;Pública;CALLE SANTA AGUEDA, S/N;46880;BOCAIRENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119732;CANALS;CENTRO DE SALUD;Pública;CALLE ALAMEDA RONDA SUR, S/N;46650;CANALS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119733;CANALS - AIACOR;CONSULTORIO;Pública;AVENIDA GENERALITAT, S/N;46659;CANALS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119734;CÀRCER;CENTRO DE SALUD;Pública;CALLE SEVILLA, S/N;46294;CÀRCER;;Valencia;;;sanitario;;1;2;atencion_primaria
+119735;ALCÀNTERA DE XÚQUER;CONSULTORIO;Pública;CALLE MARÍA MIGUEL, Nº 3;46293;ALCÀNTERA DE XÚQUER;;Valencia;;;sanitario;;1;2;atencion_primaria
+119736;BENEIXIDA;CONSULTORIO;Pública;CALLE JAUME I, Nº 3;46293;BENEIXIDA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119737;COTES;CONSULTORIO;Pública;CALLE SANCHIS OLIAG, Nº 7;46294;COTES;;Valencia;;;sanitario;;1;2;atencion_primaria
+119738;SELLENT;CONSULTORIO;Pública;CALLE DIPUTACIÓN, Nº 1 SELLENT;46295;SELLENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119739;SUMACÀRCER;CONSULTORIO;Pública;PLAZA PAÍS VALENCIANO, Nº 1;46295;SUMACÀRCER;;Valencia;;;sanitario;;1;2;atencion_primaria
+119740;CHELLA;CENTRO DE SALUD;Pública;CALLE PINTOR PALLAS, Nº 25;46821;CHELLA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119741;ANNA;CONSULTORIO;Pública;CALLE HONDO, S/N;46820;ANNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119742;BOLBAITE;CONSULTORIO;Pública;CALLE SANTA CECILIA, Nº 19;46822;BOLBAITE;;Valencia;;;sanitario;;1;2;atencion_primaria
+119743;ESTUBENY;CONSULTORIO;Pública;PLAZA CORAZÓN DE JESÚS, S/N;46817;ESTUBENY;;Valencia;;;sanitario;;1;2;atencion_primaria
+119744;ENGUERA;CENTRO DE SALUD;Pública;AVENIDA CONSTITUCIÓN, S/N;46810;ENGUERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119746;LLUTXENT;CENTRO DE SALUD;Pública;CALLE SAN ANTONI, S/N;46838;LLUTXENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119747;PINET;CONSULTORIO;Pública;PLAZA DEL AYUNTAMIENTO, Nº 1;46838;PINET;;Valencia;;;sanitario;;1;2;atencion_primaria
+119748;QUATRETONDA;CONSULTORIO;Pública;CALLE LLUTXENT, S/N;46837;QUATRETONDA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119749;LA POBLA LLARGA;CENTRO DE SALUD;Pública;CALLE SAN VICENTE, Nº 37;46670;POBLA LLARGA (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+119750;L'ÉNOVA;CONSULTORIO;Pública;CALLE CERVANTES, Nº 42;46669;ÉNOVA (L');;Valencia;;;sanitario;;1;2;atencion_primaria
+119751;MANUEL;CONSULTORIO;Pública;CALLE PIO XII, S/N;46669;MANUEL;;Valencia;;;sanitario;;1;2;atencion_primaria
+119752;RAFELGUARAF;CONSULTORIO;Pública;CALLE MESTRE RIPOLL, Nº 20;46666;RAFELGUARAF;;Valencia;;;sanitario;;1;2;atencion_primaria
+119753;RAFELGUARAF - TOSSAL NOU;CONSULTORIO;Pública;CALLE SAN JOSÉ, Nº 1;46668;TOSALNOU;;Valencia;;;sanitario;;1;2;atencion_primaria
+119754;MOIXENT / MOGENTE;CENTRO DE SALUD;Pública;CALLE RIO CAÑOLES, Nº 2;46640;MOGENTE/MOIXENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+119755;LA FONT DE LA FIGUERA;CONSULTORIO;Pública;CALLE HISTORIADOR ROS, Nº 4;46630;FONT DE LA FIGUERA (LA);;Valencia;;;sanitario;;1;2;atencion_primaria
+119756;VALLADA;CONSULTORIO;Pública;AVENIDA MOLINETS, Nº 4;46691;VALLADA;;Valencia;;;sanitario;;1;2;atencion_primaria
+119757;NAVARRÉS;CENTRO DE SALUD;Pública;CALLE LA ALEGRÍA DE LA HUERTA, Nº 55;46823;NAVARRÉS;;Valencia;;;sanitario;;1;2;atencion_primaria
+119758;BICORP;CONSULTORIO;Pública;CARRETERA, Nº 22;46825;BICORP;;Valencia;;;sanitario;;1;2;atencion_primaria
+119759;ALMISERA;CONSULTORIO;Pública;CALLE LEPANTO, Nº 18;46726;ALMISERÀ;;Valencia;;;sanitario;;1;2;atencion_primaria
+125870;C.S.I. DE IBI II;CENTRO DE SALUD;Pública;CALLE JAIME I EL CONSQUISTADOR, Nº 98;03440;IBI;;Alicante;;;sanitario;;1;2;atencion_primaria
+125871;ALTEA CASCO ANTIGUO;CONSULTORIO;Pública;CALLE VILLAJOYOSA,3;03590;ALTEA;;Alicante;;;sanitario;;1;2;atencion_primaria
+125872;LA NUCIA PILAR DE GARAITA;CONSULTORIO;Pública;CALLE MURILLO, S/N;03530;NUCIA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+125873;C.S.I. VILA JOIOSA / VILLAJOYOSA - ALMASSERA DE TONDA;CENTRO DE SALUD;Pública;AVENIDA CARLES LLORCA I BAUS, S/N;03570;VILLAJOYOSA/VILA JOIOSA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+125874;CALA DE VILLAJOYOSA;CONSULTORIO;Pública;AVENIDA DELS MARINERS, S/N;03570;VILLAJOYOSA/VILA JOIOSA (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+125875;ELS POBLETS COVETA FUMA;CONSULTORIO;Pública;CALLE ORIHUELA, S/N;03560;CAMPELLO (EL);;Alicante;;;sanitario;;1;2;atencion_primaria
+125876;ELX / ELCHE - L'ALTET;CENTRO DE SALUD;Pública;AVENIDA DAMA DE ELCHE, Nº 32;03195;ALTET (EL);;Alicante;;;sanitario;;1;2;atencion_primaria
+125877;TORREVIEJA - SAN LUIS;CENTRO DE SALUD;Pública;CALLE PUJOL - URB LA SIESTA, S/N;03184;TORREVIEJA;;Alicante;;;sanitario;;1;2;atencion_primaria
+125878;C.S.I. CASTELLÓN DE LA PLANA - GRAO;CENTRO DE SALUD;Pública;PASEO JUAN SEBASTIAN EL CANO, S/N;12100;GRAU (EL);;Castellón;;;sanitario;;1;2;atencion_primaria
+125880;CASTELLÓN DE LA PLANA - FERNANDO EL CATOLICO;CENTRO DE SALUD;Pública;CALLE FERNANDO EL CATÓLICO, S/N;12005;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+125881;LOS CALPES;CONSULTORIO;Pública;AVENIDA DE ARENOSOS, S/N;12428;CALPES (LOS);;Castellón;;;sanitario;;1;2;atencion_primaria
+125882;ARGELITA;CONSULTORIO;Pública;CALLE HONORATO ROS, Nº 9;12230;ARGELITA;;Castellón;;;sanitario;;1;2;atencion_primaria
+125883;ESPADILLA;CONSULTORIO;Pública;CALLE ABADÍA, Nº 1;12230;ESPADILLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+125884;CHILCHES/XILXES PLAYA;CONSULTORIO;Pública;CALLE GRAVINA, Nº 30;12592;PLAYA DE CHILCHES/XILXES;;Castellón;;;sanitario;;1;2;atencion_primaria
+125886;MELIANA BARRIO ROCA;CONSULTORIO;Pública;CAMINO EL CASSO DE ROCA, S/N;46133;MELIANA;;Valencia;;;sanitario;;1;2;atencion_primaria
+125887;LOS SANTOS;CONSULTORIO;Pública;CALLE POZOS SANTOS, Nº 8;46141;SANTOS (LOS);;Valencia;;;sanitario;;1;2;atencion_primaria
+125888;BURJASSOT 1;CENTRO DE SALUD;Pública;CALLE BENIFERRI, S/N;46100;BURJASSOT;;Valencia;;;sanitario;;1;2;atencion_primaria
+125889;PATERNA CAMPAMENTO;CONSULTORIO;Pública;AVENIDA PAIS VALENCIANO, Nº 18;46980;PATERNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+125890;PATERNA VALTERNA;CONSULTORIO;Pública;CALLE LLENTISCALLEE, Nº 7;46980;PATERNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+125958;C.S.I. ALZIRA II;CENTRO DE SALUD;Pública;CALLE HORT DELS FRARES esquina FRANCESC ARBONA, Nº 60;46600;ALZIRA;;Valencia;;;sanitario;;1;2;atencion_primaria
+125959;SOLLANA EL ROMANÍ;CONSULTORIO;Pública;CALLE MOLI, S/N;46430;ROMANÍ (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+125960;CULLERA - EL BROSQUIL (verano);CONSULTORIO;Pública;CALLE LA ERMITA, S/N;46400;CULLERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+125962;BENIRREDRÁ;CONSULTORIO;Pública;CALLE LA CREU, Nº 1;46703;BENIRREDRÀ;;Valencia;;;sanitario;;1;2;atencion_primaria
+129230;VALENCIA - JUAN LLORENS;CONSULTORIO;Pública;CALLE JUAN LLORENS, Nº 8;46008;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+129250;CULLERA - EL RAVAL;CENTRO DE SALUD;Pública;CALLE CIUDAD DE VALENCIA, Nº 119;46400;CULLERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+129290;ENGUERA-NAVALÓN;CONSULTORIO;Pública;CALLE CONSULTORIO MEDICO, S/N;46810;ENGUERA;;Valencia;;;sanitario;;1;2;atencion_primaria
+131090;VILA-REAL EL PILAR;CENTRO DE SALUD;Pública;CALLE MARTÍ L'HUMÁ, S/N;12540;VILA-REAL;;Castellón;;;sanitario;;1;2;atencion_primaria
+131110;RAVAL UNIVERSITAT;CONSULTORIO;Pública;PASEO DE LA UNIVERSIDAD, Nº 27 - 29;12006;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+131130;PUERTO DE SAGUNTO/SAGUNT II;CENTRO DE SALUD;Pública;CALLE SAGASTA, S/N;46520;SAGUNT/SAGUNTO;;Valencia;;;sanitario;;1;2;atencion_primaria
+131150;VALENCIA - JUAN XXIII;CENTRO DE SALUD;Pública;AVENIDA JUAN XXIII, Nº 39;46025;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+131170;C.S.I. JUAN LLORENS;CENTRO DE SALUD;Pública;CALLE JUAN LLORENS, Nº 8;46008;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+131190;ANAHUIR;CONSULTORIO;Pública;CALLE SOL, Nº 1;46800;ANAHUIR;;Valencia;;;sanitario;;1;2;atencion_primaria
+131210;LA ZONA ALTA DE ALCOI / ALCOY;CONSULTORIO;Pública;CALLE MÚSICO GONAZLO BLANES, Nº 9;03801;ALCOI/ALCOY;;Alicante;;;sanitario;;1;2;atencion_primaria
+131230;MONÒVER / MONÓVAR - CASES DEL SENYOR;CONSULTORIO;Pública;POLIGONO 39, PARCELA 10;03640;XINORLET;;Alicante;;;sanitario;;1;2;atencion_primaria
+131250;EL MUDAMIENTO;CONSULTORIO;Pública;PARAJE LOS SORIANOS, S/N;03369;MUDAMIENTO (EL);;Alicante;;;sanitario;;1;2;atencion_primaria
+131270;ALACANT / ALICANTE - GARBINET;CONSULTORIO;Pública;CALLE MÉDICO VICENTE REYES, S/N;03015;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+131290;ALACANT / ALICANTE - ALBUFERETA;CONSULTORIO;Pública;CALLE OLIMPO, S/N;03016;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+131310;ROJALES II - LO MARABU;CENTRO DE SALUD;Pública;AVENIDA HUELVA-URBANIZACIÓN DOÑA PEPA, Nº 1;03170;ROJALES;;Alicante;;;sanitario;;1;2;atencion_primaria
+131330;EL PLÁ - VINALOPO;CENTRO DE SALUD;Privada;CALLE TONICO SANSANO MORA, Nº 14;03293;ELCHE/ELX;;Alicante;;;sanitario;;1;2;atencion_primaria
+132086;ALCOSSEBRE - LAS FUENTES (verano);CONSULTORIO;Pública;AVENIDA LAS FUENTES, S/N;12579;FUENTES (LAS);;Castellón;;;sanitario;;1;2;atencion_primaria
+132087;PEÑÍSCOLA - PEÑISMAR (verano);CONSULTORIO;Pública;URBANIZACIÓN PEÑISMAR, B1 3-D-8;12598;PENÍSCOLA/PEÑÍSCOLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+132088;PEÑÍSCOLA - SOROLLA (verano);CONSULTORIO;Pública;AVENIDA PAPA LUNA, S/N;12598;PENÍSCOLA/PEÑÍSCOLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+132089;TORREBLANCA - TORRENOSTRA (verano);CONSULTORIO;Pública;CALLE SAN JUAN, S/N;12596;TORRENOSTRA;;Castellón;;;sanitario;;1;2;atencion_primaria
+132090;BENASAL - FUENTES EN SEGURES (verano);CONSULTORIO;Pública;AVENIDA DOCTOR PUIGVERT, S/N;12160;FUENTE EN-SEGURES;;Castellón;;;sanitario;;1;2;atencion_primaria
+132091;C.S.I. ALMAZORA;CENTRO DE SALUD;Pública;CALLE BATALLA DE BAILEN, S/N;12550;ALMASSORA;;Castellón;;;sanitario;;1;2;atencion_primaria
+132092;ALMAZORA/ALMASSORA - LA TORRE (verano);CONSULTORIO;Pública;AVENIDA MEDITERRANEA, S/N;12550;PLAYA (LA);;Castellón;;;sanitario;;1;2;atencion_primaria
+132093;ORPESA DEL MAR / ORPESA - AVENIDA DEL MAR (verano);CONSULTORIO;Pública;AVENIDA DEL MAR, Nº 31-33;12594;OROPESA;;Castellón;;;sanitario;;1;2;atencion_primaria
+132095;OROPESA DEL MAR/ORPESA - LA MARINA (verano);CONSULTORIO;Pública;EDIFICIO TIMON, AVENIDA LA MARINA, S/N;12594;MARINA D'OR;;Castellón;;;sanitario;;1;2;atencion_primaria
+132096;BENICASIM / BENICÀSSIM - ATLANTA (verano);CONSULTORIO;Pública;AVENIDA FERRANDIZ SALVADOR, Nº 290;12560;BENICASIM;;Castellón;;;sanitario;;1;2;atencion_primaria
+132099;BENICASIM / BENICÀSSIM - VILA-REAL (verano);CONSULTORIO;Pública;CALLE VILLARREAL, S/N;12560;BENICASIM;;Castellón;;;sanitario;;1;2;atencion_primaria
+132100;CASTELLÓN DE LA PLANA - ILLES COLUMBRETES;CENTRO DE SALUD;Pública;PLAZA ILLES COLUMBRETES, S/N;12004;CASTELLÓ;;Castellón;;;sanitario;;1;2;atencion_primaria
+132101;BURRIANA;CENTRO DE SALUD;Pública;AVENIDA NULES, S/N;12530;BORRIANA/BURRIANA;;Castellón;;;sanitario;;1;2;atencion_primaria
+132102;BURRIANA - GRAO (verano);CONSULTORIO;Pública;CALLE MESTRE RODRIGO, S/N;12530;BORRIANA/BURRIANA;;Castellón;;;sanitario;;1;2;atencion_primaria
+132103;PUÇOL PLAYA (verano);CONSULTORIO;Pública;AVENIDA MEDITERRANEO, Nº 1 esquina CALLE MARJAL, Nº 8;46530;PUÇOL;;Valencia;;;sanitario;;1;2;atencion_primaria
+132104;PUIG DE SANTA MARÍA (verano);CONSULTORIO;Pública;URBANIZACIÓN PUIGVAL, S/N;46540;PUIG DE SANTA MARIA (EL);;Valencia;;;sanitario;;1;2;atencion_primaria
+132105;C.S.I. ALTO PALANCIA;CENTRO DE SALUD;Pública;CALLE JAIME FAUS Y FAUS, S/N;12400;SEGORBE;;Castellón;;;sanitario;;1;2;atencion_primaria
+132108;VALENCIA - CONVENTO DE JERUSALEN;CONSULTORIO;Pública;CALLE CONVENTO DE JERUSALEN, Nº 29;46007;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+132109;VALENCIA - NOU MOLES;CENTRO DE SALUD;Pública;CALLE VEINTICINCO DE ABRIL, S/N;46018;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+132111;SUECA - EL POUET LA LLASTRA (verano);CONSULTORIO;Pública;PLAZA DEL SOCARRAT, S/N;46410;SUECA;;Valencia;;;sanitario;;1;2;atencion_primaria
+132112;SUECA - LES PALMERETES (verano);CONSULTORIO;Pública;CALLE RIU BELCAIDE, S/N;46419;SUECA;;Valencia;;;sanitario;;1;2;atencion_primaria
+132113;SUECA - MARENY BLAU (verano);CONSULTORIO;Pública;POLIDEPORTIVO SOCIAL M.B.;46140;SUECA;;Valencia;;;sanitario;;1;2;atencion_primaria
+132114;BELLREGUARD - PLAYA (verano);CONSULTORIO;Pública;CALLE TRAMUNTANA, S/N;46713;BELLREGUARD;;Valencia;;;sanitario;;1;2;atencion_primaria
+132115;CALP - LA FOSSA (verano);CONSULTORIO;Privada;AVENIDA ROSA DE LOS VIENTOS, Nº 3;03710;CALP;;Alicante;;;sanitario;;1;2;atencion_primaria
+132116;C.S.I. DÉNIA II;CENTRO DE SALUD;Privada;CALLE MESTRE CARDONA, S/N;03700;DÉNIA;;Alicante;;;sanitario;;1;2;atencion_primaria
+132117;LES MARINES (verano);CONSULTORIO;Privada;CARRETERA LES MARINES, Nº 194;03700;DÉNIA;;Alicante;;;sanitario;;1;2;atencion_primaria
+132119;SANTA POLA - PLAYA LISA (verano);CONSULTORIO;Pública;AVENIDA RONDA, Nº 2;03130;SANTA POLA;;Alicante;;;sanitario;;1;2;atencion_primaria
+132125;ALACANT / ALICANTE - URBANOVA (verano);CONSULTORIO;Pública;MÚSICO JOSÉ MIRA FIGUEROA, Nº 2;03008;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+132350;C.S.I. ONDA II;CENTRO DE SALUD;Pública;CALLE SICILIA, esquina ALFONSO EL MAGNÁNIMO, S/N;12200;ONDA;;Castellón;;;sanitario;;1;2;atencion_primaria
+132353;PLAYA NULES (verano);CONSULTORIO;Pública;AVENIDA DE MALLORCA, Nº 109;12529;PLAYA DE NULES;;Castellón;;;sanitario;;1;2;atencion_primaria
+132354;PLAYA MONCOFA (verano);CONSULTORIO;Pública;AVENIDA MARE NOSTRUM, Nº 143;12593;GRAO;;Castellón;;;sanitario;;1;2;atencion_primaria
+132355;PLAYA PILES (verano);CONSULTORIO;Pública;AVENIDA PAIS VALENCIA, Nº 4B;46712;PILES;;Valencia;;;sanitario;;1;2;atencion_primaria
+132356;PLAYA XERACO (verano);CONSULTORIO;Pública;AVENIDA BORRONS, S/N;46770;XERACO;;Valencia;;;sanitario;;1;2;atencion_primaria
+132484;VISTABELLA DEL MAESTRAT;CONSULTORIO;Pública;AVENIDA RAMÓN SALVADOR, Nº 32;12135;VISTABELLA DEL MAESTRAT;;Castellón;;;sanitario;;1;2;atencion_primaria
+132683;ARENAL (verano);CONSULTORIO;Privada;AVENIDA PARÍS, Nº 18;03730;JÁVEA/XÀBIA;;Alicante;;;sanitario;;1;2;atencion_primaria
+132684;VALENCIA - ALFAHUIR;CENTRO DE SALUD;Pública;CALLE ACTOR ISMAEL MERLO, Nº 1 esquina AVENIDA ALFAHUIR,Nº 4;46020;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+132685;PLA DE LES VINYES;CONSULTORIO;Pública;MASÍA PÍO, Nº 2;12163;CULLA;;Castellón;;;sanitario;;1;2;atencion_primaria
+132687;CAMPANAR II;CENTRO DE SALUD;Pública;AVENIDA CAMPANAR, Nº 21;46009;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+132688;BENISSA - LA FUSTERA (verano);CONSULTORIO;Privada;AVENIDA DE LA MARINA, CALA FUSTERA, Nº 307;03720;FUSTERA-CARRIONS (LA);;Alicante;;;sanitario;;1;2;atencion_primaria
+132689;LA VALL DE LAGUAR CAMPELL;CONSULTORIO;Privada;CALLE REI JAUME I, Nº 24;03791;CAMPELL;;Alicante;;;sanitario;;1;2;atencion_primaria
+132765;MAS DE JACINTO;CONSULTORIO;Pública;CALLE ERAS BAJAS, Nº 44;46141;MAS DE JACINTO;;Valencia;;;sanitario;;1;2;atencion_primaria
+132766;CUESTA DEL RATO;CONSULTORIO;Pública;PLAZA DE LA CUESTA DEL RATO, Nº 16;46141;CUESTA DEL RATO;;Valencia;;;sanitario;;1;2;atencion_primaria
+132767;ARROYO CEREZO;CONSULTORIO;Pública;CALLE ARROYO CEREZO ABAJO, Nº 130;46141;ARROYO CEREZO;;Valencia;;;sanitario;;1;2;atencion_primaria
+132810;SANTA CECILIA;CONSULTORIO;Privada;CALLE REVERENDO PADRE JOSE PALACIOS, Nº 59;46930;QUART DE POBLET;;Valencia;;;sanitario;;1;2;atencion_primaria
+132811;CIUDAD DE LA LUZ;CONSULTORIO;Pública;AVENIDA JEAN CLAUDE COMBALDIEU, S/N;03008;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+132837;TRES FORQUES;CENTRO DE SALUD;Pública;AVENIDA TRES FORQUES, Nº 98;46018;VALÈNCIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+132841;C.S.I. GANDIA-ROIS DE CORELLA;CENTRO DE SALUD;Pública;CALLE BENICANENA, Nº 52;46702;GANDIA;;Valencia;;;sanitario;;1;2;atencion_primaria
+132843;VIRGEN DE LA CABEZA;CONSULTORIO;Pública;CALLE VIRGEN DE LA CABEZA, Nº 6;03600;ELDA;;Alicante;;;sanitario;;1;2;atencion_primaria
+132869;PATERNA SANTA RITA;CONSULTORIO;Pública;CALLE MUSIC ANTONI CABEZA, Nº 24;46980;PATERNA;;Valencia;;;sanitario;;1;2;atencion_primaria
+133141;TORRENT III;CENTRO DE SALUD;Pública;CALLE MONTREAL 76, S/N;46900;TORRENT;;Valencia;;;sanitario;;1;2;atencion_primaria
+141768;SUECA;CENTRO DE SALUD;Pública;CALLE LES PALMERES, S/N;46410;SUECA;;Valencia;;;sanitario;;1;2;atencion_primaria
+141769;ALACANT / ALICANTE - BENALÚA;CENTRO DE SALUD;Pública;CALLE SAN AGATANGELO, Nº 40;03007;ALICANTE/ALACANT;;Alicante;;;sanitario;;1;2;atencion_primaria
+141770;EMPERADOR;CONSULTORIO;Pública;PLAÇA DE L'AJUNTAMENT, 2;46135;EMPERADOR;;Valencia;;;sanitario;;1;2;atencion_primaria
