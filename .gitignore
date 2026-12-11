@@ -1,0 +1,5 @@
+clave_aemet.txt
+__pycache__/
+*.pyc
+.DS_Store
+descarga_aemet/

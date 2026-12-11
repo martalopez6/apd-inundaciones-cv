@@ -1,0 +1,398 @@
+[
+  {
+    "latitud": "380404N",
+    "provincia": "ALICANTE",
+    "altitud": "26",
+    "indicativo": "7244X",
+    "nombre": "ORIHUELA",
+    "indsinop": "",
+    "longitud": "005853W"
+  },
+  {
+    "latitud": "382359N",
+    "provincia": "ALICANTE",
+    "altitud": "577",
+    "indicativo": "7247X",
+    "nombre": "EL PINÓS/PINOSO",
+    "indsinop": "08357",
+    "longitud": "010217W"
+  },
+  {
+    "latitud": "380517N",
+    "provincia": "ALICANTE",
+    "altitud": "31",
+    "indicativo": "7261X",
+    "nombre": "ROJALES",
+    "indsinop": "08367",
+    "longitud": "004255W"
+  },
+  {
+    "latitud": "384648N",
+    "provincia": "VALENCIA",
+    "altitud": "622",
+    "indicativo": "8005X",
+    "nombre": "FONTANARS DELS ALFORINS",
+    "indsinop": "",
+    "longitud": "004745W"
+  },
+  {
+    "latitud": "383437N",
+    "provincia": "ALICANTE",
+    "altitud": "486",
+    "indicativo": "8008Y",
+    "nombre": "VILLENA",
+    "indsinop": "",
+    "longitud": "005156W"
+  },
+  {
+    "latitud": "382308N",
+    "provincia": "ALICANTE",
+    "altitud": "233",
+    "indicativo": "8013X",
+    "nombre": "NOVELDA",
+    "indsinop": "",
+    "longitud": "004528W"
+  },
+  {
+    "latitud": "381715N",
+    "provincia": "ALICANTE",
+    "altitud": "110",
+    "indicativo": "8018X",
+    "nombre": "ELX/ELCHE",
+    "indsinop": "",
+    "longitud": "004050W"
+  },
+  {
+    "latitud": "381658N",
+    "provincia": "ALICANTE",
+    "altitud": "43",
+    "indicativo": "8019",
+    "nombre": "ALICANTE-ELCHE AEROPUERTO",
+    "indsinop": "08360",
+    "longitud": "003415W"
+  },
+  {
+    "latitud": "382221N",
+    "provincia": "ALICANTE",
+    "altitud": "81",
+    "indicativo": "8025",
+    "nombre": "ALACANT/ALICANTE",
+    "indsinop": "08359",
+    "longitud": "002939W"
+  },
+  {
+    "latitud": "383237N",
+    "provincia": "ALICANTE",
+    "altitud": "36",
+    "indicativo": "8036Y",
+    "nombre": "BENIDORM",
+    "indsinop": "",
+    "longitud": "000816W"
+  },
+  {
+    "latitud": "384703N",
+    "provincia": "ALICANTE",
+    "altitud": "15",
+    "indicativo": "8050X",
+    "nombre": "JÁVEA/ XÀBIA",
+    "indsinop": "08370",
+    "longitud": "001000E"
+  },
+  {
+    "latitud": "385048N",
+    "provincia": "ALICANTE",
+    "altitud": "60",
+    "indicativo": "8057C",
+    "nombre": "PEGO",
+    "indsinop": "",
+    "longitud": "000706W"
+  },
+  {
+    "latitud": "385415N",
+    "provincia": "VALENCIA",
+    "altitud": "1",
+    "indicativo": "8058X",
+    "nombre": "OLIVA",
+    "indsinop": "08282",
+    "longitud": "000354W"
+  },
+  {
+    "latitud": "385701N",
+    "provincia": "VALENCIA",
+    "altitud": "12",
+    "indicativo": "8058Y",
+    "nombre": "MIRAMAR",
+    "indsinop": "",
+    "longitud": "000816W"
+  },
+  {
+    "latitud": "384239N",
+    "provincia": "ALICANTE",
+    "altitud": "530",
+    "indicativo": "8059C",
+    "nombre": "ALCOI/ALCOY",
+    "indsinop": "",
+    "longitud": "002736W"
+  },
+  {
+    "latitud": "390101N",
+    "provincia": "VALENCIA",
+    "altitud": "340",
+    "indicativo": "8072Y",
+    "nombre": "BARX",
+    "indsinop": "",
+    "longitud": "001817W"
+  },
+  {
+    "latitud": "391230N",
+    "provincia": "VALENCIA",
+    "altitud": "372",
+    "indicativo": "8193E",
+    "nombre": "JALANCE",
+    "indsinop": "",
+    "longitud": "010540W"
+  },
+  {
+    "latitud": "390459N",
+    "provincia": "VALENCIA",
+    "altitud": "856",
+    "indicativo": "8203O",
+    "nombre": "ZARRA",
+    "indsinop": "08283",
+    "longitud": "010604W"
+  },
+  {
+    "latitud": "390801N",
+    "provincia": "VALENCIA",
+    "altitud": "305",
+    "indicativo": "8270X",
+    "nombre": "BICORP",
+    "indsinop": "",
+    "longitud": "004724W"
+  },
+  {
+    "latitud": "384946N",
+    "provincia": "VALENCIA",
+    "altitud": "350",
+    "indicativo": "8283X",
+    "nombre": "ONTINYENT",
+    "indsinop": "",
+    "longitud": "003628W"
+  },
+  {
+    "latitud": "390006N",
+    "provincia": "VALENCIA",
+    "altitud": "88",
+    "indicativo": "8293X",
+    "nombre": "XÀTIVA",
+    "indsinop": "08290",
+    "longitud": "003123W"
+  },
+  {
+    "latitud": "390648N",
+    "provincia": "VALENCIA",
+    "altitud": "25",
+    "indicativo": "8300X",
+    "nombre": "CARCAIXENT",
+    "indsinop": "",
+    "longitud": "002645W"
+  },
+  {
+    "latitud": "393432N",
+    "provincia": "VALENCIA",
+    "altitud": "758",
+    "indicativo": "8309X",
+    "nombre": "UTIEL",
+    "indsinop": "08281",
+    "longitud": "011441W"
+  },
+  {
+    "latitud": "391102N",
+    "provincia": "VALENCIA",
+    "altitud": "11",
+    "indicativo": "8325X",
+    "nombre": "POLINYÀ DE XÚQUER",
+    "indsinop": "08287",
+    "longitud": "002217W"
+  },
+  {
+    "latitud": "392332N",
+    "provincia": "VALENCIA",
+    "altitud": "186",
+    "indicativo": "8337X",
+    "nombre": "TURÍS",
+    "indsinop": "",
+    "longitud": "003729W"
+  },
+  {
+    "latitud": "400338N",
+    "provincia": "VALENCIA",
+    "altitud": "705",
+    "indicativo": "8381X",
+    "nombre": "ADEMUZ",
+    "indsinop": "",
+    "longitud": "011701W"
+  },
+  {
+    "latitud": "394512N",
+    "provincia": "VALENCIA",
+    "altitud": "515",
+    "indicativo": "8395X",
+    "nombre": "CHELVA",
+    "indsinop": "",
+    "longitud": "005937W"
+  },
+  {
+    "latitud": "393950N",
+    "provincia": "VALENCIA",
+    "altitud": "198",
+    "indicativo": "8409X",
+    "nombre": "LLÍRIA",
+    "indsinop": "",
+    "longitud": "003914W"
+  },
+  {
+    "latitud": "392906N",
+    "provincia": "VALENCIA",
+    "altitud": "56",
+    "indicativo": "8414A",
+    "nombre": "VALENCIA AEROPUERTO",
+    "indsinop": "08284",
+    "longitud": "002829W"
+  },
+  {
+    "latitud": "392850N",
+    "provincia": "VALENCIA",
+    "altitud": "13",
+    "indicativo": "8416",
+    "nombre": "VALÈNCIA",
+    "indsinop": "08285",
+    "longitud": "002159W"
+  },
+  {
+    "latitud": "392846N",
+    "provincia": "VALENCIA",
+    "altitud": "6",
+    "indicativo": "8416X",
+    "nombre": "VALENCIA, UPV",
+    "indsinop": "",
+    "longitud": "002014W"
+  },
+  {
+    "latitud": "392851N",
+    "provincia": "VALENCIA",
+    "altitud": "13",
+    "indicativo": "8416Y",
+    "nombre": "VALÈNCIA, VIVEROS",
+    "indsinop": "08285",
+    "longitud": "002158W"
+  },
+  {
+    "latitud": "394744N",
+    "provincia": "CASTELLON",
+    "altitud": "400",
+    "indicativo": "8439X",
+    "nombre": "SEGORBE",
+    "indsinop": "",
+    "longitud": "002907W"
+  },
+  {
+    "latitud": "394203N",
+    "provincia": "VALENCIA",
+    "altitud": "24",
+    "indicativo": "8446Y",
+    "nombre": "SAGUNT/SAGUNTO",
+    "indsinop": "",
+    "longitud": "001532W"
+  },
+  {
+    "latitud": "400516N",
+    "provincia": "CASTELLON",
+    "altitud": "601",
+    "indicativo": "8472A",
+    "nombre": "MONTANEJOS",
+    "indsinop": "",
+    "longitud": "003249W"
+  },
+  {
+    "latitud": "402600N",
+    "provincia": "CASTELLON",
+    "altitud": "1130",
+    "indicativo": "8489X",
+    "nombre": "VILLAFRANCA DEL CID/VILAFRANCA",
+    "indsinop": "08241",
+    "longitud": "001520W"
+  },
+  {
+    "latitud": "401338N",
+    "provincia": "CASTELLON",
+    "altitud": "420",
+    "indicativo": "8492X",
+    "nombre": "ATZENETA DEL MAESTRAT",
+    "indsinop": "",
+    "longitud": "001011W"
+  },
+  {
+    "latitud": "395726N",
+    "provincia": "CASTELLON",
+    "altitud": "43",
+    "indicativo": "8500A",
+    "nombre": "CASTELLÓ - ALMASSORA",
+    "indsinop": "08286",
+    "longitud": "000419W"
+  },
+  {
+    "latitud": "395921N",
+    "provincia": "CASTELLON",
+    "altitud": "23",
+    "indicativo": "8501",
+    "nombre": "CASTELLÓ DE LA PLANA",
+    "indsinop": "",
+    "longitud": "000156W"
+  },
+  {
+    "latitud": "401241N",
+    "provincia": "CASTELLON",
+    "altitud": "35",
+    "indicativo": "8503Y",
+    "nombre": "TORREBLANCA",
+    "indsinop": "",
+    "longitud": "001101E"
+  },
+  {
+    "latitud": "404137N",
+    "provincia": "CASTELLON",
+    "altitud": "1165",
+    "indicativo": "8520X",
+    "nombre": "LA POBLA DE BENIFASSÀ-FREDES",
+    "indsinop": "",
+    "longitud": "000955E"
+  },
+  {
+    "latitud": "403315N",
+    "provincia": "CASTELLON",
+    "altitud": "111",
+    "indicativo": "8523X",
+    "nombre": "VINARÒS",
+    "indsinop": "08239",
+    "longitud": "002547E"
+  },
+  {
+    "latitud": "403718N",
+    "provincia": "CASTELLON",
+    "altitud": "990",
+    "indicativo": "9562X",
+    "nombre": "MORELLA",
+    "indsinop": "",
+    "longitud": "000607W"
+  },
+  {
+    "latitud": "402955N",
+    "provincia": "CASTELLON",
+    "altitud": "1220",
+    "indicativo": "9563X",
+    "nombre": "CASTELLFORT",
+    "indsinop": "08237",
+    "longitud": "001112W"
+  }
+]
