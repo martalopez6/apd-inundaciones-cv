@@ -1,0 +1,30 @@
+# Municipios de la Comunitat Valenciana en Wikidata
+# Ejecutar en https://query.wikidata.org/ (o con python/wikidata_municipios.py)
+#
+#   P31  = es un(a)            Q2074737 = municipio de España
+#   P279* = o cualquier subtipo suyo (p. ej. municipio de la Comunitat Valenciana)
+#   P772 = código INE del municipio (a veces con dígito de control: 6 cifras)
+#   P1082 = población          P576 = fecha de disolución (se excluyen los desaparecidos)
+#   Provincias por el código INE: 03 Alicante, 12 Castellón, 46 Valencia
+
+PREFIX wd:   <http://www.wikidata.org/entity/>
+PREFIX wdt:  <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?municipio ?ine ?nombre_es ?nombre_ca (MAX(?pob) AS ?poblacion) (MAX(?es_directo) AS ?directo)
+WHERE {
+  ?municipio wdt:P772 ?ine .
+  FILTER(STRSTARTS(?ine, "03") || STRSTARTS(?ine, "12") || STRSTARTS(?ine, "46"))
+  ?municipio wdt:P31/wdt:P279* wd:Q2074737 .
+  FILTER NOT EXISTS { ?municipio wdt:P576 ?disuelto }
+
+  # 1 si la ficha es directamente "municipio de España" (sirve para desempatar
+  # cuando dos fichas comparten el mismo código INE)
+  OPTIONAL { ?municipio wdt:P31 wd:Q2074737 . BIND(1 AS ?es_directo) }
+
+  OPTIONAL { ?municipio wdt:P1082 ?pob }
+  OPTIONAL { ?municipio rdfs:label ?nombre_es FILTER(LANG(?nombre_es) = "es") }
+  OPTIONAL { ?municipio rdfs:label ?nombre_ca FILTER(LANG(?nombre_ca) = "ca") }
+}
+GROUP BY ?municipio ?ine ?nombre_es ?nombre_ca
+ORDER BY ?ine

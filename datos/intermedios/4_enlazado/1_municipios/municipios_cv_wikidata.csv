@@ -1,0 +1,543 @@
+﻿wikidata_id,cod_ine,nombre_es,nombre_ca,poblacion
+Q618588,03001,Adsubia,l'Atzúbia,589
+Q1228383,03002,Agost,Agost,5225
+Q1753479,03003,Agres,Agres,623
+Q618657,03004,Aguas de Busot,Aigües,1199
+Q618585,03005,Albatera,Albatera,13566
+Q619496,03006,Alcalalí,Alcalalí,1428
+Q619130,03007,Alcocer de Planes,Alcosser,263
+Q619123,03008,Alcolecha,Alcoleja,184
+Q494777,03009,Alcoy,Alcoi,61468
+Q619122,03010,Alfafara,Alfafara,419
+Q619126,03011,Alfaz del Pi,l'Alfàs del Pi,21080
+Q954749,03012,Algorfa,Algorfa,3788
+Q620867,03013,Algueña,l'Alguenya,1328
+Q11959,03014,Alicante,Alacant,366221
+Q620600,03015,Almoradí,Almoradí,22965
+Q1770937,03016,Almudaina,Almudaina,128
+Q621092,03017,Alquería de Aznar,l'Alqueria d'Asnar,519
+Q436491,03018,Altea,Altea,24592
+Q1770153,03019,Aspe,Asp,22397
+Q1770144,03020,Balones,Balones,132
+Q621626,03021,Banyeres de Mariola,Banyeres de Mariola,7347
+Q1770136,03022,Benasau,Benasau,174
+Q621622,03023,Benejama,Beneixama,1696
+Q1752438,03024,Benejúzar,Benejússer,5811
+Q1751451,03025,Benferri,Benferri,2099
+Q1649859,03026,Beniarbeig,Beniarbeig,2499
+Q1770182,03027,Beniardá,Beniardà,226
+Q621839,03028,Beniarrés,Beniarrés,1117
+Q1763714,03029,Benichembla,Benigembla,590
+Q1753061,03030,Benidoleig,Benidoleig,1245
+Q487981,03031,Benidorm,Benidorm,77327
+Q930303,03032,Benifallim,Benifallim,130
+Q370955,03033,Benifato,Benifato,162
+Q1650580,03034,Benijófar,Benijòfer,3679
+Q1770091,03035,Benilloba,Benilloba,744
+Q1771932,03036,Benillup,Benillup,110
+Q1752443,03037,Benimantell,Benimantell,548
+Q1770942,03038,Benimarfull,Benimarfull,465
+Q1770191,03039,Benimasot,Benimassot,85
+Q1637136,03040,Benimeli,Benimeli,474
+Q1649406,03041,Benisa,Benissa,12471
+Q817349,03042,Benitachell,el Poble Nou de Benitatxell,4911
+Q1763764,03043,Biar,Biar,3677
+Q1763754,03044,Bigastro,Bigastre,7537
+Q891663,03045,Bolulla,Bolulla,490
+Q1749271,03046,Busot,Busot,3782
+Q671272,03047,Calpe,Calp,27616
+Q1770160,03048,Callosa de Ensarriá,Callosa d'en Sarrià,8182
+Q1750915,03049,Callosa de Segura,Callosa de Segura,19988
+Q842224,03050,El Campello,el Campello,31419
+Q1553410,03051,Campo de Mirra,el Camp de Mirra,447
+Q1553440,03052,Cañada,la Canyada,1213
+Q1646122,03053,Castalla,Castalla,11908
+Q1753070,03054,Castell de Castells,Castell de Castells,443
+Q1752447,03055,Catral,Catral,9600
+Q1231003,03056,Cocentaina,Cocentaina,11498
+Q1768778,03057,Confrides,Confrides,293
+Q1640230,03058,Cox,Coix,7722
+Q1616611,03059,Crevillente,Crevillent,30921
+Q1768829,03060,Cuatretondeta,Quatretondeta,130
+Q1752092,03061,Daya Nueva,Daia Nova,1885
+Q1768811,03062,Daya Vieja,Daia Vella,698
+Q646725,03063,Denia,Dénia,47261
+Q782158,03064,Dolores,Dolores,8326
+Q10509,03065,,Elx,245557
+Q608985,03066,Elda,Elda,55222
+Q426123,03067,Facheca,Fageca,100
+Q1751994,03068,Famorca,Famorca,44
+Q1646107,03069,Finestrat,Finestrat,9919
+Q1768790,03070,Formentera del Segura,Formentera del Segura,4868
+Q376236,03071,Gata de Gorgos,Gata de Gorgos,6773
+Q1768853,03072,Gayanes,Gaianes,577
+Q1769746,03073,Gorga,Gorga,286
+Q1769353,03074,Granja de Rocamora,la Granja de Rocamora,2728
+Q984526,03075,Guadalest,el Castell de Guadalest,284
+Q927965,03076,Guardamar del Segura,Guardamar del Segura,18564
+Q1768905,03077,Hondón de las Nieves,el Fondó de les Neus,2738
+Q1985343,03078,Hondón de los Frailes,el Fondó dels Frares,1334
+Q530567,03079,Ibi,Ibi,24500
+Q1768912,03080,Jacarilla,Xacarella,2176
+Q1752098,03081,Jalón,Xaló,3104
+Q851020,03082,Jávea,Xàbia,30642
+Q747527,03083,Jijona,Xixona,7669
+Q1770128,03084,Lorcha,l'Orxa,589
+Q533769,03085,Llíber,Llíber,882
+Q1770111,03086,Millena,Millena,265
+Q1769358,03088,Monforte del Cid,Montfort,9283
+Q1645615,03089,Monóvar,Monòver,13116
+Q1631458,03090,Muchamiel,Mutxamel,28621
+Q1985301,03091,Murla,Murla,574
+Q1768714,03092,Muro de Alcoy,Muro d'Alcoi,9372
+Q983473,03093,Novelda,Novelda,26606
+Q984403,03094,La Nucía,la Nucia,19121
+Q290824,03095,Ondara,Ondara,7717
+Q587785,03096,Onil,Onil,8114
+Q983550,03097,Orba,Orba,2399
+Q1768824,03098,Orcheta,Orxeta,906
+Q487786,03099,Orihuela,Oriola,84560
+Q984818,03100,Parcent,Parcent,1037
+Q1750923,03101,Pedreguer,Pedreguer,8849
+Q102835,03102,Pego,Pego,10791
+Q1995277,03103,Penáguila,Penàguila,305
+Q1751353,03104,Petrer,Petrer,34022
+Q1751965,03105,Pinoso,el Pinós,8523
+Q1983306,03106,Planes,Planes,697
+Q1768847,03107,Polop,Polop,5828
+Q1751454,03109,Rafal,Rafal,4849
+Q1983198,03110,Ráfol de Almunia,el Ràfol d'Almúnia,734
+Q1768833,03111,Redován,Redovà,8283
+Q1751262,03112,Relleu,Relleu,1375
+Q606240,03113,Rojales,Rojals,17652
+Q1752019,03114,La Romana,la Romana,2729
+Q1995214,03115,Sagra,Sagra,441
+Q1993759,03116,Salinas,Salines,1828
+Q1983216,03117,Sanet y Negrals,Sanet i els Negrals,712
+Q2074405,03118,San Fulgencio,Sant Fulgenci,9769
+Q740204,03119,San Juan de Alicante,Sant Joan d'Alacant,26834
+Q984531,03120,San Miguel de Salinas,Sant Miquel de les Salines,7177
+Q257707,03121,Santa Pola,Santa Pola,39709
+Q491667,03122,San Vicente del Raspeig,Sant Vicent del Raspeig,60247
+Q1553513,03123,Sax,Saix,10346
+Q985137,03124,Sella,Sella,621
+Q1983238,03125,Senija,Senija,698
+Q1766232,03127,Tárbena,Tàrbena,662
+Q521633,03128,Teulada,Teulada,12912
+Q1751457,03129,Tibi,Tibi,1757
+Q1750925,03130,Tollos,Tollos,32
+Q578908,03131,Tormos,Tormos,323
+Q1641908,03132,Torremanzanas,la Torre de les Maçanes,749
+Q221749,03133,Torrevieja,Torrevella,98533
+Q1770167,03134,Vall de Alcalá,la Vall d'Alcalà,159
+Q1983371,03135,Vall de Ebo,la Vall d'Ebo,231
+Q1768862,03136,Vall de Gallinera,la Vall de Gallinera,583
+Q1983231,03137,Vall de Laguart,la Vall de Laguar,905
+Q1751998,03138,Vergel,el Verger,5508
+Q935589,03139,Villajoyosa,la Vila Joiosa,37449
+Q502249,03140,Villena,Villena,34712
+Q987444,03901,Els Poblets,els Poblets,2757
+Q956513,03902,Pilar de la Horadada,el Pilar de la Foradada,24316
+Q1983327,03903,Los Montesinos,Los Montesinos,5786
+Q2265463,03904,San Isidro,Sant Isidre,2337
+Q1635908,12001,Adzaneta,Atzeneta del Maestrat,1284
+Q735833,12002,Ahín,Aín,133
+Q1606574,12003,Albocácer,Albocàsser,1370
+Q1635204,12004,Alcalá de Chivert,Alcalà de Xivert,7349
+Q1635385,12005,Alcora,l'Alcora,10664
+Q1772279,12006,Alcudia de Veo,l'Alcúdia de Veo,200
+Q1769907,12007,Alfondeguilla,Alfondeguilla,881
+Q1635917,12008,Algimia de Almonacid,Algímia d'Almonesir,254
+Q1373919,12009,Almazora,Almassora,29159
+Q1635760,12010,Almedíjar,Almedíxer,288
+Q1917433,12011,Almenara,Almenara,6813
+Q1635901,12012,Altura,Altura,3849
+Q766369,12013,Arañuel,Arañuel,148
+Q785949,12014,Ares del Maestre,Ares del Maestrat,181
+Q1763742,12015,Argelita,Argeleta,139
+Q979628,12016,Artana,Artana,1993
+Q1753077,12017,Ayódar,Aiòder,176
+Q1753047,12018,Azuébar,Assuévar,359
+Q1995232,12020,Barracas,Barraques,188
+Q54948,12021,Bechí,Betxí,5659
+Q1772758,12022,Bejís,Begís,400
+Q1763720,12024,Benafer,Benafer,168
+Q1753052,12025,Benafigos,Benafigos,121
+Q1635350,12026,Benasal,Benassal,1048
+Q817302,12027,Benicarló,Benicarló,30296
+Q636467,12028,Benicasim,Benicàssim,20539
+Q1635703,12029,Benlloc,Benlloc,1143
+Q978356,12031,Borriol,Borriol,6018
+Q385070,12032,Burriana,Borriana,37915
+Q1646899,12033,Cabanes,Cabanes,3475
+Q1635720,12034,Cálig,Càlig,2042
+Q1646978,12036,Canet lo Roig,Canet lo Roig,715
+Q1645962,12037,Castell de Cabres,Castell de Cabres,21
+Q1778143,12038,Castellfort,Castellfort,178
+Q1635733,12039,Castellnovo,Castellnou,912
+Q15092,12040,Castellón de la Plana,Castelló de la Plana,183711
+Q932479,12041,Castillo de Villamalefa,el Castell de Vilamalefa,110
+Q1645833,12042,Catí,Catí,719
+Q1645781,12043,Caudiel,Caudiel,735
+Q1646175,12044,Cervera del Maestre,Cervera del Maestrat,617
+Q1646167,12045,Cinctorres,Cinctorres,433
+Q1769924,12046,Cirat,Cirat,220
+Q1647013,12048,Cortes de Arenoso,Cortes d'Arenós,308
+Q1645737,12049,Costur,Costur,511
+Q1646761,12050,Cuevas de Vinromá,les Coves de Vinromà,1888
+Q1983206,12051,Culla,Culla,503
+Q1983359,12052,Chert,Xert,702
+Q1768727,12053,Chilches,Xilxes,3199
+Q1768688,12055,Chodos,Xodos,107
+Q693679,12056,Chóvar,Xóvar,316
+Q1769981,12057,Eslida,Eslida,815
+Q577501,12058,Espadilla,Espadella,101
+Q1645852,12059,Fanzara,Fanzara,295
+Q1646916,12060,Figueroles,Figueroles,525
+Q780945,12061,Forcall,el Forcall,475
+Q745282,12063,Fuente la Reina,la Font de la Reina,55
+Q1768676,12064,Fuentes de Ayódar,les Fonts d'Aiòder,98
+Q1768700,12065,Gaibiel,Gaibiel,200
+Q1769741,12067,Geldo,Geldo,665
+Q1769760,12068,Herbés,Herbers,68
+Q1983382,12069,Higueras,Figueres,54
+Q1768937,12070,La Jana,la Jana,679
+Q1645723,12071,Jérica,Xèrica,1764
+Q601999,12072,Lucena del Cid,Llucena,1421
+Q1769737,12073,Ludiente,Lludient,162
+Q1900688,12074,La Llosa,la Llosa,1033
+Q1901661,12075,la Mata de Morella,la Mata de Morella,196
+Q1983295,12076,Matet,Matet,94
+Q1635650,12077,Moncófar,Moncofa,8339
+Q1768889,12078,Montán,Montant,429
+Q1768950,12079,Montanejos,Montanejos,649
+Q732907,12080,Morella,Morella,2501
+Q1768720,12081,Navajas,Navaixes,906
+Q1768703,12082,Nules,Nules,14315
+Q1900158,12083,Olocau del Rey,Olocau del Rei,135
+Q984821,12084,Onda,Onda,26190
+Q1596349,12085,Oropesa del Mar,Orpesa,12640
+Q843223,12087,Palanques,Palanques,34
+Q1767795,12088,Pavías,Pavies,72
+Q845424,12089,Peñíscola,Peníscola,8774
+Q1900145,12090,Pina de Montalgrao,Pina,121
+Q1900715,12091,Portell de Morella,Portell de Morella,155
+Q1767485,12092,Puebla de Arenoso,la Pobla d'Arenós,169
+Q744088,12093,Puebla de Benifasar,la Pobla de Benifassà,229
+Q1769146,12094,Puebla Tornesa,la Pobla Tornesa,1322
+Q975401,12095,Ribesalbes,Ribesalbes,1191
+Q1645981,12096,Rosell,Rossell,910
+Q1645715,12097,Sacañet,Sacanyet,67
+Q1900762,12098,Salsadella,la Salzadella,671
+Q2045712,12099,San Jorge,Sant Jordi,1554
+Q984823,12100,San Mateo,Sant Mateu,2021
+Q613582,12101,San Rafael del Río,Sant Rafel del Riu,532
+Q1765443,12102,Santa Magdalena de Pulpis,Santa Magdalena de Polpís,771
+Q1766247,12103,Sarratella,la Serratella,113
+Q750968,12104,Segorbe,Sogorb,9805
+Q1635361,12105,Sierra Engarcerán,la Serra d'en Galceran,1039
+Q1645719,12106,Soneja,Soneixa,1521
+Q1766245,12107,Sot de Ferrer,Sot de Ferrer,492
+Q1766238,12108,Sueras,Suera,593
+Q1944909,12109,Tales,Tales,827
+Q1995185,12110,Teresa,Teresa,254
+Q1983287,12111,Tírig,Tírig,417
+Q1766256,12112,Todolella,la Todolella,136
+Q1992572,12113,Toga,Toga,106
+Q1983317,12114,Torás,Toràs,271
+Q1635936,12115,El Toro,el Toro,256
+Q1646877,12116,Torralba del Pinar,Torralba,57
+Q1635372,12117,Torreblanca,Torreblanca,5744
+Q1765434,12118,Torrechiva,Torre-xiva,106
+Q1769731,12119,Torre Embesora,la Torre d'en Besora,164
+Q1646184,12120,Torre Endoménech,la Torre d'en Doménec,177
+Q1645728,12121,Traiguera,Traiguera,1302
+Q1983352,12122,Useras,Useres,954
+Q1767475,12123,Vallat,Vallat,66
+Q1646881,12124,Vall d'Alba,la Vall d'Alba,3218
+Q780982,12125,Vall de Almonacid,la Vall d'Almonesir,284
+Q1637512,12126,Vall de Uxó,la Vall d'Uixó,32242
+Q1767567,12127,Vallibona,Vallibona,63
+Q1116829,12128,Villafamés,Vilafamés,1962
+Q537017,12129,Villafranca del Cid,Vilafranca,2115
+Q605274,12130,Villahermosa del Río,Vilafermosa,473
+Q1766516,12131,Villamalur,Vilamalur,99
+Q1646170,12132,Villanueva de Alcolea,Vilanova d'Alcolea,584
+Q1646187,12133,Villanueva de Viver,Vilanova de Viver,94
+Q1767537,12134,Villar de Canes,Vilar de Canes,156
+Q12292,12135,Villarreal,Vila-real,53623
+Q1768916,12136,Villavieja,la Vilavella,3054
+Q1767507,12137,Villores,Villores,51
+Q917888,12138,Vinaroz,Vinaròs,31201
+Q1767446,12139,Vistabella del Maestrazgo,Vistabella del Maestrat,354
+Q47544,12140,Viver,Viver,1729
+Q1901668,12141,Zorita del Maestrazgo,Sorita,118
+Q1766532,12142,Zucaina,Sucaina,171
+Q1646869,12901,Alquerías del Niño Perdido,les Alqueries,4605
+Q627890,12902,San Juan de Moró,Sant Joan de Moró,3695
+Q355767,46001,Ademuz,Ademús,1015
+Q121800,46002,Ador,Ador,1755
+Q1770027,46003,Adzaneta de Albaida,Atzeneta d'Albaida,1193
+Q932861,46004,Agullent,Agullent,2438
+Q1649698,46005,Alacuás,Alaquàs,30166
+Q1917834,46006,Albaida,Albaida,6322
+Q1648833,46007,Albal,Albal,17365
+Q749696,46008,Albalat de la Ribera,Albalat de la Ribera,3523
+Q1771187,46009,Albalat dels Sorells,Albalat dels Sorells,4368
+Q428020,46010,Albalat de Taronchers,Albalat dels Tarongers,1574
+Q1312844,46011,Alberique,Alberic,11099
+Q1917954,46012,Alborache,Alboraig,1568
+Q987383,46013,Alboraya,Alboraia,26273
+Q1771153,46014,Albuixech,Albuixec,4482
+Q1771181,46015,Alcácer,Alcàsser,10772
+Q664697,46016,Alcántara de Júcar,Alcàntera de Xúquer,1468
+Q931780,46017,Alcira,Alzira,48236
+Q603269,46018,Alcublas,les Alcubles,710
+Q2044406,46019,La Alcudia,l'Alcúdia,12587
+Q1905388,46020,Alcudia de Crespins,l'Alcúdia de Crespins,5548
+Q368431,46021,Aldaya,Aldaia,34630
+Q1648851,46022,Alfafar,Alfafar,22270
+Q1917880,46023,Alfahuir,Alfauir,515
+Q1918014,46024,Alfara de la Baronía,Alfara de la Baronia,624
+Q1771157,46025,Alfara del Patriarca,Alfara del Patriarca,3740
+Q953845,46026,Alfarb,Alfarb,1763
+Q1770016,46027,Alfarrasí,Alfarrasí,1173
+Q367868,46028,Algar de Palancia,Algar de Palància,565
+Q1649476,46029,Algemesí,Algemesí,28306
+Q1919278,46030,Algimia de Alfara,Algímia d'Alfara,1115
+Q1917986,46031,Alginet,Alginet,14844
+Q1648768,46032,Almácera,Almàssera,7887
+Q1918033,46033,Almiserat,Almiserà,278
+Q1650138,46034,Almoines,Almoines,2664
+Q1770040,46035,Almusafes,Almussafes,9070
+Q367038,46036,Alpuente,Alpont,688
+Q1919237,46037,Alquería de la Condesa,l'Alqueria de la Comtessa,1547
+Q1917947,46038,Andilla,Andilla,338
+Q1824255,46039,Anna,Anna,2600
+Q1437249,46040,Antella,Antella,1130
+Q1917976,46041,Aras de los Olmos,Ares dels Oms,401
+Q508503,46042,Ayelo de Malferit,Aielo de Malferit,4624
+Q538302,46043,Ayelo de Rugat,Aielo de Rugat,160
+Q34343,46044,Ayora,Aiora,5282
+Q597015,46045,Barcheta,Barxeta,1578
+Q604065,46046,Bárig,Barx,1501
+Q1916582,46047,Bélgida,Bèlgida,651
+Q816058,46048,Bellreguart,Bellreguard,5032
+Q1917892,46049,Bellús,Bellús,317
+Q1775442,46050,Benagéber,Benaixeve,176
+Q1989365,46051,Benaguacil,Benaguasil,12668
+Q1917827,46052,Benavites,Benavites,652
+Q692229,46053,Benegida,Beneixida,659
+Q23012,46054,Benetúser,Benetússer,16734
+Q1769910,46055,Beniarjó,Beniarjó,1964
+Q384789,46056,Beniatjar,Beniatjar,209
+Q1919305,46057,Benicolet,Benicolet,610
+Q1769975,46058,Benifairó de los Valles,Benifairó de les Valls,2359
+Q1312465,46059,Benifairó de la Valldigna,Benifairó de la Valldigna,1588
+Q1919317,46060,Benifayó,Benifaió,12262
+Q1917869,46061,Beniflá,Beniflà,505
+Q1769957,46062,Benigánim,Benigànim,5759
+Q1917885,46063,Benimodo,Benimodo,2332
+Q1919328,46064,Benimuslem,Benimuslem,674
+Q953308,46065,Beniparrell,Beniparrell,2108
+Q549036,46066,Benirredrá,Benirredrà,1576
+Q1772298,46067,Benisanó,Benissanó,2449
+Q1919227,46068,Benisoda,Benissoda,494
+Q1917939,46069,Benisuera,Benissuera,196
+Q986084,46070,Bétera,Bétera,28560
+Q727183,46071,Bicorp,Bicorb,546
+Q574105,46072,Bocairente,Bocairent,4130
+Q937923,46073,Bolbaite,Bolbait,1320
+Q1312589,46074,Bonrepós y Mirambell,Bonrepòs i Mirambell,4115
+Q591535,46075,Bufali,Bufali,162
+Q472307,46076,Bugarra,Bugarra,774
+Q853762,46077,Buñol,Bunyol,9858
+Q55688,46078,Burjasot,Burjassot,41299
+Q1919313,46079,Calles,Calles,465
+Q1648520,46080,Camporrobles,Camporrobles,1183
+Q258722,46081,Canals,Canals,13746
+Q1904015,46082,Canet de Berenguer,Canet d'en Berenguer,8297
+Q1771128,46083,Carcagente,Carcaixent,21934
+Q1904454,46084,Cárcer,Càrcer,1795
+Q1312654,46085,Carlet,Carlet,16857
+Q1917863,46086,Carrícola,Carrícola,97
+Q1917899,46087,Casas Altas,Cases Altes,118
+Q1944390,46088,Casas Bajas,Cases Baixes,158
+Q1770480,46089,Casinos,Casinos,3153
+Q1313189,46090,Castellón de Rugat,Castelló de Rugat,2345
+Q1771109,46091,Castellonet,Castellonet de la Conquesta,159
+Q582026,46092,Castielfabib,Castellfabib,284
+Q1989352,46093,Catadau,Catadau,3005
+Q1771131,46094,Catarroja,Catarroja,30604
+Q1993398,46095,Caudete de las Fuentes,Caudete de las Fuentes,725
+Q2047561,46096,Cerdá,Cerdà,370
+Q115313,46097,Cofrentes,Cofrents,1113
+Q2045828,46098,Corbera,Corbera,3266
+Q1998567,46099,Cortes de Pallás,Cortes de Pallars,727
+Q2046242,46100,Cotes,Cotes,314
+Q1992994,46101,Cuart de les Valls,Quart de les Valls,1029
+Q945911,46102,Cuart de Poblet,Quart de Poblet,26967
+Q1993450,46103,Cuartell,Quartell,1810
+Q585118,46104,Cuatretonda,Quatretonda,2174
+Q986733,46105,Cullera,Cullera,24702
+Q1771138,46106,Chelva,Xelva,1863
+Q1993010,46107,Chella,Xella,2452
+Q1118523,46108,Chera,Xera,508
+Q1551943,46109,Cheste,Xest,8951
+Q13725,46110,Chirivella,Xirivella,32093
+Q967818,46111,Chiva,Xiva,17951
+Q1998550,46112,Chulilla,Xulilla,710
+Q974889,46113,Daimuz,Daimús,3524
+Q1998540,46114,Domeño,Domenyo,723
+Q680697,46115,Dos Aguas,Dosaigües,340
+Q1998520,46116,La Eliana,l'Eliana,19839
+Q2045916,46117,Emperador,Emperador,700
+Q1769929,46118,Enguera,Énguera,4807
+Q2264712,46119,Énova,l'Énova,952
+Q1989401,46120,Estivella,Estivella,1710
+Q1998575,46121,Estubeny,Estubeny,110
+Q762373,46122,Faura,Faura,3753
+Q1826684,46123,Favara,Favara,2776
+Q1998529,46124,Fontanares,Fontanars dels Alforins,936
+Q2264681,46125,Fortaleny,Fortaleny,1024
+Q668117,46126,Foyos,Foios,7995
+Q2041807,46127,Fuente Encarroz,la Font d'en Carròs,4020
+Q1993424,46128,Fuente la Higuera,la Font de la Figuera,2022
+Q1993414,46129,Fuenterrobles,Fuenterrobles,678
+Q957982,46130,Gabarda,Gavarda,1023
+Q33532,46131,Gandía,Gandia,83135
+Q1993407,46132,Genovés,el Genovés,2822
+Q574179,46133,Gestalgar,Xestalgar,587
+Q55839,46134,Gilet,Gilet,4011
+Q1982756,46135,Godella,Godella,13533
+Q104483,46136,Godelleta,Godelleta,4266
+Q2269606,46137,Granja de la Costera,la Granja de la Costera,306
+Q2264659,46138,Guadasequies,Guadasséquies,478
+Q1312621,46139,Guadasuar,Guadassuar,6039
+Q2264723,46140,Guardamar de la Safor,Guardamar de la Safor,622
+Q2041857,46141,Higueruelas,Figueroles de Domenyo,567
+Q1993467,46142,Jalance,Xalans,808
+Q1312533,46143,Jaraco,Xeraco,6149
+Q574137,46144,Jarafuel,Xarafull,788
+Q738013,46145,Játiva,Xàtiva,31008
+Q1993378,46146,Jeresa,Xeresa,2418
+Q23067,46147,Liria,Llíria,25333
+Q2041849,46148,Loriguilla,Loriguilla,2188
+Q2269866,46149,Losa del Obispo,la Llosa del Bisbe,531
+Q2012930,46150,Luchente,Llutxent,2314
+Q2269874,46151,Lugar Nuevo de Fellonet,Llocnou d'en Fenollet,944
+Q2043927,46152,Lugar Nuevo de la Corona,Llocnou de la Corona,132
+Q2269903,46153,Lugar Nuevo de San Jerónimo,Llocnou de Sant Jeroni,594
+Q1807484,46154,Llanera de Ranes,Llanera de Ranes,1062
+Q2041947,46155,Llaurí,Llaurí,1226
+Q23049,46156,Llombay,Llombai,2791
+Q524464,46157,Llosa de Ranes,la Llosa de Ranes,3765
+Q23068,46158,Macastre,Macastre,1461
+Q1648590,46159,Manises,Manises,32609
+Q2264689,46160,Manuel,Manuel,2560
+Q1989785,46161,Marines,Marines,1967
+Q1998512,46162,Masalavés,Massalavés,1905
+Q1989342,46163,Masalfasar,Massalfassar,2716
+Q1313044,46164,Masamagrell,Massamagrell,17566
+Q102878,46165,Masanasa,Massanassa,10607
+Q1993019,46166,Meliana,Meliana,11055
+Q34254,46167,Millares,Millars,321
+Q2041829,46168,Miramar,Miramar,3143
+Q12442,46169,Mislata,Mislata,47079
+Q1993371,46170,Mogente,Moixent,4401
+Q1010291,46171,Moncada,Montcada,22213
+Q604539,46172,Monserrat,Montserrat,10062
+Q1993034,46173,Montaberner,Montaverner,1624
+Q979051,46174,Montesa,Montesa,1128
+Q2264698,46175,Montichelvo,Montitxelvo,556
+Q1989384,46176,Montroy,Montroi,3792
+Q1010314,46177,Museros,Museros,6871
+Q1810161,46178,Náquera,Nàquera,8556
+Q574305,46179,Navarrés,Navarrés,3027
+Q2041843,46180,Novelé,Novetlè,872
+Q918586,46181,Oliva,Oliva,26813
+Q122208,46182,Olocau,Olocau,2534
+Q1993458,46183,Ollería,l'Olleria,8818
+Q973641,46184,Onteniente,Ontinyent,37012
+Q2041954,46185,Otos,Otos,442
+Q102848,46186,Paiporta,Paiporta,28136
+Q1992985,46187,Palma de Gandía,Palma de Gandia,1897
+Q2356806,46188,Palmera,Palmera,1038
+Q2264671,46189,Palomar,el Palomar,593
+Q23042,46190,Paterna,Paterna,76019
+Q23071,46191,Pedralba,Pedralba,3225
+Q2041882,46192,Petrés,Petrés,1124
+Q1982763,46193,Picaña,Picanya,11901
+Q10863,46194,Picasent,Picassent,23202
+Q2041837,46195,Piles,Piles,3151
+Q2041815,46196,Pinet,Pinet,156
+Q1552685,46197,Poliñá de Júcar,Polinyà de Xúquer,2577
+Q2041797,46198,Potríes,Potries,1135
+Q1992972,46199,Puebla de Farnals,la Pobla de Farnals,9255
+Q1992977,46200,Puebla del Duc,la Pobla del Duc,2451
+Q574254,46201,Puebla de San Miguel,la Pobla de Sant Miquel,53
+Q1982982,46202,Puebla de Vallbona,la Pobla de Vallbona,27471
+Q283163,46203,Puebla Larga,la Pobla Llarga,4665
+Q2040100,46204,El Puig de Santa Maria,el Puig de Santa Maria,9490
+Q23028,46205,Puzol,Puçol,21659
+Q34383,46206,Quesa,Quesa,691
+Q1982774,46207,Rafelbuñol,Rafelbunyol,9974
+Q1313084,46208,Rafelcofer,Rafelcofer,1409
+Q1901075,46209,Rafelguaraf,Rafelguaraf,2395
+Q2046233,46210,Ráfol de Salem,el Ràfol de Salem,463
+Q1945950,46211,Real de Gandía,el Real de Gandia,2722
+Q367253,46212,Real,Real,2497
+Q302099,46213,Requena,Requena,20982
+Q23701,46214,Ribarroja del Turia,Riba-roja de Túria,24616
+Q951042,46215,Riola,Riola,1820
+Q1993437,46216,Rocafort,Rocafort,7751
+Q788768,46217,Rotglá y Corbera,Rotglà i Corberà,1171
+Q1993001,46218,Ròtova,Ròtova,1283
+Q1313164,46219,Rugat,Rugat,165
+Q47483,46220,Sagunto,Sagunt,73031
+Q737734,46221,Salem,Salem,407
+Q2269982,46222,San Juan de Énova,Sant Joanet,527
+Q102862,46223,Sedaví,Sedaví,10837
+Q1993389,46224,Segart,Segart,180
+Q2046224,46225,Sellent,Sellent,383
+Q1993064,46226,Sempere,Sempere,33
+Q1020497,46227,Señera,Senyera,1114
+Q55822,46228,Serra,Serra,3767
+Q52616,46229,Siete Aguas,Setaigües,1289
+Q10843,46230,Silla,Silla,20482
+Q1020545,46231,Simat de Valldigna,Simat de la Valldigna,3311
+Q52584,46232,Sinarcas,Sinarques,1176
+Q633096,46233,Sollana,Sollana,5089
+Q1531605,46234,Sot de Chera,Sot de Xera,427
+Q1552240,46235,Sueca,Sueca,29194
+Q938600,46236,Sumacárcel,Sumacàrcer,1013
+Q1109227,46237,Tabernes Blanques,Tavernes Blanques,9824
+Q299417,46238,Tabernes de Valldigna,Tavernes de la Valldigna,17866
+Q2041873,46239,Teresa de Cofrentes,Teresa de Cofrents,620
+Q2041965,46240,Terrateig,Terrateig,290
+Q2041464,46241,Titaguas,Titaigües,517
+Q80114,46242,Torrebaja,Torre Baixa,398
+Q2041864,46243,Torrella,Torrella,151
+Q161945,46244,Torrente,Torrent,90928
+Q1812748,46245,Torres Torres,Torres Torres,808
+Q1993044,46246,Tous,Tous,1354
+Q1993055,46247,Tuéjar,Toixa,1278
+Q1993027,46248,Turís,Torís,7717
+Q115572,46249,Utiel,Utiel,11663
+Q8818,46250,Valencia,València,840792
+Q648740,46251,Vallada,Vallada,3091
+Q934397,46252,Vallanca,Vallanca,128
+Q377446,46253,Vallés,Vallés,161
+Q742947,46254,Venta del Moro,Venta del Moro,1143
+Q1993779,46255,Villalonga,Vilallonga,4865
+Q987433,46256,Villamarchante,Vilamarxant,11403
+Q2041822,46257,Castellón,Castelló,6972
+Q3548,46258,Villar del Arzobispo,el Villar,3862
+Q515843,46259,Villargordo del Cabriel,Villargordo del Cabriol,588
+Q1982784,46260,Vinalesa,Vinalesa,3572
+Q23069,46261,Yátova,Iàtova,2325
+Q2046237,46262,La Yesa,la Iessa,246
+Q2302191,46263,Zarra,Zarra,374
+Q52622,46902,,Gàtova,452
+Q944381,46903,San Antonio de Benagéber,Sant Antoni de Benaixeve,11192
+Q2074398,46904,Benicull,Benicull de Xúquer,1179
