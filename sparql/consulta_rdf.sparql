@@ -1,0 +1,22 @@
+# Top 10 del ranking de prioridad, con el municipio enlazado a Wikidata.
+# Se usa la posición del ranking (que ya resuelve los empates del índice).
+#
+# Cada puntuación es un nodo propio con URI <centro>/propiedad/<nombre>.
+# Construir esa URI con BIND evita recorrer las ~35.000 propiedades del grafo
+# y hace la consulta casi instantánea con rdflib.
+PREFIX schema: <https://schema.org/>
+
+SELECT ?centro ?nombre ?municipio ?indice ?puesto
+WHERE {
+    ?p_puesto schema:name "posicion_ranking" ;
+              schema:value ?puesto .
+    FILTER(?puesto <= 10)
+
+    ?centro schema:additionalProperty ?p_puesto .
+    BIND(IRI(CONCAT(STR(?centro), "/propiedad/indice_prioridad")) AS ?p_indice)
+    ?p_indice schema:value ?indice .
+
+    ?centro schema:name ?nombre ;
+            schema:containedInPlace ?municipio .
+}
+ORDER BY ?puesto

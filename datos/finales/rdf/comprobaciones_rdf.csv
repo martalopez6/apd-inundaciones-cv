@@ -1,0 +1,13 @@
+comprobacion;valor
+Tripletas;214087
+Centros (School + Hospital + MedicalClinic + Place);5069
+School (colegios);2729
+Hospital (hospitales);64
+MedicalClinic (atención primaria);870
+Place (centros inclusivos);1406
+Propiedades distintas;16
+Direcciones (PostalAddress);5069
+Coordenadas (GeoCoordinates);5069
+Puntuaciones e índice (PropertyValue);35483
+Centros sin municipio enlazado;0
+Municipios de Wikidata enlazados;540

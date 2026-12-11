@@ -1,0 +1,14 @@
+# Centros de Paiporta (municipio muy afectado por la DANA de 2024).
+# Se busca por el ENLACE con Wikidata (wd:Q102848 = Paiporta), no por el texto del nombre:
+# así se demuestra que los centros están conectados con la entidad del municipio.
+PREFIX schema: <https://schema.org/>
+PREFIX wd:     <http://www.wikidata.org/entity/>
+
+SELECT ?centro ?nombre ?indice
+WHERE {
+    ?centro schema:containedInPlace wd:Q102848 ;
+            schema:name ?nombre .
+    BIND(IRI(CONCAT(STR(?centro), "/propiedad/indice_prioridad")) AS ?p_indice)
+    ?p_indice schema:value ?indice .
+}
+ORDER BY ?nombre
